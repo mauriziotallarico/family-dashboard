@@ -1,10 +1,20 @@
 {
-  "generated": "2026-11-28 15:01",
+  "generated": "2026-11-29 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-11-29",
+          "artist": "Joshua Redman",
+          "track": "Hide and Seek",
+          "album": "Mood Swing",
+          "year": "1994",
+          "context": "Groove irresistibile e assolo brillante — Redman è il ponte tra tradizione e modernità.",
+          "youtube_url": "https://www.youtube.com/watch?v=xwMjv8MfLy8"
+        },
         {
           "type": "track",
           "date": "2026-11-28",
