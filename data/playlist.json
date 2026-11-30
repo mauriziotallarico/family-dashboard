@@ -1,10 +1,20 @@
 {
-  "generated": "2026-11-29 15:01",
+  "generated": "2026-11-30 07:32",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-11-30",
+          "artist": "Hank Mobley",
+          "track": "Remember",
+          "album": "Soul Station",
+          "year": "1960",
+          "context": "Ballad elegante — Mobley era chiamato \"il sassofonista dei sassofonisti\".",
+          "youtube_url": "https://www.youtube.com/watch?v=UhWQkr4Ym94"
+        },
         {
           "type": "track",
           "date": "2026-11-29",
