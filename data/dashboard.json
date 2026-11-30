@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-11-30T07:32:38.270680",
+    "last_updated": "2026-11-30T15:02:55.354099",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": []
@@ -22,99 +22,7 @@
       "dinner": "",
       "notes": ""
     },
-    "reminders": [
-      {
-        "id": "didup_0",
-        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.269664"
-      },
-      {
-        "id": "didup_1",
-        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.269802"
-      },
-      {
-        "id": "didup_2",
-        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.269855"
-      },
-      {
-        "id": "didup_3",
-        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.269904"
-      },
-      {
-        "id": "didup_4",
-        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.269954"
-      },
-      {
-        "id": "didup_5",
-        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270011"
-      },
-      {
-        "id": "didup_6",
-        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270060"
-      },
-      {
-        "id": "didup_7",
-        "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270107"
-      },
-      {
-        "id": "didup_8",
-        "text": "📚 2026-12-05 (11:30-12:00) — Arte programmato Cortopassi e  Tallarico [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270152"
-      },
-      {
-        "id": "didup_9",
-        "text": "📚 2026-12-05 — Recupero di storia: Acci, Damazzi (orale). [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270199"
-      },
-      {
-        "id": "didup_10",
-        "text": "📚 2026-12-02 (07:30-08:00) — Scienze: inizio giro interrogazioni secondo calendario ( reazioni chimiche/fisiche, soluzioni e ph. Le distanze in astronomia. Il Bigbang e l'evoluzione universo. Le galassi",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270246"
-      },
-      {
-        "id": "didup_11",
-        "text": "📚 2026-11-30 (11:00-11:30) — Arte programmata Paleari e Bertoli [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270294"
-      },
-      {
-        "id": "didup_12",
-        "text": "📚 2026-11-30 (09:00-10:00) — Interrogazioni programmate TAC: Tuccori; Da Tofori [A. MELI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-11-30T07:32:38.270339"
-      }
-    ],
+    "reminders": [],
     "calendar_events": {
       "today": [
         {
@@ -163,18 +71,18 @@
         "date": "2026-11-30",
         "description": "Nuvoloso",
         "temp_min": 3,
-        "temp_max": 11,
+        "temp_max": 10,
         "icon": "04d",
-        "humidity": 82,
-        "wind_speed": 3,
+        "humidity": 63,
+        "wind_speed": 1,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
         "date": "2026-12-01",
-        "description": "Nuvoloso",
+        "description": "Sereno",
         "temp_min": 1,
         "temp_max": 11,
-        "icon": "04d",
+        "icon": "01d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -205,10 +113,10 @@
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 18.3,
+        "temp": 17.8,
         "humidity": 67,
-        "battery": 75,
-        "last_update": "2026-11-30 07:11:23",
+        "battery": 74,
+        "last_update": "2026-11-30 14:12:35",
         "battery_warning": false
       }
     ],
@@ -1039,19 +947,33 @@
           }
         ]
       },
-      "jazz_pick": null,
+      "jazz_pick": {
+        "artist": "Hank Mobley",
+        "track": "Remember",
+        "album": "Soul Station",
+        "year": "1960",
+        "context": "Ballad elegante — Mobley era chiamato \"il sassofonista dei sassofonisti\".",
+        "youtube_url": "https://www.youtube.com/watch?v=UhWQkr4Ym94"
+      },
       "voti": {
         "updated": "2026-11-30",
-        "media_generale": 6.62,
-        "totale_voti": 17,
+        "media_generale": 6.53,
+        "totale_voti": 18,
         "materie": [
           {
             "materia": "ES.INT.2 PIERUCCIONI PIANOFORTE",
-            "media": 6.5,
-            "n_voti": 2,
-            "ultimo_voto": "7",
-            "ultimo_data": "2026-11-16",
+            "media": 6.0,
+            "n_voti": 3,
+            "ultimo_voto": "5",
+            "ultimo_data": "2026-11-30",
             "voti": [
+              {
+                "data": "2026-11-30",
+                "voto": "5",
+                "tipo": "N",
+                "commento": "",
+                "valore": 5.0
+              },
               {
                 "data": "2026-11-16",
                 "voto": "7",
@@ -1247,7 +1169,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-11-30: LINGUA STRANIERA-ING: FAI P 49 N6 E STUDIA BENE IL TESTO A  P 48\n📝 2026-11-30: STORIA DELLA MUSICA: Controllo quaderni e descrizione degli strumenti medievali; il Rinascimento e i\n📝 2026-11-30: STORIA E GEOGRAFIA: Geografia: studiare le carte geografiche: definizione e caratteristiche e la sca\n📝 2026-11-30: TEORIA, ANALISI E COMPOSIZIONE: CLASSROOM: studiare scheda \"Solfeggi ritmici in 6/8\".\n📝 2026-11-30: LABORATORIO DI MUSICA D'INSIEME: Wicked: Studio dei brani scelti\n📝 2026-12-01: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare evoluzione stellare 62-67 + doma\n📝 2026-12-02: MATEMATICA: Es. 368, 369 pag. 137, es. 404 e 407 pag. 140\n📝 2026-12-02: LABORATORIO DI MUSICA D'INSIEME: Studiare a memoria le parti singole dell’Ave Verum, per facilitare "
+      "personal_notes": "📝 2026-11-30: LINGUA STRANIERA-ING: FAI P 49 N6 E STUDIA BENE IL TESTO A  P 48\n📝 2026-11-30: STORIA DELLA MUSICA: Controllo quaderni e descrizione degli strumenti medievali; il Rinascimento e i\n📝 2026-11-30: STORIA E GEOGRAFIA: Geografia: studiare le carte geografiche: definizione e caratteristiche e la sca\n📝 2026-11-30: TEORIA, ANALISI E COMPOSIZIONE: CLASSROOM: studiare scheda \"Solfeggi ritmici in 6/8\".\n📝 2026-11-30: LABORATORIO DI MUSICA D'INSIEME: Wicked: Studio dei brani scelti\n📝 2026-12-01: STORIA DELLA MUSICA: Interrogazioni sugli argomenti ripassati\n📝 2026-12-01: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare evoluzione stellare 62-67 + doma\n📝 2026-12-02: MATEMATICA: Es. 368, 369 pag. 137, es. 404 e 407 pag. 140"
     },
     "ada": {
       "display_name": "Ada",
@@ -1301,7 +1223,44 @@
         "status": "🏫 Scuola — Uscita 13:15"
       },
       "school_data": {
-        "lezioni_oggi": [],
+        "lezioni_oggi": [
+          {
+            "ora": 1,
+            "materia": "MATEMATICA",
+            "docente": "LETIZIA ELVIRA",
+            "argomento": "Geometria : i triangoli in base ai lati , in base agli angoli. \nAttività sul libro di testo e sul quaderno "
+          },
+          {
+            "ora": 1,
+            "materia": "SOSTEGNO",
+            "docente": "IACOMINI VERONICA",
+            "argomento": ""
+          },
+          {
+            "ora": 2,
+            "materia": "MATEMATICA",
+            "docente": "LETIZIA ELVIRA",
+            "argomento": "Correzione compito \nOperazioni in colonna sul quaderno "
+          },
+          {
+            "ora": 2,
+            "materia": "SOSTEGNO",
+            "docente": "IACOMINI VERONICA",
+            "argomento": ""
+          },
+          {
+            "ora": 3,
+            "materia": "SOSTEGNO",
+            "docente": "IACOMINI VERONICA",
+            "argomento": ""
+          },
+          {
+            "ora": 5,
+            "materia": "MENSA",
+            "docente": "LETIZIA ELVIRA",
+            "argomento": ""
+          }
+        ],
         "lezioni_domani": [],
         "agenda": [],
         "voti": [
@@ -1380,7 +1339,7 @@
         "bacheca": [],
         "note": []
       },
-      "personal_notes": "\n🎯 Voti recenti:\n  2026-11-23 | MATEMATICA | ds\n  2026-11-17 | GEOGRAFIA | ds\n  2026-11-17 | ATTIVITA' MOTORIE E SPORTIVE | +\n  2026-11-13 | STORIA | ds\n  2026-11-12 | SCIENZE | ds"
+      "personal_notes": "📚 Lezioni di oggi:\n  Ora 1: MATEMATICA (LETIZIA ELVIRA)\n    → Geometria : i triangoli in base ai lati , in base agli angoli. \nAttività sul libro di testo e sul quaderno \n  Ora 1: SOSTEGNO (IACOMINI VERONICA)\n  Ora 2: MATEMATICA (LETIZIA ELVIRA)\n    → Correzione compito \nOperazioni in colonna sul quaderno \n  Ora 2: SOSTEGNO (IACOMINI VERONICA)\n  Ora 3: SOSTEGNO (IACOMINI VERONICA)\n  Ora 5: MENSA (LETIZIA ELVIRA)\n\n🎯 Voti recenti:\n  2026-11-23 | MATEMATICA | ds\n  2026-11-17 | GEOGRAFIA | ds\n  2026-11-17 | ATTIVITA' MOTORIE E SPORTIVE | +\n  2026-11-13 | STORIA | ds\n  2026-11-12 | SCIENZE | ds"
     }
   }
 }
