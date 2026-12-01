@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "last_updated": "2026-12-01T15:13:15.860726",
+    "last_updated": "2026-12-01T18:54:21.683638",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [
       {
         "source": "Registro Ada (ClasseViva)",
         "message": "Nessun dato ricevuto — ClasseViva potrebbe essere irraggiungibile",
-        "timestamp": "2026-12-01T15:12:25.477219"
+        "timestamp": "2026-12-01T18:53:53.628636"
       }
     ]
   },
@@ -28,10 +28,127 @@
       "dinner": "",
       "notes": ""
     },
-    "reminders": [],
+    "reminders": [
+      {
+        "id": "didup_0",
+        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683131"
+      },
+      {
+        "id": "didup_1",
+        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683220"
+      },
+      {
+        "id": "didup_2",
+        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683253"
+      },
+      {
+        "id": "didup_3",
+        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683281"
+      },
+      {
+        "id": "didup_4",
+        "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683311"
+      },
+      {
+        "id": "didup_5",
+        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683340"
+      },
+      {
+        "id": "didup_6",
+        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683368"
+      },
+      {
+        "id": "didup_7",
+        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683395"
+      },
+      {
+        "id": "didup_8",
+        "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683423"
+      },
+      {
+        "id": "didup_9",
+        "text": "📚 2026-12-05 (11:30-12:00) — Arte programmato Cortopassi e  Tallarico [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683456"
+      },
+      {
+        "id": "didup_10",
+        "text": "📚 2026-12-05 — Recupero di storia: Acci, Damazzi (orale). [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683486"
+      },
+      {
+        "id": "didup_11",
+        "text": "📚 2026-12-02 (07:30-08:00) — Scienze: inizio giro interrogazioni secondo calendario ( reazioni chimiche/fisiche, soluzioni e ph. Le distanze in astronomia. Il Bigbang e l'evoluzione universo. Le galassi",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-01T18:54:21.683515"
+      }
+    ],
     "calendar_events": {
-      "today": [],
-      "tomorrow": []
+      "today": [
+        {
+          "time": "tutto il giorno",
+          "event": "📅 Maurizio Germania",
+          "all_day": true,
+          "summary": "Maurizio Germania"
+        },
+        {
+          "time": "11:15",
+          "event": "📅 Pieruccionitallarico",
+          "all_day": false,
+          "summary": "Pieruccionitallarico"
+        },
+        {
+          "time": "17:00",
+          "event": "📅 Ada ginnastica",
+          "all_day": false,
+          "summary": "Ada ginnastica"
+        },
+        {
+          "time": "17:30",
+          "event": "📅 Pallavolo Flavio",
+          "all_day": false,
+          "summary": "Pallavolo Flavio"
+        }
+      ],
+      "tomorrow": [
+        {
+          "time": "16:00",
+          "event": "📅 SECONDARIA: Ricevimento generale - VALCHIUSA",
+          "all_day": false,
+          "summary": "SECONDARIA: Ricevimento generale - VALCHIUSA"
+        }
+      ]
     },
     "notes": "",
     "weather": {
@@ -41,7 +158,7 @@
         "temp_min": 1,
         "temp_max": 10,
         "icon": "03d",
-        "humidity": 56,
+        "humidity": 66,
         "wind_speed": 2,
         "precipitation_mm": 0.0
       },
@@ -49,7 +166,7 @@
         "date": "2026-12-02",
         "description": "Sereno",
         "temp_min": -1,
-        "temp_max": 8,
+        "temp_max": 9,
         "icon": "01d",
         "humidity": 0,
         "wind_speed": 0,
@@ -81,10 +198,10 @@
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 18.4,
-        "humidity": 64,
+        "temp": 18.2,
+        "humidity": 65,
         "battery": 74,
-        "last_update": "2026-12-01 14:16:48",
+        "last_update": "2026-12-01 18:17:29",
         "battery_warning": false
       }
     ],
@@ -292,13 +409,35 @@
       "avatar": "assets/images/maurizio.jpg",
       "today": {
         "date": "2026-12-01",
-        "schedule": [],
+        "schedule": [
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Maurizio Germania"
+          },
+          {
+            "time": "11:15",
+            "event": "📅 Pieruccionitallarico"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
+          }
+        ],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
         "date": "2026-12-02",
-        "schedule": [],
+        "schedule": [
+          {
+            "time": "16:00",
+            "event": "📅 SECONDARIA: Ricevimento generale - VALCHIUSA"
+          }
+        ],
         "status": ""
       },
       "personal_notes": ""
@@ -323,6 +462,22 @@
           {
             "time": "10:00",
             "event": "Scuola: 1B (3ª ora)"
+          },
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Maurizio Germania"
+          },
+          {
+            "time": "11:15",
+            "event": "📅 Pieruccionitallarico"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
           }
         ],
         "status": "👩‍🏫 Scuola Valchiusa — 3 ore",
@@ -346,6 +501,10 @@
           {
             "time": "13:00",
             "event": "Scuola: 2B (6ª ora)"
+          },
+          {
+            "time": "16:00",
+            "event": "📅 SECONDARIA: Ricevimento generale - VALCHIUSA"
           }
         ],
         "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
@@ -523,6 +682,14 @@
           {
             "time": "13:10",
             "event": "Ritorno: 🚆 Treno 13:31 (Stazione FS → 13:40 Altopascio)"
+          },
+          {
+            "time": "11:15",
+            "event": "📅 Pieruccionitallarico"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
           }
         ],
         "status": "🏫 Scuola — Uscita ~13:10",
@@ -844,11 +1011,235 @@
       "jazz_pick": null,
       "voti": {
         "updated": "2026-12-01",
-        "media_generale": null,
-        "totale_voti": 0,
-        "materie": []
+        "media_generale": 6.56,
+        "totale_voti": 19,
+        "materie": [
+          {
+            "materia": "ES.INT.1 MAZZOLA SAX",
+            "media": 7.0,
+            "n_voti": 1,
+            "ultimo_voto": "7",
+            "ultimo_data": "2026-11-30",
+            "voti": [
+              {
+                "data": "2026-11-30",
+                "voto": "7",
+                "tipo": "N",
+                "commento": "",
+                "valore": 7.0
+              }
+            ]
+          },
+          {
+            "materia": "ES.INT.2 PIERUCCIONI PIANOFORTE",
+            "media": 6.0,
+            "n_voti": 3,
+            "ultimo_voto": "5",
+            "ultimo_data": "2026-11-30",
+            "voti": [
+              {
+                "data": "2026-11-30",
+                "voto": "5",
+                "tipo": "N",
+                "commento": "",
+                "valore": 5.0
+              },
+              {
+                "data": "2026-11-16",
+                "voto": "7",
+                "tipo": "N",
+                "commento": "",
+                "valore": 7.0
+              },
+              {
+                "data": "2026-11-02",
+                "voto": "6",
+                "tipo": "N",
+                "commento": "",
+                "valore": 6.0
+              }
+            ]
+          },
+          {
+            "materia": "LING. LETT. ITALIANA",
+            "media": 6.25,
+            "n_voti": 2,
+            "ultimo_voto": "7½",
+            "ultimo_data": "2026-11-14",
+            "voti": [
+              {
+                "data": "2026-11-14",
+                "voto": "7½",
+                "tipo": "N",
+                "commento": "",
+                "valore": 7.5
+              },
+              {
+                "data": "2026-11-07",
+                "voto": "5",
+                "tipo": "S",
+                "commento": "",
+                "valore": 5.0
+              }
+            ]
+          },
+          {
+            "materia": "LINGUA STRANIERA-ING",
+            "media": 7.75,
+            "n_voti": 2,
+            "ultimo_voto": "9",
+            "ultimo_data": "2026-11-09",
+            "voti": [
+              {
+                "data": "2026-11-09",
+                "voto": "9",
+                "tipo": "N",
+                "commento": "",
+                "valore": 9.0
+              },
+              {
+                "data": "2026-10-14",
+                "voto": "6½",
+                "tipo": "S",
+                "commento": "",
+                "valore": 6.5
+              }
+            ]
+          },
+          {
+            "materia": "MATEMATICA",
+            "media": 6.75,
+            "n_voti": 2,
+            "ultimo_voto": "8-",
+            "ultimo_data": "2026-11-03",
+            "voti": [
+              {
+                "data": "2026-11-03",
+                "voto": "8-",
+                "tipo": "N",
+                "commento": "",
+                "valore": 7.75
+              },
+              {
+                "data": "2026-10-21",
+                "voto": "6-",
+                "tipo": "S",
+                "commento": "",
+                "valore": 5.75
+              }
+            ]
+          },
+          {
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "media": 8.25,
+            "n_voti": 1,
+            "ultimo_voto": "8+",
+            "ultimo_data": "2026-11-27",
+            "voti": [
+              {
+                "data": "2026-11-27",
+                "voto": "8+",
+                "tipo": "P",
+                "commento": "",
+                "valore": 8.25
+              }
+            ]
+          },
+          {
+            "materia": "SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA)",
+            "media": 6.25,
+            "n_voti": 1,
+            "ultimo_voto": "6+",
+            "ultimo_data": "2026-10-27",
+            "voti": [
+              {
+                "data": "2026-10-27",
+                "voto": "6+",
+                "tipo": "S",
+                "commento": "",
+                "valore": 6.25
+              }
+            ]
+          },
+          {
+            "materia": "STORIA DELLA MUSICA",
+            "media": 6.25,
+            "n_voti": 3,
+            "ultimo_voto": "7",
+            "ultimo_data": "2026-10-20",
+            "voti": [
+              {
+                "data": "2026-10-20",
+                "voto": "7",
+                "tipo": "N",
+                "commento": "Le novità dell'Ars Nova",
+                "valore": 7.0
+              },
+              {
+                "data": "2026-10-19",
+                "voto": "+",
+                "tipo": "N",
+                "commento": "",
+                "valore": null
+              },
+              {
+                "data": "2026-10-12",
+                "voto": "5½",
+                "tipo": "N",
+                "commento": "La linea del tempo e la classificazione delle voci: incertezze",
+                "valore": 5.5
+              }
+            ]
+          },
+          {
+            "materia": "STORIA E GEOGRAFIA",
+            "media": 5.75,
+            "n_voti": 2,
+            "ultimo_voto": "5",
+            "ultimo_data": "2026-11-02",
+            "voti": [
+              {
+                "data": "2026-11-02",
+                "voto": "5",
+                "tipo": "S",
+                "commento": "",
+                "valore": 5.0
+              },
+              {
+                "data": "2026-09-28",
+                "voto": "6½",
+                "tipo": "S",
+                "commento": "",
+                "valore": 6.5
+              }
+            ]
+          },
+          {
+            "materia": "TEORIA, ANALISI E COMPOSIZIONE",
+            "media": 6.5,
+            "n_voti": 2,
+            "ultimo_voto": "6-",
+            "ultimo_data": "2026-11-06",
+            "voti": [
+              {
+                "data": "2026-11-06",
+                "voto": "6-",
+                "tipo": "S",
+                "commento": "",
+                "valore": 5.75
+              },
+              {
+                "data": "2026-10-19",
+                "voto": "7+",
+                "tipo": "N",
+                "commento": "",
+                "valore": 7.25
+              }
+            ]
+          }
+        ]
       },
-      "personal_notes": "📝 2026-12-01: STORIA DELLA MUSICA: Interrogazioni sugli argomenti ripassati\n📝 2026-12-01: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare evoluzione stellare 62-67 + doma\n📝 2026-12-02: MATEMATICA: Es. 368, 369 pag. 137, es. 404 e 407 pag. 140\n📝 2026-12-02: LABORATORIO DI MUSICA D'INSIEME: Studiare a memoria le parti singole dell’Ave Verum, per facilitare \n📝 2026-12-02: LABORATORIO DI MUSICA D'INSIEME: LABORATORIO ARCHI JR\n📝 2026-12-03: STORIA E GEOGRAFIA: Storia: studiare i seguenti argomenti, confrontando gli appunti con le pagine de\n📝 2026-12-05: LING. LETT. ITALIANA: Vol.narrativa pag.168/171- ricercare il significato di riti di iniziazione e f"
+      "personal_notes": "📝 2026-12-01: STORIA DELLA MUSICA: Interrogazioni sugli argomenti ripassati\n📝 2026-12-01: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare evoluzione stellare 62-67 + doma\n📝 2026-12-02: MATEMATICA: Es. 368, 369 pag. 137, es. 404 e 407 pag. 140\n📝 2026-12-02: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare per interrogazioni programmate (\n📝 2026-12-02: LABORATORIO DI MUSICA D'INSIEME: Studiare a memoria le parti singole dell’Ave Verum, per facilitare \n📝 2026-12-02: LABORATORIO DI MUSICA D'INSIEME: LABORATORIO ARCHI JR\n📝 2026-12-03: STORIA E GEOGRAFIA: Storia: studiare i seguenti argomenti, confrontando gli appunti con le pagine de\n📝 2026-12-05: LING. LETT. ITALIANA: Vol.narrativa pag.168/171- ricercare il significato di riti di iniziazione e f"
     },
     "ada": {
       "display_name": "Ada",
@@ -866,6 +1257,14 @@
           {
             "time": "13:15",
             "event": "Uscita scuola (giorno corto)"
+          },
+          {
+            "time": "11:15",
+            "event": "📅 Pieruccionitallarico"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
           }
         ],
         "status": "🏫 Scuola — Uscita 13:15",
