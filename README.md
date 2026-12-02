@@ -10,7 +10,6 @@ Una dashboard familiare che si aggiorna automaticamente, pubblicata su GitHub Pa
 - **Sezioni condivise**: Meteo (Altopascio), Menu del Giorno (reset giornaliero), Promemoria, Note Familiari
 - **🌡️ Sensori Casa (Domoticz)**: temperatura, umidità e livello batteria per ogni stanza, con card colorate e icone dedicate, alert visivo batteria scarica
 - **📚 Registro Elettronico Flavio (Argo Didup)**: compiti della settimana, promemoria, integrati automaticamente nelle note personali e nei promemoria condivisi
-- **🎨 Registro Elettronico Ada (ClasseViva)**: lezioni di oggi/domani con argomenti, compiti, voti, bacheca, note disciplinari, assenze — tutto visualizzato nella scheda di Ada
 - **📅 Google Calendar (Famiglia)**: eventi dal calendario condiviso distribuiti automaticamente nelle schede dei membri
 - **🚏 Trasporti Flavio**: tabella raccomandazioni treni Lucca → Altopascio con evidenziazione del giorno corrente
 - **4 temi visivi**: Caldo 🌅, Freddo 🌊, Natura 🌿, Scuro 🌙 (salvato per browser)
@@ -231,7 +230,7 @@ La pagina è organizzata in sezioni verticali a larghezza piena:
 6. **Link Utili** — Barra orizzontale con link rapidi (registri, calendario, mail, trasporti)
 7. **Footer**
 
-> Le card dei membri occupano tutta la larghezza disponibile (no sidebar laterale), così anche la card di Ada con i dati ClasseViva ha lo stesso spazio delle altre.
+> Le card dei membri occupano tutta la larghezza disponibile (no sidebar laterale), così tutte le card hanno lo stesso spazio.
 
 ---
 
@@ -264,16 +263,6 @@ Integrazione con il registro elettronico Argo Didup Famiglia per il Liceo Passag
 
 Credenziali salvate in `.argo-credentials`.
 
-### 🎨 ClasseViva (Registro Ada)
-
-Integrazione con il registro elettronico ClasseViva (Spaggiari) per la scuola primaria.
-- **Lezioni di oggi/domani** con argomenti e docenti
-- **Compiti e impegni** (agenda 14 giorni)
-- **Voti** con colore indicativo
-- **Bacheca** comunicazioni scuola
-- **Note disciplinari** e **assenze**
-
-Credenziali salvate in `.classeviva-credentials`.
 
 ### 📅 Google Calendar
 
@@ -317,7 +306,6 @@ members
        ├── today       → date, schedule[], status, mood
        ├── tomorrow    → date, schedule[], status
        ├── transport[] → [solo Flavio] day, exit_time, mode, departure, arrival, notes
-       ├── school_data → [solo Ada] lezioni_oggi[], lezioni_domani[], agenda[], voti[], bacheca[], note[], assenze_count
        └── personal_notes
 ```
 

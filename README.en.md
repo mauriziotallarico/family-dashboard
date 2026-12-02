@@ -10,7 +10,6 @@ A self-updating family dashboard published on GitHub Pages, with a Telegram bot 
 - **Shared sections**: Weather (Altopascio), Menu of the Day (daily reset), Reminders, Family Notes
 - **🌡️ Home Sensors (Domoticz)**: temperature, humidity and battery level per room, with colored cards, room icons, and low-battery visual alerts
 - **📚 Flavio's School Register (Argo Didup)**: weekly homework, reminders — auto-integrated into personal notes and shared reminders
-- **🎨 Ada's School Register (ClasseViva)**: today/tomorrow lessons with topics, homework, grades, noticeboard, disciplinary notes, absences — all rendered in Ada's card
 - **📅 Google Calendar (Family)**: events from the shared family calendar automatically distributed to member cards
 - **🚏 Flavio's Transport**: recommended trains Lucca → Altopascio table with current-day highlighting
 - **4 visual themes**: Warm 🌅, Cool 🌊, Nature 🌿, Dark 🌙 (persisted per-browser)
@@ -231,7 +230,7 @@ The page is organized in full-width vertical sections:
 6. **Useful Links** — Horizontal bar with quick links (school registers, calendar, mail, transport)
 7. **Footer**
 
-> Member cards use the full available width (no sidebar), so Ada's card with ClasseViva data has the same space as the others.
+> Member cards use the full available width (no sidebar), so all cards get the same space.
 
 ---
 
@@ -262,14 +261,6 @@ Integration with the Argo Didup Famiglia electronic register for Liceo Passaglia
 - **Weekly homework** → Flavio's personal notes
 - **Reminders** → shared reminders section (past-due items filtered out)
 
-### 🎨 ClasseViva (Ada's School Register)
-
-Integration with the ClasseViva (Spaggiari) electronic register for primary school.
-- **Today/tomorrow lessons** with topics and teachers
-- **Homework and agenda** (14-day lookahead)
-- **Grades** with color indicator
-- **Noticeboard** communications
-- **Disciplinary notes** and **absences**
 
 ### 📅 Google Calendar
 
@@ -313,7 +304,6 @@ members
        ├── today       → date, schedule[], status, mood
        ├── tomorrow    → date, schedule[], status
        ├── transport[] → [Flavio only] day, exit_time, mode, departure, arrival, notes
-       ├── school_data → [Ada only] lezioni_oggi[], lezioni_domani[], agenda[], voti[], bacheca[], note[], assenze_count
        └── personal_notes
 ```
 
