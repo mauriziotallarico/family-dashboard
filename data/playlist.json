@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-02 15:07",
+  "generated": "2026-12-03 07:32",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-03",
+          "artist": "Shabaka Hutchings",
+          "track": "Black Meditation",
+          "album": "Wisdom of Elders",
+          "year": "2016",
+          "context": "Spiritual jazz moderno dall'Inghilterra — Shabaka è la nuova voce del jazz UK.",
+          "youtube_url": "https://www.youtube.com/watch?v=0-VWlZ2LJ6k"
+        },
         {
           "type": "track",
           "date": "2026-12-02",
