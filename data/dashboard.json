@@ -1,9 +1,15 @@
 {
   "_meta": {
-    "last_updated": "2026-12-04T07:30:33.742642",
+    "last_updated": "2026-12-04T15:03:28.571293",
     "version": "2.1",
     "updated_by": "picoclaw",
-    "fetch_errors": []
+    "fetch_errors": [
+      {
+        "source": "Registro Flavio (Argo Didup)",
+        "message": "Nessun dato ricevuto — il registro potrebbe essere irraggiungibile",
+        "timestamp": "2026-12-04T15:01:57.451344"
+      }
+    ]
   },
   "config": {
     "family_name": "Tallarico",
@@ -22,99 +28,7 @@
       "dinner": "",
       "notes": ""
     },
-    "reminders": [
-      {
-        "id": "didup_0",
-        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742140"
-      },
-      {
-        "id": "didup_1",
-        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742238"
-      },
-      {
-        "id": "didup_2",
-        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742270"
-      },
-      {
-        "id": "didup_3",
-        "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742299"
-      },
-      {
-        "id": "didup_4",
-        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742328"
-      },
-      {
-        "id": "didup_5",
-        "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742356"
-      },
-      {
-        "id": "didup_6",
-        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742383"
-      },
-      {
-        "id": "didup_7",
-        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742411"
-      },
-      {
-        "id": "didup_8",
-        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742444"
-      },
-      {
-        "id": "didup_9",
-        "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742473"
-      },
-      {
-        "id": "didup_10",
-        "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742500"
-      },
-      {
-        "id": "didup_11",
-        "text": "📚 2026-12-05 (11:30-12:00) — Arte programmato Cortopassi e  Tallarico [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742529"
-      },
-      {
-        "id": "didup_12",
-        "text": "📚 2026-12-05 — Recupero di storia: Acci, Damazzi (orale). [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-04T07:30:33.742556"
-      }
-    ],
+    "reminders": [],
     "calendar_events": {
       "today": [
         {
@@ -159,16 +73,16 @@
         "temp_min": -6,
         "temp_max": 7,
         "icon": "50d",
-        "humidity": 96,
-        "wind_speed": 3,
+        "humidity": 52,
+        "wind_speed": 2,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
         "date": "2026-12-05",
-        "description": "Prevalentemente sereno",
-        "temp_min": -1,
-        "temp_max": 10,
-        "icon": "02d",
+        "description": "Nebbia",
+        "temp_min": -4,
+        "temp_max": 9,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -200,9 +114,9 @@
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
         "temp": 18.4,
-        "humidity": 57,
+        "humidity": 59,
         "battery": 75,
-        "last_update": "2026-12-04 07:28:06",
+        "last_update": "2026-12-04 14:29:19",
         "battery_warning": false
       }
     ],
@@ -981,268 +895,14 @@
           }
         ]
       },
-      "jazz_pick": {
-        "artist": "Nubya Garcia",
-        "track": "Source",
-        "album": "SOURCE",
-        "year": "2020",
-        "context": "Tenor sax potente dalla scena londinese — jazz, dub e afrobeat si fondono.",
-        "youtube_url": "https://www.youtube.com/watch?v=vL4Ae5ORq24"
-      },
+      "jazz_pick": null,
       "voti": {
         "updated": "2026-12-04",
-        "media_generale": 6.42,
-        "totale_voti": 21,
-        "materie": [
-          {
-            "materia": "ES.INT.1 MAZZOLA SAX",
-            "media": 7.0,
-            "n_voti": 1,
-            "ultimo_voto": "7",
-            "ultimo_data": "2026-11-30",
-            "voti": [
-              {
-                "data": "2026-11-30",
-                "voto": "7",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.0
-              }
-            ]
-          },
-          {
-            "materia": "ES.INT.2 PIERUCCIONI PIANOFORTE",
-            "media": 6.0,
-            "n_voti": 3,
-            "ultimo_voto": "5",
-            "ultimo_data": "2026-11-30",
-            "voti": [
-              {
-                "data": "2026-11-30",
-                "voto": "5",
-                "tipo": "N",
-                "commento": "",
-                "valore": 5.0
-              },
-              {
-                "data": "2026-11-16",
-                "voto": "7",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.0
-              },
-              {
-                "data": "2026-11-02",
-                "voto": "6",
-                "tipo": "N",
-                "commento": "",
-                "valore": 6.0
-              }
-            ]
-          },
-          {
-            "materia": "LABORATORIO DI MUSICA D'INSIEME",
-            "media": 7.5,
-            "n_voti": 1,
-            "ultimo_voto": "7½",
-            "ultimo_data": "2026-12-02",
-            "voti": [
-              {
-                "data": "2026-12-02",
-                "voto": "7½",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.5
-              }
-            ]
-          },
-          {
-            "materia": "LING. LETT. ITALIANA",
-            "media": 6.25,
-            "n_voti": 2,
-            "ultimo_voto": "7½",
-            "ultimo_data": "2026-11-14",
-            "voti": [
-              {
-                "data": "2026-11-14",
-                "voto": "7½",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.5
-              },
-              {
-                "data": "2026-11-07",
-                "voto": "5",
-                "tipo": "S",
-                "commento": "",
-                "valore": 5.0
-              }
-            ]
-          },
-          {
-            "materia": "LINGUA STRANIERA-ING",
-            "media": 7.75,
-            "n_voti": 2,
-            "ultimo_voto": "9",
-            "ultimo_data": "2026-11-09",
-            "voti": [
-              {
-                "data": "2026-11-09",
-                "voto": "9",
-                "tipo": "N",
-                "commento": "",
-                "valore": 9.0
-              },
-              {
-                "data": "2026-10-14",
-                "voto": "6½",
-                "tipo": "S",
-                "commento": "",
-                "valore": 6.5
-              }
-            ]
-          },
-          {
-            "materia": "MATEMATICA",
-            "media": 6.75,
-            "n_voti": 2,
-            "ultimo_voto": "8-",
-            "ultimo_data": "2026-11-03",
-            "voti": [
-              {
-                "data": "2026-11-03",
-                "voto": "8-",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.75
-              },
-              {
-                "data": "2026-10-21",
-                "voto": "6-",
-                "tipo": "S",
-                "commento": "",
-                "valore": 5.75
-              }
-            ]
-          },
-          {
-            "materia": "SCIENZE MOTORIE E SPORTIVE",
-            "media": 8.25,
-            "n_voti": 1,
-            "ultimo_voto": "8+",
-            "ultimo_data": "2026-11-27",
-            "voti": [
-              {
-                "data": "2026-11-27",
-                "voto": "8+",
-                "tipo": "P",
-                "commento": "",
-                "valore": 8.25
-              }
-            ]
-          },
-          {
-            "materia": "SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA)",
-            "media": 6.25,
-            "n_voti": 1,
-            "ultimo_voto": "6+",
-            "ultimo_data": "2026-10-27",
-            "voti": [
-              {
-                "data": "2026-10-27",
-                "voto": "6+",
-                "tipo": "S",
-                "commento": "",
-                "valore": 6.25
-              }
-            ]
-          },
-          {
-            "materia": "STORIA DELLA MUSICA",
-            "media": 6.25,
-            "n_voti": 3,
-            "ultimo_voto": "7",
-            "ultimo_data": "2026-10-20",
-            "voti": [
-              {
-                "data": "2026-10-20",
-                "voto": "7",
-                "tipo": "N",
-                "commento": "Le novità dell'Ars Nova",
-                "valore": 7.0
-              },
-              {
-                "data": "2026-10-19",
-                "voto": "+",
-                "tipo": "N",
-                "commento": "",
-                "valore": null
-              },
-              {
-                "data": "2026-10-12",
-                "voto": "5½",
-                "tipo": "N",
-                "commento": "La linea del tempo e la classificazione delle voci: incertezze",
-                "valore": 5.5
-              }
-            ]
-          },
-          {
-            "materia": "STORIA E GEOGRAFIA",
-            "media": 4.83,
-            "n_voti": 3,
-            "ultimo_voto": "3",
-            "ultimo_data": "2026-11-28",
-            "voti": [
-              {
-                "data": "2026-11-28",
-                "voto": "3",
-                "tipo": "S",
-                "commento": "Nella verifica scritta, articolata in tre domande aperte, l’alunno/a ha evidenziato gravi lacune. La prima risposta è risultata del tutto errata, avendo presentato la teoria di Darwin come contrapposta all'evoluzione. La seconda, sebbene più estesa, è apparsa incompleta e sostanzialmente sbagliata a causa della confusione tra il processo di ominazione e le migrazioni, una difficoltà già emersa nella prova precedente e corretta in classe a voce. Solo nella terza risposta, relativa alla rivoluzione del Neolitico, il contenuto è risultato abbastanza corretto, pur mancando un'adeguata organizzazione, raggiungendo un livello più che sufficiente. Nel complesso però la prova risulta gravemente insufficiente.",
-                "valore": 3.0
-              },
-              {
-                "data": "2026-11-02",
-                "voto": "5",
-                "tipo": "S",
-                "commento": "",
-                "valore": 5.0
-              },
-              {
-                "data": "2026-09-28",
-                "voto": "6½",
-                "tipo": "S",
-                "commento": "",
-                "valore": 6.5
-              }
-            ]
-          },
-          {
-            "materia": "TEORIA, ANALISI E COMPOSIZIONE",
-            "media": 6.5,
-            "n_voti": 2,
-            "ultimo_voto": "6-",
-            "ultimo_data": "2026-11-06",
-            "voti": [
-              {
-                "data": "2026-11-06",
-                "voto": "6-",
-                "tipo": "S",
-                "commento": "",
-                "valore": 5.75
-              },
-              {
-                "data": "2026-10-19",
-                "voto": "7+",
-                "tipo": "N",
-                "commento": "",
-                "valore": 7.25
-              }
-            ]
-          }
-        ]
+        "media_generale": null,
+        "totale_voti": 0,
+        "materie": []
       },
-      "personal_notes": "📝 2026-12-05: LING. LETT. ITALIANA: Vol.narrativa pag.168/171- ricercare il significato di riti di iniziazione e f\n📝 2026-12-05: LING. LETT. ITALIANA: Vol. Narrativa pag.193/196 con esercizi , descrizione del termine EMPATIA e su\n📝 2026-12-09: MATEMATICA: Es. 324 pag. 132 es. 361 pag. 135, es. 407 pag. 140, es. 444 pag. 145\n📝 2026-12-09: LINGUA STRANIERA-ING: p 54 n1,2,3,4,  p 55 n 2\n📝 2026-12-09: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche il Sole (struttura) e pian\n📝 2026-12-09: LABORATORIO DI MUSICA D'INSIEME: Inviare registrazione dei brani \"And so it goes\", \"O Love\"\n📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d"
+      "personal_notes": "Nessun compito registrato"
     },
     "ada": {
       "display_name": "Ada",
