@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "last_updated": "2026-12-04T15:03:28.571293",
+    "last_updated": "2026-12-04T15:06:48.836889",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [
       {
         "source": "Registro Flavio (Argo Didup)",
         "message": "Nessun dato ricevuto — il registro potrebbe essere irraggiungibile",
-        "timestamp": "2026-12-04T15:01:57.451344"
+        "timestamp": "2026-12-04T15:05:20.685366"
       }
     ]
   },
@@ -895,7 +895,14 @@
           }
         ]
       },
-      "jazz_pick": null,
+      "jazz_pick": {
+        "artist": "Nubya Garcia",
+        "track": "Source",
+        "album": "SOURCE",
+        "year": "2020",
+        "context": "Tenor sax potente dalla scena londinese — jazz, dub e afrobeat si fondono.",
+        "youtube_url": "https://www.youtube.com/watch?v=vL4Ae5ORq24"
+      },
       "voti": {
         "updated": "2026-12-04",
         "media_generale": null,
