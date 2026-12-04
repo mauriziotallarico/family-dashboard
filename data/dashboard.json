@@ -1,15 +1,9 @@
 {
   "_meta": {
-    "last_updated": "2026-12-04T16:05:02.306978",
+    "last_updated": "2026-12-04T16:08:09.435722",
     "version": "2.1",
     "updated_by": "picoclaw",
-    "fetch_errors": [
-      {
-        "source": "Registro Flavio (Argo Didup)",
-        "message": "Nessun dato ricevuto — il registro potrebbe essere irraggiungibile",
-        "timestamp": "2026-12-04T16:04:18.950673"
-      }
-    ]
+    "fetch_errors": []
   },
   "config": {
     "family_name": "Tallarico",
@@ -28,7 +22,113 @@
       "dinner": "",
       "notes": ""
     },
-    "reminders": [],
+    "reminders": [
+      {
+        "id": "didup_0",
+        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435144"
+      },
+      {
+        "id": "didup_1",
+        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435243"
+      },
+      {
+        "id": "didup_2",
+        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435276"
+      },
+      {
+        "id": "didup_3",
+        "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435306"
+      },
+      {
+        "id": "didup_4",
+        "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435336"
+      },
+      {
+        "id": "didup_5",
+        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435366"
+      },
+      {
+        "id": "didup_6",
+        "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435394"
+      },
+      {
+        "id": "didup_7",
+        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435421"
+      },
+      {
+        "id": "didup_8",
+        "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435449"
+      },
+      {
+        "id": "didup_9",
+        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435477"
+      },
+      {
+        "id": "didup_10",
+        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435505"
+      },
+      {
+        "id": "didup_11",
+        "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435534"
+      },
+      {
+        "id": "didup_12",
+        "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435568"
+      },
+      {
+        "id": "didup_13",
+        "text": "📚 2026-12-05 (11:30-12:00) — Arte programmato Cortopassi e  Tallarico [M. LORENZINI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435596"
+      },
+      {
+        "id": "didup_14",
+        "text": "📚 2026-12-05 — Recupero di storia: Acci, Damazzi (orale). [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-04T16:08:09.435625"
+      }
+    ],
     "calendar_events": {
       "today": [
         {
@@ -1156,7 +1256,7 @@
           }
         ]
       },
-      "personal_notes": "Nessun compito registrato"
+      "personal_notes": "📝 2026-12-05: LING. LETT. ITALIANA: Vol.narrativa pag.168/171- ricercare il significato di riti di iniziazione e f\n📝 2026-12-05: LING. LETT. ITALIANA: Vol. Narrativa pag.193/196 con esercizi , descrizione del termine EMPATIA e su\n📝 2026-12-09: MATEMATICA: Es. 324 pag. 132 es. 361 pag. 135, es. 407 pag. 140, es. 444 pag. 145\n📝 2026-12-09: LINGUA STRANIERA-ING: p 54 n1,2,3,4,  p 55 n 2\n📝 2026-12-09: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche il Sole (struttura) e pian\n📝 2026-12-09: LABORATORIO DI MUSICA D'INSIEME: Inviare registrazione dei brani \"And so it goes\", \"O Love\"\n📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d\n📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi "
     },
     "ada": {
       "display_name": "Ada",
