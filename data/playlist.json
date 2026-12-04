@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-03 07:32",
+  "generated": "2026-12-04 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-04",
+          "artist": "Nubya Garcia",
+          "track": "Source",
+          "album": "SOURCE",
+          "year": "2020",
+          "context": "Tenor sax potente dalla scena londinese — jazz, dub e afrobeat si fondono.",
+          "youtube_url": "https://www.youtube.com/watch?v=vL4Ae5ORq24"
+        },
         {
           "type": "track",
           "date": "2026-12-03",
