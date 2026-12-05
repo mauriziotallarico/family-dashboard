@@ -530,6 +530,33 @@
     }
     .badge-reset { background: #fef3c7; color: #92400e; }
 
+
+    /* ===== SENSORS HISTORY ===== */
+    .sh-wrap { margin-top: 1.25rem; border-top: 1px solid var(--border); padding-top: 1rem; }
+    .sh-toolbar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-bottom:.6rem; }
+    .sh-title { font-weight:600; color:var(--text-primary); margin-right:auto; font-size:.95rem; }
+    .sh-btn { border:1px solid var(--border); background:var(--bg); color:var(--text-secondary);
+      border-radius:999px; padding:.25rem .75rem; font-size:.8rem; cursor:pointer; font-family:inherit; }
+    .sh-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .sh-legend { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.4rem; }
+    .sh-leg { display:inline-flex; align-items:center; gap:.35rem; font-size:.8rem; cursor:pointer;
+      border:1px solid var(--border); border-radius:999px; padding:.15rem .6rem; color:var(--text-primary);
+      background:var(--bg-card); user-select:none; }
+    .sh-leg.off { opacity:.35; }
+    .sh-dot { width:10px; height:10px; border-radius:50%; }
+    .sh-chart { position:relative; width:100%; }
+    .sh-chart svg { width:100%; height:260px; display:block; }
+    .sh-chart .axis { stroke:var(--border); }
+    .sh-chart .grid { stroke:var(--border); stroke-dasharray:2 4; }
+    .sh-chart text { fill:var(--text-secondary); font-size:11px; font-family:var(--font-main); }
+    .sh-tip { position:absolute; pointer-events:none; background:var(--bg-card); border:1px solid var(--border);
+      border-radius:8px; padding:.4rem .6rem; font-size:.75rem; box-shadow:var(--shadow); color:var(--text-primary);
+      white-space:nowrap; display:none; z-index:5; }
+    .sh-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:.5rem; margin-top:.6rem; }
+    .sh-stat { font-size:.78rem; color:var(--text-secondary); border-left:3px solid; padding-left:.5rem; }
+    .sh-stat b { color:var(--text-primary); }
+    .sh-note { font-size:.72rem; color:var(--text-light); margin-top:.4rem; }
+
     /* ===== SENSORS (Domoticz) ===== */
     .sensors-grid {
       display: grid;
@@ -1144,6 +1171,20 @@
           <div class="skeleton" style="height:100px"></div>
           <div class="skeleton" style="height:100px"></div>
         </div>
+        <div class="sh-wrap" id="sensors-history" style="display:none">
+          <div class="sh-toolbar">
+            <span class="sh-title">📈 Storico temperature</span>
+            <button class="sh-btn" data-r="3d">3 giorni</button>
+            <button class="sh-btn active" data-r="1m">1 mese</button>
+            <button class="sh-btn" data-r="1y">1 anno</button>
+            <button class="sh-btn" data-r="all">Tutto</button>
+            <button class="sh-btn" data-m="hu" title="Mostra umidità">💧</button>
+          </div>
+          <div class="sh-legend" id="sh-legend"></div>
+          <div class="sh-chart" id="sh-chart"><div class="sh-tip" id="sh-tip"></div></div>
+          <div class="sh-stats" id="sh-stats"></div>
+          <div class="sh-note" id="sh-note"></div>
+        </div>
       </div>
     </div>
 
@@ -1656,6 +1697,164 @@ function formatSensorTime(timeStr) {
   return timeStr;
 }
 
+
+// ===== SENSORS HISTORY (grafico SVG, senza librerie) =====
+const SH_COLORS = { '2': '#f59e0b', '3': '#3b82f6', '4': '#e11d48' };
+const SH = { data: null, range: '1m', metric: 'te', hidden: new Set() };
+
+async function loadSensorsHistory() {
+  try {
+    const res = await fetch(`data/sensors_history.json?t=${Math.floor(Date.now()/60000)}`);
+    if (!res.ok) return;
+    SH.data = await res.json();
+    if (!SH.data.sensors || !SH.data.sensors.length) return;
+    document.getElementById('sensors-history').style.display = '';
+    document.querySelectorAll('#sensors-history .sh-btn').forEach(b => b.onclick = () => {
+      if (b.dataset.r) {
+        SH.range = b.dataset.r;
+        document.querySelectorAll('#sensors-history .sh-btn[data-r]').forEach(x => x.classList.toggle('active', x === b));
+      } else {
+        SH.metric = SH.metric === 'te' ? 'hu' : 'te';
+        b.classList.toggle('active', SH.metric === 'hu');
+      }
+      drawSensorsHistory();
+    });
+    if (!SH.bound) { SH.bound = true; window.addEventListener('resize', () => drawSensorsHistory()); }
+    drawSensorsHistory();
+  } catch (e) { console.warn('sensors history', e); }
+}
+
+function shParse(d) { // "2026-12-05" o "2026-12-05 20:25"
+  const [a, b] = d.split(' ');
+  const [y, m, g] = a.split('-').map(Number);
+  const [h, mi] = (b || '12:00').split(':').map(Number);
+  return new Date(y, m - 1, g, h, mi).getTime();
+}
+
+function shSeries() {
+  const now = Date.now(), DAY = 86400000;
+  const from = { '3d': now - 3 * DAY, '1m': now - 31 * DAY, '1y': now - 366 * DAY, all: 0 }[SH.range];
+  const fine = SH.range === '3d';
+  return SH.data.sensors.map(s => {
+    let pts;
+    if (fine) {
+      pts = s.recent.map(r => ({ t: shParse(r[0]), v: SH.metric === 'te' ? r[1] : r[2] }));
+    } else {
+      pts = s.daily.map(r => ({ t: shParse(r[0]), v: SH.metric === 'te' ? r[2] : r[4],
+                                lo: SH.metric === 'te' ? r[1] : null, hi: SH.metric === 'te' ? r[3] : null }));
+    }
+    pts = pts.filter(p => p.t >= from && p.v !== null);
+    return { id: s.id, name: s.name, icon: s.icon, color: SH_COLORS[s.id] || '#888', pts,
+             gap: fine ? 20 * 60000 : 1.5 * DAY };
+  });
+}
+
+function drawSensorsHistory() {
+  if (!SH.data) return;
+  const box = document.getElementById('sh-chart');
+  const tip = document.getElementById('sh-tip');
+  const series = shSeries();
+  const unit = SH.metric === 'te' ? '°C' : '%';
+
+  // legenda
+  document.getElementById('sh-legend').innerHTML = series.map(s =>
+    `<span class="sh-leg ${SH.hidden.has(s.id) ? 'off' : ''}" data-id="${s.id}">
+       <span class="sh-dot" style="background:${s.color}"></span>${s.icon} ${escapeHTML(s.name)}</span>`).join('');
+  document.querySelectorAll('#sh-legend .sh-leg').forEach(el => el.onclick = () => {
+    const id = el.dataset.id; SH.hidden.has(id) ? SH.hidden.delete(id) : SH.hidden.add(id); drawSensorsHistory();
+  });
+
+  const vis = series.filter(s => !SH.hidden.has(s.id) && s.pts.length);
+  const W = Math.max(box.clientWidth, 300), H = 260, L = 38, R = 10, T = 10, B = 26;
+  if (!vis.length) {
+    box.querySelector('svg')?.remove();
+    box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}"><text x="${W/2}" y="${H/2}" text-anchor="middle">Nessun dato nel periodo</text></svg>`);
+    document.getElementById('sh-stats').innerHTML = '';
+    return;
+  }
+  let tMin = Infinity, tMax = -Infinity, vMin = Infinity, vMax = -Infinity;
+  const band = SH.range !== '3d' && SH.metric === 'te' && vis.length === 1;
+  vis.forEach(s => s.pts.forEach(p => {
+    tMin = Math.min(tMin, p.t); tMax = Math.max(tMax, p.t);
+    const lo = band && p.lo != null ? p.lo : p.v, hi = band && p.hi != null ? p.hi : p.v;
+    vMin = Math.min(vMin, lo); vMax = Math.max(vMax, hi);
+  }));
+  if (tMax === tMin) tMax = tMin + 3600000;
+  const pad = Math.max(0.5, (vMax - vMin) * 0.08);
+  vMin = Math.floor(vMin - pad); vMax = Math.ceil(vMax + pad);
+  const x = t => L + (t - tMin) / (tMax - tMin) * (W - L - R);
+  const y = v => T + (1 - (v - vMin) / (vMax - vMin)) * (H - T - B);
+
+  let g = '';
+  // griglia Y
+  const stepV = Math.max(1, Math.ceil((vMax - vMin) / 6));
+  for (let v = Math.ceil(vMin); v <= vMax; v += stepV)
+    g += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 5}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  // etichette X
+  const nX = Math.max(2, Math.floor((W - L - R) / 90));
+  for (let i = 0; i <= nX; i++) {
+    const t = tMin + (tMax - tMin) * i / nX, d = new Date(t);
+    const lab = SH.range === '3d' ? d.toLocaleString('it-IT', { weekday: 'short', hour: '2-digit', minute: '2-digit' })
+      : (SH.range === '1m' ? d.toLocaleDateString('it-IT', { day: '2-digit', month: 'short' })
+      : d.toLocaleDateString('it-IT', { month: 'short', year: '2-digit' }));
+    g += `<text x="${x(t)}" y="${H - 8}" text-anchor="${i === 0 ? 'start' : i === nX ? 'end' : 'middle'}">${lab}</text>`;
+  }
+  g += `<line class="axis" x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+
+  const segs = s => { const out = []; let cur = [];
+    s.pts.forEach((p, i) => { if (i && p.t - s.pts[i - 1].t > s.gap) { out.push(cur); cur = []; } cur.push(p); });
+    if (cur.length) out.push(cur); return out; };
+
+  vis.forEach(s => {
+    segs(s).forEach(seg => {
+      if (band) {
+        const up = seg.filter(p => p.hi != null && p.lo != null);
+        if (up.length > 1) g += `<path d="M${up.map(p => `${x(p.t)},${y(p.hi)}`).join('L')}L${up.slice().reverse().map(p => `${x(p.t)},${y(p.lo)}`).join('L')}Z" fill="${s.color}" opacity=".15"/>`;
+      }
+      if (seg.length === 1) g += `<circle cx="${x(seg[0].t)}" cy="${y(seg[0].v)}" r="2" fill="${s.color}"/>`;
+      else g += `<path d="M${seg.map(p => `${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join('L')}" fill="none" stroke="${s.color}" stroke-width="1.8" stroke-linejoin="round"/>`;
+    });
+  });
+  g += `<line id="sh-cross" class="axis" y1="${T}" y2="${H - B}" x1="-10" x2="-10"/>`;
+  box.querySelector('svg')?.remove();
+  box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${g}</svg>`);
+
+  // tooltip
+  const svg = box.querySelector('svg'), cross = svg.querySelector('#sh-cross');
+  svg.onmousemove = svg.ontouchmove = ev => {
+    const r = svg.getBoundingClientRect(), cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * W / r.width;
+    if (cx < L || cx > W - R) { tip.style.display = 'none'; return; }
+    const t = tMin + (cx - L) / (W - L - R) * (tMax - tMin);
+    const rows = vis.map(s => { let best = null;
+      s.pts.forEach(p => { if (!best || Math.abs(p.t - t) < Math.abs(best.t - t)) best = p; });
+      return best && Math.abs(best.t - t) <= s.gap ? { s, p: best } : null; }).filter(Boolean);
+    if (!rows.length) { tip.style.display = 'none'; return; }
+    const d = new Date(rows[0].p.t);
+    const when = SH.range === '3d' ? d.toLocaleString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
+      : d.toLocaleDateString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
+    tip.innerHTML = `<b>${when}</b><br>` + rows.map(({ s, p }) =>
+      `<span style="color:${s.color}">●</span> ${escapeHTML(s.name)}: <b>${p.v.toFixed(1)}${unit}</b>` +
+      (p.lo != null && p.hi != null ? ` <span style="opacity:.7">(${p.lo.toFixed(1)}–${p.hi.toFixed(1)})</span>` : '')).join('<br>');
+    tip.style.display = 'block';
+    const px = cx * r.width / W;
+    tip.style.left = Math.min(px + 12, r.width - tip.offsetWidth - 4) + 'px';
+    tip.style.top = '8px';
+    cross.setAttribute('x1', cx); cross.setAttribute('x2', cx);
+  };
+  svg.onmouseleave = () => { tip.style.display = 'none'; cross.setAttribute('x1', -10); cross.setAttribute('x2', -10); };
+
+  // statistiche del periodo
+  document.getElementById('sh-stats').innerHTML = vis.map(s => {
+    const vs = s.pts.map(p => p.v), lo = s.pts.map(p => p.lo ?? p.v), hi = s.pts.map(p => p.hi ?? p.v);
+    const avg = vs.reduce((a, b) => a + b, 0) / vs.length;
+    return `<div class="sh-stat" style="border-color:${s.color}">${s.icon} <b>${escapeHTML(s.name)}</b><br>
+      media <b>${avg.toFixed(1)}${unit}</b> · min ${Math.min(...lo).toFixed(1)} · max ${Math.max(...hi).toFixed(1)}</div>`;
+  }).join('');
+  document.getElementById('sh-note').textContent =
+    (SH.range === '3d' ? 'Dati ogni 5 minuti. ' : 'Media giornaliera' + (band ? ' con fascia min–max. ' : ' (nascondi le altre stanze per vedere la fascia min–max). ')) +
+    `Clicca sulle stanze per mostrarle o nasconderle. Aggiornato: ${SH.data.generated}.`;
+}
+
 // ===== MEMBER CARDS =====
 const MEMBER_ORDER = ['maurizio','alessandra','flavio','ada'];
 
@@ -1987,6 +2186,7 @@ function renderDashboard(data) {
     // Sensors
     if (data.shared && data.shared.sensors) {
       renderSensors(data.shared.sensors);
+      loadSensorsHistory();
     } else {
       document.getElementById('sensors-card').style.display = 'none';
     }
