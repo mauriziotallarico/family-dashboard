@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-04T16:08:09.435722",
+    "last_updated": "2026-12-05T07:55:56.865295",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": []
@@ -17,7 +17,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -28,161 +28,136 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435144"
+        "added_at": "2026-12-05T07:55:56.864636"
       },
       {
         "id": "didup_1",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435243"
+        "added_at": "2026-12-05T07:55:56.864758"
       },
       {
         "id": "didup_2",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435276"
+        "added_at": "2026-12-05T07:55:56.864802"
       },
       {
         "id": "didup_3",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435306"
+        "added_at": "2026-12-05T07:55:56.864833"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435336"
+        "added_at": "2026-12-05T07:55:56.864863"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435366"
+        "added_at": "2026-12-05T07:55:56.864892"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435394"
+        "added_at": "2026-12-05T07:55:56.864921"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435421"
+        "added_at": "2026-12-05T07:55:56.864949"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435449"
+        "added_at": "2026-12-05T07:55:56.864976"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435477"
+        "added_at": "2026-12-05T07:55:56.865047"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435505"
+        "added_at": "2026-12-05T07:55:56.865077"
       },
       {
         "id": "didup_11",
         "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435534"
+        "added_at": "2026-12-05T07:55:56.865107"
       },
       {
         "id": "didup_12",
         "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435568"
+        "added_at": "2026-12-05T07:55:56.865135"
       },
       {
         "id": "didup_13",
         "text": "📚 2026-12-05 (11:30-12:00) — Arte programmato Cortopassi e  Tallarico [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435596"
+        "added_at": "2026-12-05T07:55:56.865167"
       },
       {
         "id": "didup_14",
         "text": "📚 2026-12-05 — Recupero di storia: Acci, Damazzi (orale). [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-04T16:08:09.435625"
+        "added_at": "2026-12-05T07:55:56.865196"
       }
     ],
     "calendar_events": {
       "today": [
-        {
-          "time": "09:15",
-          "event": "📅 Colloqui Storia",
-          "all_day": false,
-          "summary": "Colloqui Storia"
-        },
-        {
-          "time": "15:00",
-          "event": "📅 Batteria Flavio",
-          "all_day": false,
-          "summary": "Batteria Flavio"
-        },
-        {
-          "time": "16:10",
-          "event": "📅 Flavio Pallavolo",
-          "all_day": false,
-          "summary": "Flavio Pallavolo"
-        },
-        {
-          "time": "17:00",
-          "event": "📅 Ada ginnastica",
-          "all_day": false,
-          "summary": "Ada ginnastica"
-        }
-      ],
-      "tomorrow": [
         {
           "time": "11:00",
           "event": "📅 Catechismo Ada",
           "all_day": false,
           "summary": "Catechismo Ada"
         }
-      ]
+      ],
+      "tomorrow": []
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "description": "Nebbia",
-        "temp_min": -6,
-        "temp_max": 7,
+        "temp_min": -2,
+        "temp_max": 10,
         "icon": "50d",
-        "humidity": 58,
+        "humidity": 98,
         "wind_speed": 2,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-05",
-        "description": "Nebbia",
-        "temp_min": -4,
-        "temp_max": 9,
-        "icon": "50d",
+        "date": "2026-12-06",
+        "description": "Sereno",
+        "temp_min": 1,
+        "temp_max": 13,
+        "icon": "01d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -193,30 +168,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.0,
-        "humidity": 70,
-        "battery": 75,
-        "last_update": "2026-11-28 14:06:54",
+        "temp": 17.5,
+        "humidity": 75,
+        "battery": 56,
+        "last_update": "2026-12-05 07:51:13",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 18.3,
+        "temp": 14.9,
         "humidity": 79,
-        "battery": 36,
-        "last_update": "2026-11-27 19:02:04",
+        "battery": 96,
+        "last_update": "2026-12-05 07:41:15",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 18.6,
-        "humidity": 59,
-        "battery": 75,
-        "last_update": "2026-12-04 15:29:29",
+        "temp": 18.4,
+        "humidity": 58,
+        "battery": 74,
+        "last_update": "2026-12-05 07:01:52",
         "battery_warning": false
       }
     ],
@@ -423,29 +398,6 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-04",
-        "schedule": [
-          {
-            "time": "09:15",
-            "event": "📅 Colloqui Storia"
-          },
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "16:10",
-            "event": "📅 Flavio Pallavolo"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          }
-        ],
-        "status": "💼 Lavoro",
-        "mood": "😊"
-      },
-      "tomorrow": {
         "date": "2026-12-05",
         "schedule": [
           {
@@ -453,6 +405,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "💼 Lavoro",
+        "mood": "😊"
+      },
+      "tomorrow": {
+        "date": "2026-12-06",
+        "schedule": [],
         "status": ""
       },
       "personal_notes": ""
@@ -464,45 +422,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-04",
-        "schedule": [
-          {
-            "time": "09:00",
-            "event": "Scuola: 2B (2ª ora)"
-          },
-          {
-            "time": "10:00",
-            "event": "Scuola: 2B (3ª ora)"
-          },
-          {
-            "time": "11:00",
-            "event": "Scuola: 1B (4ª ora)"
-          },
-          {
-            "time": "12:00",
-            "event": "Scuola: 1B (5ª ora)"
-          },
-          {
-            "time": "09:15",
-            "event": "📅 Colloqui Storia"
-          },
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "16:10",
-            "event": "📅 Flavio Pallavolo"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          }
-        ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-05",
         "schedule": [
           {
@@ -510,6 +429,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-06",
+        "schedule": [],
         "status": "🏠 A casa"
       },
       "full_schedule": {
@@ -660,37 +585,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-04",
-        "schedule": [
-          {
-            "time": "08:10",
-            "event": "TAC (2h) — Meli A."
-          },
-          {
-            "time": "10:10",
-            "event": "Motorie (2h) — Tedeschi B."
-          },
-          {
-            "time": "12:10",
-            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
-          },
-          {
-            "time": "09:15",
-            "event": "📅 Colloqui Storia"
-          },
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "16:10",
-            "event": "📅 Flavio Pallavolo"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita ~12:10",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-05",
         "schedule": [
           {
@@ -710,7 +604,13 @@
             "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~12:10"
+        "status": "🏫 Scuola — Uscita ~12:10",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-06",
+        "schedule": [],
+        "status": "🏠 A casa"
       },
       "transport": [
         {
@@ -996,15 +896,15 @@
         ]
       },
       "jazz_pick": {
-        "artist": "Nubya Garcia",
-        "track": "Source",
-        "album": "SOURCE",
-        "year": "2020",
-        "context": "Tenor sax potente dalla scena londinese — jazz, dub e afrobeat si fondono.",
-        "youtube_url": "https://www.youtube.com/watch?v=vL4Ae5ORq24"
+        "artist": "Sonny Rollins",
+        "track": "St. Thomas",
+        "album": "Saxophone Colossus",
+        "year": "1956",
+        "context": "Un calypso irresistibile che ha definito il suono del tenor sax moderno. Registrato al Van Gelder Studio.",
+        "youtube_url": "https://www.youtube.com/watch?v=fdakJqKPRDE"
       },
       "voti": {
-        "updated": "2026-12-04",
+        "updated": "2026-12-05",
         "media_generale": 6.42,
         "totale_voti": 21,
         "materie": [
@@ -1265,29 +1165,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-04",
-        "schedule": [
-          {
-            "time": "08:15",
-            "event": "Ingresso scuola"
-          },
-          {
-            "time": "12:15",
-            "event": "Uscita scuola (giorno corto)"
-          },
-          {
-            "time": "09:15",
-            "event": "📅 Colloqui Storia"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita 12:15",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-05",
         "schedule": [
           {
@@ -1295,6 +1172,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-06",
+        "schedule": [],
         "status": "🏠 A casa"
       },
       "personal_notes": ""
