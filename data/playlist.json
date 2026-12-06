@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-05 15:02",
+  "generated": "2026-12-06 07:31",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-06",
+          "artist": "John Coltrane",
+          "track": "Giant Steps",
+          "album": "Giant Steps",
+          "year": "1959",
+          "context": "Cambi armonici a velocità folle — ha ridefinito i limiti dell'improvvisazione. Il brano che ha terrorizzato generazioni di musicisti.",
+          "youtube_url": "https://www.youtube.com/watch?v=KwIC6B_dvW4"
+        },
         {
           "type": "track",
           "date": "2026-12-05",
