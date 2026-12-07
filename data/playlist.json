@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-06 15:01",
+  "generated": "2026-12-07 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-07",
+          "artist": "John Coltrane",
+          "track": "Impressions",
+          "album": "Impressions",
+          "year": "1963",
+          "context": "Registrato live al Village Vanguard. Modale, intenso, libero — Coltrane al suo apice.",
+          "youtube_url": "https://www.youtube.com/watch?v=-mZ54FJ6h-k"
+        },
         {
           "type": "track",
           "date": "2026-12-06",

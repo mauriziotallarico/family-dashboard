@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-06T15:01:52.904184",
+    "last_updated": "2026-12-07T07:30:36.939648",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": []
@@ -17,7 +17,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -28,105 +28,105 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903580"
+        "added_at": "2026-12-07T07:30:36.939049"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903679"
+        "added_at": "2026-12-07T07:30:36.939144"
       },
       {
         "id": "didup_2",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903711"
+        "added_at": "2026-12-07T07:30:36.939177"
       },
       {
         "id": "didup_3",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903740"
+        "added_at": "2026-12-07T07:30:36.939214"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903771"
+        "added_at": "2026-12-07T07:30:36.939244"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903800"
+        "added_at": "2026-12-07T07:30:36.939273"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903829"
+        "added_at": "2026-12-07T07:30:36.939302"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903857"
+        "added_at": "2026-12-07T07:30:36.939330"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903885"
+        "added_at": "2026-12-07T07:30:36.939378"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903943"
+        "added_at": "2026-12-07T07:30:36.939407"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.903975"
+        "added_at": "2026-12-07T07:30:36.939435"
       },
       {
         "id": "didup_11",
         "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.904005"
+        "added_at": "2026-12-07T07:30:36.939464"
       },
       {
         "id": "didup_12",
         "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.904033"
+        "added_at": "2026-12-07T07:30:36.939491"
       },
       {
         "id": "didup_13",
         "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.904061"
+        "added_at": "2026-12-07T07:30:36.939529"
       },
       {
         "id": "didup_14",
         "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-06T15:01:52.904089"
+        "added_at": "2026-12-07T07:30:36.939557"
       }
     ],
     "calendar_events": {
@@ -136,21 +136,21 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-06",
-        "description": "Sereno",
-        "temp_min": 2,
+        "date": "2026-12-07",
+        "description": "Parzialmente nuvoloso",
+        "temp_min": 0,
         "temp_max": 13,
-        "icon": "01d",
-        "humidity": 51,
+        "icon": "03d",
+        "humidity": 63,
         "wind_speed": 4,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-07",
-        "description": "Parzialmente nuvoloso",
-        "temp_min": 0,
-        "temp_max": 12,
-        "icon": "03d",
+        "date": "2026-12-08",
+        "description": "Nebbia",
+        "temp_min": -3,
+        "temp_max": 8,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -171,20 +171,20 @@
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.3,
+        "temp": 13.0,
         "humidity": 77,
-        "battery": 92,
-        "last_update": "2026-12-06 14:04:57",
+        "battery": 90,
+        "last_update": "2026-12-07 07:07:51",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.4,
-        "humidity": 58,
-        "battery": 75,
-        "last_update": "2026-12-06 14:05:04",
+        "temp": 17.5,
+        "humidity": 57,
+        "battery": 74,
+        "last_update": "2026-12-07 07:08:05",
         "battery_warning": false
       }
     ],
@@ -391,13 +391,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "schedule": [],
         "status": ""
       },
@@ -410,12 +410,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-06",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-07",
         "schedule": [
           {
@@ -435,7 +429,26 @@
             "event": "Scuola: 1B (4ª ora)"
           }
         ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-08",
+        "schedule": [
+          {
+            "time": "08:00",
+            "event": "Scuola: 2B (1ª ora)"
+          },
+          {
+            "time": "09:00",
+            "event": "Scuola: 1B (2ª ora)"
+          },
+          {
+            "time": "10:00",
+            "event": "Scuola: 1B (3ª ora)"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 3 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -585,12 +598,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-06",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-07",
         "schedule": [
           {
@@ -626,7 +633,38 @@
             "event": "Ritorno: 🚆 Treno 17:31 (Stazione FS → 17:40 Altopascio)"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~16:30"
+        "status": "🏫 Scuola — Uscita ~16:30",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-08",
+        "schedule": [
+          {
+            "time": "08:10",
+            "event": "Scienze — Lovi I."
+          },
+          {
+            "time": "09:10",
+            "event": "Storia della Musica — Mascolo F."
+          },
+          {
+            "time": "10:10",
+            "event": "Italiano — Moncini M."
+          },
+          {
+            "time": "11:10",
+            "event": "Storia dell'Arte — Lorenzini M."
+          },
+          {
+            "time": "12:10",
+            "event": "Matematica — Marini F."
+          },
+          {
+            "time": "13:10",
+            "event": "Ritorno: 🚆 Treno 13:31 (Stazione FS → 13:40 Altopascio)"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita ~13:10"
       },
       "transport": [
         {
@@ -913,14 +951,14 @@
       },
       "jazz_pick": {
         "artist": "John Coltrane",
-        "track": "Giant Steps",
-        "album": "Giant Steps",
-        "year": "1959",
-        "context": "Cambi armonici a velocità folle — ha ridefinito i limiti dell'improvvisazione. Il brano che ha terrorizzato generazioni di musicisti.",
-        "youtube_url": "https://www.youtube.com/watch?v=KwIC6B_dvW4"
+        "track": "Impressions",
+        "album": "Impressions",
+        "year": "1963",
+        "context": "Registrato live al Village Vanguard. Modale, intenso, libero — Coltrane al suo apice.",
+        "youtube_url": "https://www.youtube.com/watch?v=03juO5oS2gg"
       },
       "voti": {
-        "updated": "2026-12-06",
+        "updated": "2026-12-07",
         "media_generale": 6.36,
         "totale_voti": 23,
         "materie": [
@@ -1195,7 +1233,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-09: MATEMATICA: Es. 324 pag. 132 es. 361 pag. 135, es. 407 pag. 140, es. 444 pag. 145\n📝 2026-12-09: LINGUA STRANIERA-ING: p 54 n1,2,3,4,  p 55 n 2\n📝 2026-12-09: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche il Sole (struttura) e pian\n📝 2026-12-09: LABORATORIO DI MUSICA D'INSIEME: Inviare registrazione dei brani \"And so it goes\", \"O Love\"\n📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d\n📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi \n📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi"
+      "personal_notes": "📝 2026-12-09: MATEMATICA: Es. 324 pag. 132 es. 361 pag. 135, es. 407 pag. 140, es. 444 pag. 145\n📝 2026-12-09: LINGUA STRANIERA-ING: p 54 n1,2,3,4,  p 55 n 2\n📝 2026-12-09: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche il Sole (struttura) e pian\n📝 2026-12-09: LABORATORIO DI MUSICA D'INSIEME: Inviare registrazione dei brani \"And so it goes\", \"O Love\"\n📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d\n📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi \n📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi\n📝 2026-12-14: STORIA DELLA MUSICA: Il Rinascimento e i suoi generi e strumenti. Ripassare il Medioevo in prevision"
     },
     "ada": {
       "display_name": "Ada",
@@ -1204,12 +1242,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-06",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-07",
         "schedule": [
           {
@@ -1221,7 +1253,22 @@
             "event": "Uscita scuola (giorno lungo)"
           }
         ],
-        "status": "🏫 Scuola — Uscita 16:15"
+        "status": "🏫 Scuola — Uscita 16:15",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-08",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "13:15",
+            "event": "Uscita scuola (giorno corto)"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 13:15"
       },
       "personal_notes": ""
     }
