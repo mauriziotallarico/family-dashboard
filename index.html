@@ -557,6 +557,20 @@
     .sh-stat b { color:var(--text-primary); }
     .sh-note { font-size:.72rem; color:var(--text-light); margin-top:.4rem; }
 
+
+    /* ===== CALDAIA (ViCare) ===== */
+    .bo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.75rem; }
+    .bo-tile { padding:.85rem 1rem; border-radius:var(--radius-sm); background:var(--bg); border:1px solid var(--border); }
+    .bo-lab { font-size:.75rem; color:var(--text-secondary); font-weight:600; }
+    .bo-val { font-size:1.6rem; font-weight:800; line-height:1.15; color:var(--text-primary); }
+    .bo-val small { font-size:.85rem; font-weight:400; color:var(--text-secondary); }
+    .bo-sub { font-size:.72rem; color:var(--text-light); margin-top:.15rem; }
+    .bo-state { display:inline-flex; align-items:center; gap:.4rem; font-size:.8rem; font-weight:600;
+      padding:.2rem .7rem; border-radius:999px; background:var(--bg); border:1px solid var(--border); margin-left:auto; }
+    .bo-state.on { color:#ea580c; border-color:#fdba74; }
+    .bo-warn { color:#dc2626; font-weight:700; }
+    .bo-ok { color:#16a34a; font-weight:700; }
+    .bo-bars rect.h { fill:#f97316; } .bo-bars rect.w { fill:#3b82f6; }
     /* ===== SENSORS (Domoticz) ===== */
     .sensors-grid {
       display: grid;
@@ -1188,6 +1202,31 @@
       </div>
     </div>
 
+
+    <!-- CALDAIA (ViCare) -->
+    <div class="card" id="boiler-card" style="grid-column: 1 / -1; display:none;">
+      <div class="card-header">
+        <span class="icon">🔥</span>
+        <h3>Caldaia</h3>
+        <span class="bo-state" id="bo-state">—</span>
+      </div>
+      <div class="card-body">
+        <div class="bo-grid" id="bo-grid"></div>
+        <div class="sh-wrap" id="bo-history">
+          <div class="sh-toolbar">
+            <span class="sh-title" id="bo-title">📈 Andamento</span>
+            <button class="sh-btn active" data-v="t">🌡️ Temperature</button>
+            <button class="sh-btn" data-v="g">⛽ Gas al giorno</button>
+            <button class="sh-btn" data-r="2">2 giorni</button>
+            <button class="sh-btn active" data-r="7">7 giorni</button>
+            <button class="sh-btn" data-r="31">1 mese</button>
+          </div>
+          <div class="sh-legend" id="bo-legend"></div>
+          <div class="sh-chart" id="bo-chart"><div class="sh-tip" id="bo-tip"></div></div>
+          <div class="sh-note" id="bo-note"></div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- Members Grid (full width) -->
@@ -1855,6 +1894,143 @@ function drawSensorsHistory() {
     `Clicca sulle stanze per mostrarle o nasconderle. Aggiornato: ${SH.data.generated}.`;
 }
 
+
+// ===== CALDAIA (ViCare) =====
+const BO = { data: null, view: 't', days: 7 };
+const BO_SERIES = [
+  { i: 1, name: 'Mandata', color: '#f97316', unit: '°C' },
+  { i: 2, name: 'Acqua calda', color: '#3b82f6', unit: '°C' },
+  { i: 3, name: 'Fiamma', color: '#a855f7', unit: '%' },
+];
+
+async function loadBoiler() {
+  try {
+    const res = await fetch(`data/boiler.json?t=${Math.floor(Date.now()/60000)}`);
+    if (!res.ok) return;
+    BO.data = await res.json();
+    if (!BO.data.latest) return;
+    document.getElementById('boiler-card').style.display = '';
+    renderBoiler();
+    document.querySelectorAll('#bo-history .sh-btn').forEach(b => b.onclick = () => {
+      if (b.dataset.v) { BO.view = b.dataset.v;
+        document.querySelectorAll('#bo-history .sh-btn[data-v]').forEach(x => x.classList.toggle('active', x === b)); }
+      else { BO.days = +b.dataset.r;
+        document.querySelectorAll('#bo-history .sh-btn[data-r]').forEach(x => x.classList.toggle('active', x === b)); }
+      drawBoiler();
+    });
+    if (!BO.bound) { BO.bound = true; window.addEventListener('resize', () => drawBoiler()); }
+    drawBoiler();
+  } catch (e) { console.warn('boiler', e); }
+}
+
+function boFmt(v, d = 1) { return v == null ? '—' : Number(v).toLocaleString('it-IT', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+
+function renderBoiler() {
+  const L = BO.data.latest;
+  const st = document.getElementById('bo-state');
+  const upd = L.updated ? new Date(L.updated) : null;
+  const old = upd && (Date.now() - upd.getTime()) > 3 * 3600000;
+  if (L.online === false) { st.textContent = '⚠️ offline'; st.className = 'bo-state'; }
+  else if (L.burner_active) { st.textContent = `🔥 fiamma accesa · ${boFmt(L.modulation, 0)}%`; st.className = 'bo-state on'; }
+  else { st.textContent = '💤 fiamma spenta'; st.className = 'bo-state'; }
+
+  const p = L.pressure;
+  const pCls = p == null ? '' : (p < 1 || p > 2.5 ? 'bo-warn' : 'bo-ok');
+  const pTxt = p == null ? '' : (p < 1 ? 'bassa: da ricaricare' : p > 2.5 ? 'alta' : 'ok (1–2,5 bar)');
+  const mode = { heating: 'riscaldamento', dhw: 'solo acqua calda', dhwAndHeating: 'risc. + acqua calda', standby: 'spenta' }[L.mode] || L.mode || '—';
+  const sph = L.starts_per_hour;
+  const tiles = [
+    ['🌡️ Mandata', `${boFmt(L.supply_temp ?? L.boiler_temp)}<small> °C</small>`, `richiesta ${boFmt(L.desired_temp, 0)} °C · ${escapeHTML(mode)}`],
+    ['🚿 Acqua calda', `${boFmt(L.dhw_temp)}<small> °C</small>`, `impostata ${boFmt(L.dhw_target, 0)} °C`],
+    ['💧 Pressione', `${boFmt(p)}<small> bar</small>`, `<span class="${pCls}">${pTxt}</span>`],
+    ['⛽ Gas oggi', `${boFmt((L.gas_heating_today || 0) + (L.gas_dhw_today || 0))}<small> m³</small>`, `risc. ${boFmt(L.gas_heating_today)} · acqua ${boFmt(L.gas_dhw_today)}`],
+    ['📅 Gas del mese', `${boFmt((L.gas_heating_month || 0) + (L.gas_dhw_month || 0), 0)}<small> m³</small>`, `nell'anno (risc.) ${boFmt(L.gas_heating_year, 0)} m³`],
+    ['🔁 Bruciatore', `${(L.burner_starts ?? 0).toLocaleString('it-IT')}<small> accens.</small>`,
+      `${(L.burner_hours ?? 0).toLocaleString('it-IT')} h · ${sph == null ? '' : `<span class="${sph > 6 ? 'bo-warn' : 'bo-ok'}">${boFmt(sph)} accens./ora</span>`}`],
+  ];
+  if (L.outside_temp != null) tiles.unshift(['🌤️ Esterna', `${boFmt(L.outside_temp)}<small> °C</small>`, 'sonda caldaia']);
+  document.getElementById('bo-grid').innerHTML = tiles.map(([l, v, s]) =>
+    `<div class="bo-tile"><div class="bo-lab">${l}</div><div class="bo-val">${v}</div><div class="bo-sub">${s}</div></div>`).join('');
+  BO.stale = old;
+}
+
+function drawBoiler() {
+  if (!BO.data) return;
+  const box = document.getElementById('bo-chart'), tip = document.getElementById('bo-tip');
+  const W = Math.max(box.clientWidth, 300), H = 220, Lm = 38, R = 10, T = 10, B = 26;
+  const now = Date.now(), from = now - BO.days * 86400000;
+  box.querySelector('svg')?.remove();
+  document.querySelectorAll('#bo-history .sh-btn[data-r]').forEach(b => b.style.display = BO.view === 't' ? '' : 'none');
+  let g = '', hover = null;
+
+  if (BO.view === 't') {
+    const pts = BO.data.history.map(r => ({ t: shParse(r[0]), r })).filter(p => p.t >= from);
+    document.getElementById('bo-legend').innerHTML = BO_SERIES.map(s =>
+      `<span class="sh-leg"><span class="sh-dot" style="background:${s.color}"></span>${s.name}${s.unit === '%' ? ' (%)' : ''}</span>`).join('');
+    if (pts.length < 2) {
+      box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}"><text x="${W/2}" y="${H/2}" text-anchor="middle">Pochi dati: il grafico si riempie con le letture di ogni ora</text></svg>`);
+    } else {
+      const tMin = pts[0].t, tMax = Math.max(pts[pts.length - 1].t, tMin + 3600000);
+      const vMin = 0, vMax = 100;
+      const x = t => Lm + (t - tMin) / (tMax - tMin) * (W - Lm - R), y = v => T + (1 - (v - vMin) / (vMax - vMin)) * (H - T - B);
+      for (let v = 0; v <= 100; v += 20) g += `<line class="grid" x1="${Lm}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm - 5}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+      const nX = Math.max(2, Math.floor((W - Lm - R) / 90));
+      for (let i = 0; i <= nX; i++) { const t = tMin + (tMax - tMin) * i / nX, d = new Date(t);
+        const lab = BO.days <= 2 ? d.toLocaleString('it-IT', { weekday: 'short', hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString('it-IT', { day: '2-digit', month: 'short' });
+        g += `<text x="${x(t)}" y="${H - 8}" text-anchor="${i === 0 ? 'start' : i === nX ? 'end' : 'middle'}">${lab}</text>`; }
+      g += `<line class="axis" x1="${Lm}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+      BO_SERIES.forEach(s => { let seg = [], segs = [];
+        pts.forEach((p, k) => { if (k && p.t - pts[k - 1].t > 3 * 3600000) { segs.push(seg); seg = []; } if (p.r[s.i] != null) seg.push(p); });
+        segs.push(seg);
+        segs.forEach(sg => { if (sg.length > 1) g += `<path d="M${sg.map(p => `${x(p.t).toFixed(1)},${y(p.r[s.i]).toFixed(1)}`).join('L')}" fill="none" stroke="${s.color}" stroke-width="1.8" ${s.unit === '%' ? 'stroke-dasharray="4 3"' : ''}/>`;
+          else if (sg.length === 1) g += `<circle cx="${x(sg[0].t)}" cy="${y(sg[0].r[s.i])}" r="2" fill="${s.color}"/>`; });
+      });
+      hover = cx => { const t = tMin + (cx - Lm) / (W - Lm - R) * (tMax - tMin);
+        let b = pts[0]; pts.forEach(p => { if (Math.abs(p.t - t) < Math.abs(b.t - t)) b = p; });
+        const d = new Date(b.t);
+        return `<b>${d.toLocaleString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })}</b><br>` +
+          BO_SERIES.map(s => `<span style="color:${s.color}">●</span> ${s.name}: <b>${boFmt(b.r[s.i])}${s.unit}</b>`).join('<br>') +
+          `<br>💧 ${boFmt(b.r[4])} bar · ${b.r[5] ? '🔥 accesa' : '💤 spenta'}`; };
+    }
+    document.getElementById('bo-note').textContent = `Una lettura ogni ora (al minuto 5). Fiamma = potenza del bruciatore in %. Aggiornato: ${BO.data.generated}${BO.stale ? ' ⚠️ ultima lettura più vecchia di 3 ore' : ''}.`;
+  } else {
+    const days = BO.data.daily.slice(-31);
+    document.getElementById('bo-legend').innerHTML =
+      `<span class="sh-leg"><span class="sh-dot" style="background:#f97316"></span>Riscaldamento</span>` +
+      `<span class="sh-leg"><span class="sh-dot" style="background:#3b82f6"></span>Acqua calda</span>`;
+    const vMax = Math.max(1, ...days.map(d => (d[1] || 0) + (d[2] || 0))) * 1.15;
+    const bw = (W - Lm - R) / Math.max(days.length, 7);
+    const y = v => T + (1 - v / vMax) * (H - T - B);
+    const step = vMax > 20 ? 5 : vMax > 8 ? 2 : 1;
+    for (let v = 0; v <= vMax; v += step) g += `<line class="grid" x1="${Lm}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm - 5}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+    g += '<g class="bo-bars">';
+    days.forEach((d, k) => { const x0 = Lm + k * bw + bw * 0.15, w = bw * 0.7, h1 = d[1] || 0, h2 = d[2] || 0;
+      g += `<rect class="h" x="${x0}" width="${w}" y="${y(h1)}" height="${y(0) - y(h1)}" rx="2"/>`;
+      g += `<rect class="w" x="${x0}" width="${w}" y="${y(h1 + h2)}" height="${y(h1) - y(h1 + h2)}" rx="2"/>`;
+      if (days.length <= 10 || k % Math.ceil(days.length / 8) === 0)
+        g += `<text x="${x0 + w / 2}" y="${H - 8}" text-anchor="middle">${new Date(shParse(d[0])).toLocaleDateString('it-IT', { day: '2-digit', month: 'short' })}</text>`; });
+    g += `</g><line class="axis" x1="${Lm}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+    hover = cx => { const k = Math.floor((cx - Lm) / bw), d = days[k]; if (!d) return null;
+      return `<b>${new Date(shParse(d[0])).toLocaleDateString('it-IT', { weekday: 'short', day: '2-digit', month: 'short' })}</b><br>` +
+        `🔥 Riscaldamento: <b>${boFmt(d[1])} m³</b><br>🚿 Acqua calda: <b>${boFmt(d[2])} m³</b>` +
+        (d[3] != null ? `<br>🔁 Accensioni: <b>${d[3]}</b>` : ''); };
+    document.getElementById('bo-note').textContent = `Metri cubi di gas al giorno (ultima lettura del giorno; quello di oggi è parziale). Aggiornato: ${BO.data.generated}.`;
+  }
+
+  if (!box.querySelector('svg')) box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${g}<line id="bo-cross" class="axis" y1="${T}" y2="${H - B}" x1="-10" x2="-10"/></svg>`);
+  const svg = box.querySelector('svg'), cross = svg.querySelector('#bo-cross');
+  svg.onmousemove = svg.ontouchmove = ev => {
+    if (!hover) return;
+    const r = svg.getBoundingClientRect(), cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * W / r.width;
+    const html = cx >= Lm && cx <= W - R ? hover(cx) : null;
+    if (!html) { tip.style.display = 'none'; return; }
+    tip.innerHTML = html; tip.style.display = 'block';
+    tip.style.left = Math.min(cx * r.width / W + 12, r.width - tip.offsetWidth - 4) + 'px'; tip.style.top = '8px';
+    if (cross) { cross.setAttribute('x1', cx); cross.setAttribute('x2', cx); }
+  };
+  svg.onmouseleave = () => { tip.style.display = 'none'; if (cross) { cross.setAttribute('x1', -10); cross.setAttribute('x2', -10); } };
+}
+
 // ===== MEMBER CARDS =====
 const MEMBER_ORDER = ['maurizio','alessandra','flavio','ada'];
 
@@ -2191,6 +2367,9 @@ function renderDashboard(data) {
       document.getElementById('sensors-card').style.display = 'none';
     }
   }
+
+  // Caldaia (ViCare)
+  loadBoiler();
 
   // Members
   const grid = document.getElementById('members-grid');
