@@ -26,6 +26,29 @@ WORKSPACE = Path(os.environ.get("PICOCLAW_WORKSPACE", str(REPO_DIR.parent)))
 DATA_PATH = REPO_DIR / "data" / "dashboard.json"
 MEMORY_DIR = WORKSPACE / "memory"
 
+# Festività / vacanze scolastiche (scripts/school_holidays.py nel workspace)
+sys.path.insert(0, str(WORKSPACE / "scripts"))
+try:
+    from school_holidays import school_closed_reason
+except Exception as _e:  # se manca il modulo si comporta come prima
+    print(f"⚠️  school_holidays non disponibile: {_e}")
+    def school_closed_reason(d, sabato_scuola=True, regionale=True):
+        return "Domenica" if d.weekday() == 6 else None
+
+
+def _holiday_status(motivo):
+    if motivo in ("Domenica", "Sabato"):
+        return "🏠 A casa"
+    return f"🎉 {motivo} — niente scuola"
+
+
+def _load_previous_dashboard():
+    try:
+        with open(DATA_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
 # Google Calendar
 FAMILY_CALENDAR_ID = "family02997430890770199008@group.calendar.google.com"
 GCAL_PYTHON = str(WORKSPACE / ".venv" / "bin" / "python3")
@@ -402,8 +425,9 @@ FLAVIO_TRASPORTI_TABLE = [
 
 def get_flavio_schedule(d):
     giorno = day_name(d)
-    if giorno == "Domenica":
-        return [], "🏠 A casa", ""
+    motivo = school_closed_reason(d)
+    if motivo:
+        return [], _holiday_status(motivo), ""
     
     schedule = list(FLAVIO_ORARIO.get(giorno, []))
     trasporto = FLAVIO_TRASPORTI.get(giorno, "")
@@ -452,8 +476,9 @@ ALESSANDRA_ORARIO = {
 
 def get_alessandra_schedule(d):
     giorno = day_name(d)
-    if giorno in ("Sabato", "Domenica"):
-        return [], "🏠 A casa"
+    motivo = school_closed_reason(d, sabato_scuola=False)
+    if motivo:
+        return [], _holiday_status(motivo)
     schedule = list(ALESSANDRA_ORARIO.get(giorno, []))
     if schedule:
         status = f"👩‍🏫 Scuola Valchiusa — {len(schedule)} ore"
@@ -527,8 +552,9 @@ ADA_ORARIO = {
 
 def get_ada_schedule(d):
     giorno = day_name(d)
-    if giorno in ("Sabato", "Domenica"):
-        return [], "🏠 A casa"
+    motivo = school_closed_reason(d, sabato_scuola=False)
+    if motivo:
+        return [], _holiday_status(motivo)
     
     info = ADA_ORARIO.get(giorno)
     if not info:
@@ -889,20 +915,32 @@ def build_dashboard():
             "timestamp": datetime.now().isoformat(),
         })
     
-    # Didup
-    print("📚 Fetching Didup data...")
-    didup = fetch_didup_data()
-    if not didup.get("compiti") and not didup.get("promemoria"):
-        fetch_errors.append({
-            "source": "Registro Flavio (Argo Didup)",
-            "message": "Nessun dato ricevuto — il registro potrebbe essere irraggiungibile",
-            "timestamp": datetime.now().isoformat(),
-        })
+    # Giorno senza scuola (domenica, festività, vacanze) → la sezione scolastica
+    # NON viene aggiornata: si riusano registro/voti/compiti del JSON precedente.
+    no_school_reason = school_closed_reason(today)
+    prev = _load_previous_dashboard() if no_school_reason else {}
+    prev_flavio = prev.get("members", {}).get("flavio", {})
+    keep_school = bool(no_school_reason and prev_flavio)
 
-    # Didup voti (Flavio) — tabella riepilogo voti
-    print("🎯 Fetching Didup voti (Flavio)...")
-    flavio_voti = fetch_didup_voti()
-    print(f"   {flavio_voti['totale_voti']} voti in {len(flavio_voti['materie'])} materie — media {flavio_voti['media_generale']}")
+    if keep_school:
+        print(f"🎉 Oggi niente scuola ({no_school_reason}): sezione scolastica NON aggiornata (dati precedenti)")
+        didup = {}
+        flavio_voti = prev_flavio.get("voti") or {"totale_voti": 0, "materie": [], "media_generale": None}
+    else:
+        # Didup
+        print("📚 Fetching Didup data...")
+        didup = fetch_didup_data()
+        if not didup.get("compiti") and not didup.get("promemoria"):
+            fetch_errors.append({
+                "source": "Registro Flavio (Argo Didup)",
+                "message": "Nessun dato ricevuto — il registro potrebbe essere irraggiungibile",
+                "timestamp": datetime.now().isoformat(),
+            })
+
+        # Didup voti (Flavio) — tabella riepilogo voti
+        print("🎯 Fetching Didup voti (Flavio)...")
+        flavio_voti = fetch_didup_voti()
+        print(f"   {flavio_voti['totale_voti']} voti in {len(flavio_voti['materie'])} materie — media {flavio_voti['media_generale']}")
     
     # Domoticz sensors
     print("🌡️  Fetching Domoticz sensors...")
@@ -994,6 +1032,12 @@ def build_dashboard():
         if len(compiti_lines) >= 8:
             break
     flavio_notes = "\n".join(compiti_lines) if compiti_lines else "Nessun compito registrato"
+
+    if keep_school:
+        # promemoria scolastici e compiti: quelli dell'ultimo aggiornamento
+        reminders = [r for r in prev.get("shared", {}).get("reminders", [])
+                     if str(r.get("id", "")).startswith("didup_")]
+        flavio_notes = prev_flavio.get("personal_notes", flavio_notes)
     
     ada_notes = ""
 
@@ -1004,6 +1048,11 @@ def build_dashboard():
             "version": "2.1",
             "updated_by": "picoclaw",
             "fetch_errors": fetch_errors,
+            "school_day": no_school_reason is None,
+            "no_school_reason": no_school_reason or "",
+            "school_data_updated": (prev.get("_meta", {}).get("school_data_updated")
+                                    or prev.get("_meta", {}).get("last_updated", ""))
+                                   if keep_school else datetime.now().isoformat(),
         },
         "config": {
             "family_name": "Tallarico",
