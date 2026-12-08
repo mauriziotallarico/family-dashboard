@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-07 15:00",
+  "generated": "2026-12-08 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-08",
+          "artist": "John Coltrane",
+          "track": "A Love Supreme, Pt. 1: Acknowledgement",
+          "album": "A Love Supreme",
+          "year": "1964",
+          "context": "L'inizio di una suite spirituale che è il cuore del jazz. Il mantra \"A Love Supreme\" ripetuto in tutte le tonalità.",
+          "youtube_url": "https://www.youtube.com/watch?v=Dmx2WuUPVcs"
+        },
         {
           "type": "track",
           "date": "2026-12-07",
