@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 07:31",
+  "generated": "2026-12-09 15:00",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
@@ -632,6 +632,20 @@
       "subtitle": "Consigli d'ascolto, album ascoltati e artisti preferiti",
       "tracks": [],
       "albums": [
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Ratboys - Singin' to an Empty Chair",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "https://www.ratboysband.com/",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/2026/12/ratboys-singin-to-an-empty-chair.jpg",
+          "source": "time-means-nothing.it"
+        },
         {
           "type": "album",
           "date": "",

@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-09T07:31:46.020241",
+    "last_updated": "2026-12-09T15:00:48.284981",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-09T07:31:46.020259"
+    "school_data_updated": "2026-12-09T15:00:48.284999"
   },
   "config": {
     "family_name": "Tallarico",
@@ -31,105 +31,112 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019670"
+        "added_at": "2026-12-09T15:00:48.284396"
       },
       {
         "id": "didup_1",
-        "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
+        "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019766"
+        "added_at": "2026-12-09T15:00:48.284483"
       },
       {
         "id": "didup_2",
-        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
+        "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019799"
+        "added_at": "2026-12-09T15:00:48.284516"
       },
       {
         "id": "didup_3",
-        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
+        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019829"
+        "added_at": "2026-12-09T15:00:48.284546"
       },
       {
         "id": "didup_4",
-        "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
+        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019858"
+        "added_at": "2026-12-09T15:00:48.284576"
       },
       {
         "id": "didup_5",
-        "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
+        "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019888"
+        "added_at": "2026-12-09T15:00:48.284605"
       },
       {
         "id": "didup_6",
-        "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
+        "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019916"
+        "added_at": "2026-12-09T15:00:48.284633"
       },
       {
         "id": "didup_7",
-        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
+        "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019944"
+        "added_at": "2026-12-09T15:00:48.284661"
       },
       {
         "id": "didup_8",
-        "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
+        "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.019972"
+        "added_at": "2026-12-09T15:00:48.284695"
       },
       {
         "id": "didup_9",
-        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
+        "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020000"
+        "added_at": "2026-12-09T15:00:48.284724"
       },
       {
         "id": "didup_10",
-        "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
+        "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020028"
+        "added_at": "2026-12-09T15:00:48.284751"
       },
       {
         "id": "didup_11",
-        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
+        "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020057"
+        "added_at": "2026-12-09T15:00:48.284780"
       },
       {
         "id": "didup_12",
-        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
+        "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020084"
+        "added_at": "2026-12-09T15:00:48.284808"
       },
       {
         "id": "didup_13",
-        "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
+        "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020113"
+        "added_at": "2026-12-09T15:00:48.284834"
       },
       {
         "id": "didup_14",
+        "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
+        "priority": "high",
+        "added_by": "picoclaw",
+        "added_at": "2026-12-09T15:00:48.284862"
+      },
+      {
+        "id": "didup_15",
         "text": "📚 2026-12-09 (07:00-07:30) — Scienze: proseguono interrogazioni secondo calendario concordato con alunni . Studiare fino a pianeti compreso [I. LOVI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T07:31:46.020141"
+        "added_at": "2026-12-09T15:00:48.284891"
       }
     ],
     "calendar_events": {
@@ -162,10 +169,10 @@
         "date": "2026-12-09",
         "description": "Pioggia leggera",
         "temp_min": 2,
-        "temp_max": 9,
+        "temp_max": 10,
         "icon": "10d",
-        "humidity": 79,
-        "wind_speed": 2,
+        "humidity": 71,
+        "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
@@ -195,19 +202,19 @@
         "name": "Studio",
         "icon": "💻",
         "temp": 18.4,
-        "humidity": 71,
-        "battery": 84,
-        "last_update": "2026-12-09 07:04:41",
+        "humidity": 73,
+        "battery": 80,
+        "last_update": "2026-12-09 14:03:37",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.3,
+        "temp": 16.1,
         "humidity": 67,
-        "battery": 66,
-        "last_update": "2026-12-09 07:01:44",
+        "battery": 64,
+        "last_update": "2026-12-09 14:00:43",
         "battery_warning": false
       }
     ],
