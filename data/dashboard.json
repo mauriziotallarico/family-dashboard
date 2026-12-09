@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-08T15:00:15.958204",
+    "last_updated": "2026-12-09T07:31:46.020241",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
-    "school_day": false,
-    "no_school_reason": "Immacolata Concezione",
-    "school_data_updated": "2026-12-08T07:30:39.427365"
+    "school_day": true,
+    "no_school_reason": "",
+    "school_data_updated": "2026-12-09T07:31:46.020259"
   },
   "config": {
     "family_name": "Tallarico",
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -31,135 +31,148 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426762"
+        "added_at": "2026-12-09T07:31:46.019670"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426862"
+        "added_at": "2026-12-09T07:31:46.019766"
       },
       {
         "id": "didup_2",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426895"
+        "added_at": "2026-12-09T07:31:46.019799"
       },
       {
         "id": "didup_3",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426924"
+        "added_at": "2026-12-09T07:31:46.019829"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426955"
+        "added_at": "2026-12-09T07:31:46.019858"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.426984"
+        "added_at": "2026-12-09T07:31:46.019888"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427011"
+        "added_at": "2026-12-09T07:31:46.019916"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427046"
+        "added_at": "2026-12-09T07:31:46.019944"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427094"
+        "added_at": "2026-12-09T07:31:46.019972"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427122"
+        "added_at": "2026-12-09T07:31:46.020000"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427160"
+        "added_at": "2026-12-09T07:31:46.020028"
       },
       {
         "id": "didup_11",
         "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427190"
+        "added_at": "2026-12-09T07:31:46.020057"
       },
       {
         "id": "didup_12",
         "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427218"
+        "added_at": "2026-12-09T07:31:46.020084"
       },
       {
         "id": "didup_13",
         "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427245"
+        "added_at": "2026-12-09T07:31:46.020113"
       },
       {
         "id": "didup_14",
-        "text": "📚 2026-12-08 (11:00-11:30) — Arte programmato [M. LORENZINI]",
+        "text": "📚 2026-12-09 (07:00-07:30) — Scienze: proseguono interrogazioni secondo calendario concordato con alunni . Studiare fino a pianeti compreso [I. LOVI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-08T07:30:39.427272"
+        "added_at": "2026-12-09T07:31:46.020141"
       }
     ],
     "calendar_events": {
-      "today": [],
-      "tomorrow": [
+      "today": [
         {
           "time": "16:45",
           "event": "📅 Teatro Ada",
           "all_day": false,
           "summary": "Teatro Ada"
         }
+      ],
+      "tomorrow": [
+        {
+          "time": "tutto il giorno",
+          "event": "📅 Installazione condizionatori",
+          "all_day": true,
+          "summary": "Installazione condizionatori"
+        },
+        {
+          "time": "18:30",
+          "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)",
+          "all_day": false,
+          "summary": "Visita sportiva Flavio"
+        }
       ]
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-08",
-        "description": "Nebbia",
-        "temp_min": -3,
-        "temp_max": 8,
-        "icon": "50d",
-        "humidity": 51,
-        "wind_speed": 3,
+        "date": "2026-12-09",
+        "description": "Pioggia leggera",
+        "temp_min": 2,
+        "temp_max": 9,
+        "icon": "10d",
+        "humidity": 79,
+        "wind_speed": 2,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "description": "Nebbia",
-        "temp_min": 2,
-        "temp_max": 8,
+        "temp_min": 3,
+        "temp_max": 11,
         "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
@@ -181,20 +194,20 @@
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.7,
-        "humidity": 76,
-        "battery": 85,
-        "last_update": "2026-12-08 12:13:05",
+        "temp": 18.4,
+        "humidity": 71,
+        "battery": 84,
+        "last_update": "2026-12-09 07:04:41",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.5,
-        "humidity": 57,
-        "battery": 74,
-        "last_update": "2026-12-08 14:13:38",
+        "temp": 17.3,
+        "humidity": 67,
+        "battery": 66,
+        "last_update": "2026-12-09 07:01:44",
         "battery_warning": false
       }
     ],
@@ -401,17 +414,26 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-08",
-        "schedule": [],
-        "status": "💼 Lavoro",
-        "mood": "😊"
-      },
-      "tomorrow": {
         "date": "2026-12-09",
         "schedule": [
           {
             "time": "16:45",
             "event": "📅 Teatro Ada"
+          }
+        ],
+        "status": "💼 Lavoro",
+        "mood": "😊"
+      },
+      "tomorrow": {
+        "date": "2026-12-10",
+        "schedule": [
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Installazione condizionatori"
+          },
+          {
+            "time": "18:30",
+            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
           }
         ],
         "status": ""
@@ -425,12 +447,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-08",
-        "schedule": [],
-        "status": "🎉 Immacolata Concezione — niente scuola",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-09",
         "schedule": [
           {
@@ -454,7 +470,34 @@
             "event": "📅 Teatro Ada"
           }
         ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-10",
+        "schedule": [
+          {
+            "time": "10:00",
+            "event": "Scuola: 2B (3ª ora)"
+          },
+          {
+            "time": "11:00",
+            "event": "Scuola: 2B (4ª ora)"
+          },
+          {
+            "time": "13:00",
+            "event": "Scuola: 1B (6ª ora)"
+          },
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Installazione condizionatori"
+          },
+          {
+            "time": "18:30",
+            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 3 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -604,12 +647,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-08",
-        "schedule": [],
-        "status": "🎉 Immacolata Concezione — niente scuola",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-09",
         "schedule": [
           {
@@ -637,7 +674,46 @@
             "event": "Ritorno: 🚆 Treno 16:31 (Stazione FS → 16:40 Altopascio)"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~15:30"
+        "status": "🏫 Scuola — Uscita ~15:30",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-10",
+        "schedule": [
+          {
+            "time": "08:10",
+            "event": "TEM (2h) — Giusti M."
+          },
+          {
+            "time": "10:10",
+            "event": "Storia e Geografia — Rossi M."
+          },
+          {
+            "time": "11:10",
+            "event": "Inglese — Febi R."
+          },
+          {
+            "time": "12:10",
+            "event": "Italiano — Moncini M."
+          },
+          {
+            "time": "14:10",
+            "event": "Orchestra di Fiati — Cesari D., Fortino S., Gaggini E., Manente D."
+          },
+          {
+            "time": "14:10",
+            "event": "Ritorno: 🚆 Treno 14:31 (Stazione FS → 14:40 Altopascio)"
+          },
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Installazione condizionatori"
+          },
+          {
+            "time": "18:30",
+            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita ~14:10"
       },
       "transport": [
         {
@@ -924,14 +1000,14 @@
       },
       "jazz_pick": {
         "artist": "John Coltrane",
-        "track": "A Love Supreme, Pt. 1: Acknowledgement",
-        "album": "A Love Supreme",
-        "year": "1964",
-        "context": "L'inizio di una suite spirituale che è il cuore del jazz. Il mantra \"A Love Supreme\" ripetuto in tutte le tonalità.",
-        "youtube_url": "https://www.youtube.com/watch?v=Dmx2WuUPVcs"
+        "track": "Equinox",
+        "album": "Coltrane's Sound",
+        "year": "1960",
+        "context": "Blues modale, atmosferico e profondo. Uno dei brani più amati dai sassofonisti.",
+        "youtube_url": "https://www.youtube.com/watch?v=5m2HN2y0yV8"
       },
       "voti": {
-        "updated": "2026-12-08",
+        "updated": "2026-12-09",
         "media_generale": 6.36,
         "totale_voti": 23,
         "materie": [
@@ -1215,12 +1291,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-08",
-        "schedule": [],
-        "status": "🎉 Immacolata Concezione — niente scuola",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-09",
         "schedule": [
           {
@@ -1236,7 +1306,26 @@
             "event": "📅 Teatro Ada"
           }
         ],
-        "status": "🏫 Scuola — Uscita 13:15"
+        "status": "🏫 Scuola — Uscita 13:15",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-10",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "16:15",
+            "event": "Uscita scuola (giorno lungo)"
+          },
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Installazione condizionatori"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 16:15"
       },
       "personal_notes": ""
     }
