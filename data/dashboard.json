@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-09T15:00:48.284981",
+    "last_updated": "2026-12-10T07:30:34.132795",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-09T15:00:48.284999"
+    "school_data_updated": "2026-12-10T07:30:34.132812"
   },
   "config": {
     "family_name": "Tallarico",
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -31,129 +31,139 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284396"
+        "added_at": "2026-12-10T07:30:34.132275"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284483"
+        "added_at": "2026-12-10T07:30:34.132364"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284516"
+        "added_at": "2026-12-10T07:30:34.132397"
       },
       {
         "id": "didup_3",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284546"
+        "added_at": "2026-12-10T07:30:34.132426"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284576"
+        "added_at": "2026-12-10T07:30:34.132455"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284605"
+        "added_at": "2026-12-10T07:30:34.132484"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284633"
+        "added_at": "2026-12-10T07:30:34.132511"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284661"
+        "added_at": "2026-12-10T07:30:34.132545"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284695"
+        "added_at": "2026-12-10T07:30:34.132573"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284724"
+        "added_at": "2026-12-10T07:30:34.132601"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284751"
+        "added_at": "2026-12-10T07:30:34.132628"
       },
       {
         "id": "didup_11",
         "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284780"
+        "added_at": "2026-12-10T07:30:34.132657"
       },
       {
         "id": "didup_12",
         "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284808"
+        "added_at": "2026-12-10T07:30:34.132685"
       },
       {
         "id": "didup_13",
         "text": "📚 2026-12-10 (12:00-13:00) — Verifica orale di Italiano II parte per B.L. e C.G. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284834"
-      },
-      {
-        "id": "didup_14",
-        "text": "📚 2026-12-09 — Iniziano oggi le interrogazioni di storia, programmate secondo un calendario concordato in classe con gli/le alunni/e. Termineranno il 21 gennaio [M. ROSSI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284862"
-      },
-      {
-        "id": "didup_15",
-        "text": "📚 2026-12-09 (07:00-07:30) — Scienze: proseguono interrogazioni secondo calendario concordato con alunni . Studiare fino a pianeti compreso [I. LOVI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-09T15:00:48.284891"
+        "added_at": "2026-12-10T07:30:34.132711"
       }
     ],
     "calendar_events": {
       "today": [
         {
-          "time": "16:45",
-          "event": "📅 Teatro Ada",
-          "all_day": false,
-          "summary": "Teatro Ada"
-        }
-      ],
-      "tomorrow": [
-        {
           "time": "tutto il giorno",
           "event": "📅 Installazione condizionatori",
           "all_day": true,
           "summary": "Installazione condizionatori"
+        },
+        {
+          "time": "15:30",
+          "event": "📅 Guida Flavio (Autoscuola Olmi, Via Romana, 147, 55012 Capannori LU, Italia)",
+          "all_day": false,
+          "summary": "Guida Flavio"
+        },
+        {
+          "time": "17:30",
+          "event": "📅 Flavio Pallavolo",
+          "all_day": false,
+          "summary": "Flavio Pallavolo"
+        }
+      ],
+      "tomorrow": [
+        {
+          "time": "15:00",
+          "event": "📅 Batteria Flavio",
+          "all_day": false,
+          "summary": "Batteria Flavio"
+        },
+        {
+          "time": "17:00",
+          "event": "📅 Ada ginnastica",
+          "all_day": false,
+          "summary": "Ada ginnastica"
+        },
+        {
+          "time": "18:30",
+          "event": "📅 Maurizio Patrizia",
+          "all_day": false,
+          "summary": "Maurizio Patrizia"
         },
         {
           "time": "18:30",
@@ -166,21 +176,21 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-09",
-        "description": "Pioggia leggera",
-        "temp_min": 2,
-        "temp_max": 10,
-        "icon": "10d",
-        "humidity": 71,
-        "wind_speed": 3,
-        "precipitation_mm": 0.0
-      },
-      "tomorrow": {
         "date": "2026-12-10",
         "description": "Nebbia",
         "temp_min": 3,
         "temp_max": 11,
         "icon": "50d",
+        "humidity": 97,
+        "wind_speed": 2,
+        "precipitation_mm": 0.0
+      },
+      "tomorrow": {
+        "date": "2026-12-11",
+        "description": "Rovesci leggeri",
+        "temp_min": 5,
+        "temp_max": 14,
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -191,30 +201,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.1,
-        "humidity": 74,
-        "battery": 56,
-        "last_update": "2026-12-06 00:02:43",
+        "temp": 18.0,
+        "humidity": 69,
+        "battery": 100,
+        "last_update": "2026-12-10 07:03:37",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 18.4,
-        "humidity": 73,
-        "battery": 80,
-        "last_update": "2026-12-09 14:03:37",
+        "temp": 16.9,
+        "humidity": 75,
+        "battery": 83,
+        "last_update": "2026-12-10 07:04:09",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 16.1,
-        "humidity": 67,
-        "battery": 64,
-        "last_update": "2026-12-09 14:00:43",
+        "temp": 17.2,
+        "humidity": 70,
+        "battery": 65,
+        "last_update": "2026-12-10 07:04:23",
         "battery_warning": false
       }
     ],
@@ -421,22 +431,38 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "schedule": [
           {
-            "time": "16:45",
-            "event": "📅 Teatro Ada"
+            "time": "tutto il giorno",
+            "event": "📅 Installazione condizionatori"
+          },
+          {
+            "time": "15:30",
+            "event": "📅 Guida Flavio (Autoscuola Olmi, Via Romana, 147, 55012 Capannori LU, Italia)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Flavio Pallavolo"
           }
         ],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "schedule": [
           {
-            "time": "tutto il giorno",
-            "event": "📅 Installazione condizionatori"
+            "time": "15:00",
+            "event": "📅 Batteria Flavio"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "18:30",
+            "event": "📅 Maurizio Patrizia"
           },
           {
             "time": "18:30",
@@ -454,33 +480,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-09",
-        "schedule": [
-          {
-            "time": "08:00",
-            "event": "Scuola: 1B (1ª ora)"
-          },
-          {
-            "time": "09:00",
-            "event": "Scuola: 1B (2ª ora)"
-          },
-          {
-            "time": "12:00",
-            "event": "Scuola: 2B (5ª ora)"
-          },
-          {
-            "time": "13:00",
-            "event": "Scuola: 2B (6ª ora)"
-          },
-          {
-            "time": "16:45",
-            "event": "📅 Teatro Ada"
-          }
-        ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-10",
         "schedule": [
           {
@@ -500,11 +499,54 @@
             "event": "📅 Installazione condizionatori"
           },
           {
+            "time": "15:30",
+            "event": "📅 Guida Flavio (Autoscuola Olmi, Via Romana, 147, 55012 Capannori LU, Italia)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Flavio Pallavolo"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 3 ore",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-11",
+        "schedule": [
+          {
+            "time": "09:00",
+            "event": "Scuola: 2B (2ª ora)"
+          },
+          {
+            "time": "10:00",
+            "event": "Scuola: 2B (3ª ora)"
+          },
+          {
+            "time": "11:00",
+            "event": "Scuola: 1B (4ª ora)"
+          },
+          {
+            "time": "12:00",
+            "event": "Scuola: 1B (5ª ora)"
+          },
+          {
+            "time": "15:00",
+            "event": "📅 Batteria Flavio"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "18:30",
+            "event": "📅 Maurizio Patrizia"
+          },
+          {
             "time": "18:30",
             "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
           }
         ],
-        "status": "👩‍🏫 Scuola Valchiusa — 3 ore"
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -654,37 +696,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-09",
-        "schedule": [
-          {
-            "time": "08:10",
-            "event": "Scienze — Lovi I."
-          },
-          {
-            "time": "09:10",
-            "event": "Inglese — Febi R."
-          },
-          {
-            "time": "10:10",
-            "event": "Matematica (2h) — Marini F."
-          },
-          {
-            "time": "13:30",
-            "event": "Sax — Mazzola M. 📍 Fillungo"
-          },
-          {
-            "time": "14:30",
-            "event": "Quartetto Sax Junior — Mazzola M. 📍 Fillungo"
-          },
-          {
-            "time": "15:30",
-            "event": "Ritorno: 🚆 Treno 16:31 (Stazione FS → 16:40 Altopascio)"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita ~15:30",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-10",
         "schedule": [
           {
@@ -716,11 +727,42 @@
             "event": "📅 Installazione condizionatori"
           },
           {
+            "time": "15:30",
+            "event": "📅 Guida Flavio (Autoscuola Olmi, Via Romana, 147, 55012 Capannori LU, Italia)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Flavio Pallavolo"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita ~14:10",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-11",
+        "schedule": [
+          {
+            "time": "08:10",
+            "event": "TAC (2h) — Meli A."
+          },
+          {
+            "time": "10:10",
+            "event": "Motorie (2h) — Tedeschi B."
+          },
+          {
+            "time": "12:10",
+            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
+          },
+          {
+            "time": "15:00",
+            "event": "📅 Batteria Flavio"
+          },
+          {
             "time": "18:30",
             "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~14:10"
+        "status": "🏫 Scuola — Uscita ~12:10"
       },
       "transport": [
         {
@@ -1006,15 +1048,15 @@
         ]
       },
       "jazz_pick": {
-        "artist": "John Coltrane",
-        "track": "Equinox",
-        "album": "Coltrane's Sound",
-        "year": "1960",
-        "context": "Blues modale, atmosferico e profondo. Uno dei brani più amati dai sassofonisti.",
-        "youtube_url": "https://www.youtube.com/watch?v=5m2HN2y0yV8"
+        "artist": "Wayne Shorter",
+        "track": "Footprints",
+        "album": "Adam's Apple",
+        "year": "1966",
+        "context": "Uno dei brani più suonati nel jazz. Tempo in 6/4, melodia misteriosa e ipnotica.",
+        "youtube_url": "https://www.youtube.com/watch?v=LgaIUqH0w6c"
       },
       "voti": {
-        "updated": "2026-12-09",
+        "updated": "2026-12-10",
         "media_generale": 6.36,
         "totale_voti": 23,
         "materie": [
@@ -1289,7 +1331,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-09: MATEMATICA: Es. 324 pag. 132 es. 361 pag. 135, es. 407 pag. 140, es. 444 pag. 145\n📝 2026-12-09: LINGUA STRANIERA-ING: p 54 n1,2,3,4,  p 55 n 2\n📝 2026-12-09: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche il Sole (struttura) e pian\n📝 2026-12-09: LABORATORIO DI MUSICA D'INSIEME: Inviare registrazione dei brani \"And so it goes\", \"O Love\"\n📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d\n📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi \n📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi\n📝 2026-12-14: STORIA DELLA MUSICA: Il Rinascimento e i suoi generi e strumenti. Ripassare il Medioevo in prevision"
+      "personal_notes": "📝 2026-12-10: STORIA E GEOGRAFIA: Portare geogr, per terminare l'ultimo argomento (grafici) e fare ripasso prima d\n📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi \n📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi\n📝 2026-12-14: STORIA DELLA MUSICA: Il Rinascimento e i suoi generi e strumenti. Ripassare il Medioevo in prevision\n📝 2026-12-15: MATEMATICA: Es. 390 pag. 138, es. 416 pag. 141, es. 470 e es. 472 pag. 146\n📝 2026-12-15: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche i corpi minori p. 88-89\n📝 2026-12-16: LABORATORIO DI MUSICA D'INSIEME: Lab. Archi Junior: saper cantare il tema di Astro del Ciel"
     },
     "ada": {
       "display_name": "Ada",
@@ -1298,25 +1340,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-09",
-        "schedule": [
-          {
-            "time": "08:15",
-            "event": "Ingresso scuola"
-          },
-          {
-            "time": "13:15",
-            "event": "Uscita scuola (giorno corto)"
-          },
-          {
-            "time": "16:45",
-            "event": "📅 Teatro Ada"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita 13:15",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-10",
         "schedule": [
           {
@@ -1332,7 +1355,26 @@
             "event": "📅 Installazione condizionatori"
           }
         ],
-        "status": "🏫 Scuola — Uscita 16:15"
+        "status": "🏫 Scuola — Uscita 16:15",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-11",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "12:15",
+            "event": "Uscita scuola (giorno corto)"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 12:15"
       },
       "personal_notes": ""
     }
