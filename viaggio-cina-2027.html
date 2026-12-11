@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🇨🇳 Viaggio in Cina 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-main: 'Inter', sans-serif;
+      --font-display: 'Playfair Display', serif;
+      --radius: 16px; --radius-sm: 10px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --transition: 0.25s ease;
+      --bg: #fbf6f0; --bg-card: #ffffff;
+      --bg-header: linear-gradient(135deg, #de2910 0%, #b91c1c 55%, #7f1d1d 100%);
+      --text-primary: #1a1a2e; --text-secondary: #6b7280; --text-light: #9ca3af;
+      --border: #eadfd3; --accent: #c81e1e; --gold: #f5b301;
+    }
+    [data-theme="dark"] {
+      --bg: #0f172a; --bg-card: #1e293b;
+      --bg-header: linear-gradient(135deg, #7f1d1d 0%, #1e293b 100%);
+      --text-primary: #f1f5f9; --text-secondary: #94a3b8; --text-light: #64748b;
+      --border: #334155; --accent: #f87171;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-main); background: var(--bg); color: var(--text-primary); min-height: 100vh; }
+    .site-header { background: var(--bg-header); color: #fff; padding: 2rem 2rem 3.5rem; position: relative; overflow: hidden; }
+    .site-header::after { content: '★'; position: absolute; right: 4%; top: -10px; font-size: 9rem; color: var(--gold); opacity: 0.18; }
+    .header-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: relative; z-index: 1; }
+    .header-title { font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.6rem); }
+    .header-subtitle { opacity: 0.85; font-size: 0.9rem; margin-top: 0.25rem; }
+    .countdown { font-size: 0.95rem; font-weight: 600; margin-top: 0.4rem; color: #ffe08a; }
+    .btn { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.35); color: #fff; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.8rem; cursor: pointer; font-family: var(--font-main); text-decoration: none; font-weight: 600; }
+    .btn:hover { background: rgba(255,255,255,0.3); }
+    .main-wrapper { max-width: 1100px; margin: -1.5rem auto 0; padding: 0 1.25rem 3rem; position: relative; z-index: 2; }
+    .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .tab { background: var(--bg-card); border: 1px solid var(--border); border-radius: 999px; padding: 0.5rem 1rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; color: var(--text-secondary); box-shadow: var(--shadow); font-family: var(--font-main); }
+    .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .tab .n { opacity: 0.7; font-weight: 500; margin-left: 0.2rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.25rem; margin-bottom: 1rem; }
+    .card h2 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-secondary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+    .panel { display: none; } .panel.active { display: block; }
+    .empty { color: var(--text-light); font-size: 0.9rem; padding: 0.5rem 0; }
+    .timeline { list-style: none; border-left: 3px solid var(--accent); margin-left: 0.5rem; }
+    .timeline li { position: relative; padding: 0 0 1.1rem 1.2rem; }
+    .timeline li::before { content: ''; position: absolute; left: -9px; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: var(--bg-card); border: 3px solid var(--accent); }
+    .tl-date { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; }
+    .tl-city { font-weight: 700; font-size: 1rem; }
+    .tl-plan { font-size: 0.88rem; color: var(--text-secondary); margin-top: 0.15rem; line-height: 1.4; }
+    .tl-tr { font-size: 0.78rem; color: var(--text-light); margin-top: 0.2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.85rem; }
+    .place { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem; }
+    .place-top { display: flex; justify-content: space-between; gap: 0.5rem; align-items: start; }
+    .place-name { font-weight: 700; }
+    .place-city { font-size: 0.78rem; color: var(--accent); font-weight: 600; margin-top: 0.1rem; }
+    .place-note { font-size: 0.84rem; color: var(--text-secondary); margin-top: 0.4rem; line-height: 1.4; }
+    .chip { font-size: 0.68rem; padding: 0.15rem 0.5rem; border-radius: 999px; background: var(--border); color: var(--text-secondary); white-space: nowrap; font-weight: 600; }
+    .chip.ok { background: #dcfce7; color: #166534; } .chip.idea { background: #fef3c7; color: #92400e; }
+    .filter { margin-bottom: 0.85rem; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .filter button { border: 1px solid var(--border); background: transparent; color: var(--text-secondary); border-radius: 999px; padding: 0.25rem 0.7rem; font-size: 0.78rem; cursor: pointer; }
+    .filter button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .hotel { border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: var(--radius-sm); padding: 0.85rem 1rem; margin-bottom: 0.7rem; }
+    .hotel-name { font-weight: 700; }
+    .hotel-meta { font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.25rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
+    .hotel a { color: var(--accent); }
+    .note { border-bottom: 1px dashed var(--border); padding: 0.6rem 0; font-size: 0.9rem; line-height: 1.45; display: flex; gap: 0.6rem; }
+    .note:last-child { border-bottom: none; }
+    .note-date { font-size: 0.72rem; color: var(--text-light); white-space: nowrap; padding-top: 0.15rem; }
+    .note.local { background: #fffbeb; } [data-theme="dark"] .note.local { background: #3b2f0b; }
+    .note .del { margin-left: auto; border: none; background: none; cursor: pointer; color: var(--text-light); }
+    .add-row { display: flex; gap: 0.5rem; margin-top: 0.8rem; }
+    .add-row input { flex: 1; padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); color: var(--text-primary); font-family: var(--font-main); }
+    .add-row button { padding: 0.5rem 1rem; border: none; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+    .progress { height: 10px; background: var(--border); border-radius: 999px; overflow: hidden; margin-bottom: 0.4rem; }
+    .progress > div { height: 100%; background: linear-gradient(90deg, var(--accent), var(--gold)); transition: width 0.3s; }
+    .progress-label { font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1rem; }
+    .todo-cat { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-light); font-weight: 700; margin: 0.9rem 0 0.3rem; }
+    .todo { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0; font-size: 0.92rem; cursor: pointer; }
+    .todo input { width: 18px; height: 18px; accent-color: var(--accent); }
+    .todo.done span { text-decoration: line-through; color: var(--text-light); }
+    .hint { font-size: 0.78rem; color: var(--text-light); margin-top: 0.8rem; line-height: 1.4; }
+    .hint button { border: 1px solid var(--border); background: none; color: var(--accent); border-radius: 999px; padding: 0.2rem 0.7rem; cursor: pointer; font-size: 0.78rem; margin-left: 0.3rem; }
+    footer { text-align: center; font-size: 0.75rem; color: var(--text-light); padding: 1rem 0 2rem; }
+    @media (max-width: 600px) { .site-header { padding: 1.5rem 1rem 3rem; } }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <h1 class="header-title">🇨🇳 Viaggio in Cina 2027</h1>
+      <p class="header-subtitle" id="subtitle">Il nostro contenitore per preparare il viaggio</p>
+      <div class="countdown" id="countdown"></div>
+    </div>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <a class="btn" href="index.html">← Dashboard</a>
+      <button class="btn" onclick="toggleDark()">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="main-wrapper">
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-p="itinerary">🗺️ Itinerario<span class="n" id="n-itinerary"></span></button>
+    <button class="tab" data-p="places">🏯 Posti da visitare<span class="n" id="n-places"></span></button>
+    <button class="tab" data-p="notes">📝 Note rapide<span class="n" id="n-notes"></span></button>
+    <button class="tab" data-p="hotels">🏨 Alberghi<span class="n" id="n-hotels"></span></button>
+    <button class="tab" data-p="todo">✅ To-Do<span class="n" id="n-todo"></span></button>
+  </nav>
+
+  <section class="panel active" id="p-itinerary"><div class="card"><h2>🗺️ Itinerario</h2><div id="itinerary"></div></div></section>
+  <section class="panel" id="p-places"><div class="card"><h2>🏯 Posti da visitare</h2><div class="filter" id="place-filter"></div><div class="grid" id="places"></div></div></section>
+  <section class="panel" id="p-notes"><div class="card"><h2>📝 Note rapide</h2>
+    <div id="notes"></div>
+    <div class="add-row"><input id="note-input" placeholder="Scrivi una nota veloce…" maxlength="500"><button onclick="addNote()">Aggiungi</button></div>
+    <div class="hint">Le note che aggiungi qui restano <b>su questo dispositivo</b> (sfondo giallo). Per condividerle con tutti:
+      <button onclick="copyLocal()">📋 Copia per PicoClaw</button> e incollale nella chat del bot.</div>
+  </div></section>
+  <section class="panel" id="p-hotels"><div class="card"><h2>🏨 Alberghi prenotati</h2><div id="hotels"></div></div></section>
+  <section class="panel" id="p-todo"><div class="card"><h2>✅ To-Do prima della partenza</h2>
+    <div class="progress"><div id="todo-bar" style="width:0"></div></div>
+    <div class="progress-label" id="todo-label"></div>
+    <div id="todo"></div>
+    <div class="hint">Le spunte si salvano <b>su questo dispositivo</b>. Per renderle definitive per tutti: <button onclick="copyLocal()">📋 Copia per PicoClaw</button></div>
+  </div></section>
+
+  <footer id="footer">—</footer>
+</main>
+
+<script>
+const LS_KEY = 'cina2027-local';
+let TRIP = null;
+let LOCAL = JSON.parse(localStorage.getItem(LS_KEY) || '{"todo":{},"notes":[]}');
+const saveLocal = () => localStorage.setItem(LS_KEY, JSON.stringify(LOCAL));
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const fmtDate = s => { if (!s) return ''; const d = new Date(s); return isNaN(d) ? esc(s) : d.toLocaleDateString('it-IT', {weekday:'short', day:'numeric', month:'short', year:'numeric'}); };
+const isUrl = s => /^https?:\/\//i.test(s || '');
+
+function toggleDark() {
+  const dark = document.body.getAttribute('data-theme') === 'dark';
+  document.body.setAttribute('data-theme', dark ? '' : 'dark');
+  localStorage.setItem('fd-theme', dark ? 'warm' : 'dark');
+}
+if (localStorage.getItem('fd-theme') === 'dark') document.body.setAttribute('data-theme', 'dark');
+
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === t));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'p-' + t.dataset.p));
+  history.replaceState(null, '', '#' + t.dataset.p);
+}));
+
+function renderAll() {
+  const T = TRIP;
+  if (T.travelers && T.travelers.length) document.getElementById('subtitle').textContent = 'In viaggio: ' + T.travelers.join(', ');
+  // countdown
+  const cd = document.getElementById('countdown');
+  if (T.departure) {
+    const days = Math.ceil((new Date(T.departure) - new Date()) / 86400000);
+    cd.textContent = days > 0 ? `✈️ Partenza tra ${days} giorni (${fmtDate(T.departure)})` : (days === 0 ? '✈️ Si parte oggi!' : '🧳 Buon viaggio!');
+  } else cd.textContent = '✈️ Date della partenza da definire';
+
+  // itinerario
+  const it = T.itinerary || [];
+  document.getElementById('itinerary').innerHTML = it.length ? `<ul class="timeline">${it.map(s => `
+    <li><div class="tl-date">${s.date ? fmtDate(s.date) : 'Data da definire'}</div>
+      <div class="tl-city">${esc(s.city)}</div>
+      ${s.plan ? `<div class="tl-plan">${esc(s.plan)}</div>` : ''}
+      ${s.transport ? `<div class="tl-tr">🚄 ${esc(s.transport)}</div>` : ''}</li>`).join('')}</ul>` : '<p class="empty">Nessuna tappa ancora.</p>';
+
+  // posti
+  renderPlaces('tutti');
+  const cities = ['tutti', ...new Set((T.places || []).map(p => p.city).filter(Boolean))];
+  document.getElementById('place-filter').innerHTML = cities.map((c, i) => `<button class="${i ? '' : 'on'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  document.querySelectorAll('#place-filter button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#place-filter button').forEach(x => x.classList.toggle('on', x === b));
+    renderPlaces(b.dataset.c);
+  });
+
+  // alberghi
+  const h = T.hotels || [];
+  document.getElementById('hotels').innerHTML = h.length ? h.map(x => `
+    <div class="hotel"><div class="hotel-name">${esc(x.name)} <span class="chip">${esc(x.city || '')}</span></div>
+      <div class="hotel-meta">
+        <span>📅 ${fmtDate(x.checkin)} → ${fmtDate(x.checkout)}</span>
+        ${x.address ? `<span>📍 ${esc(x.address)}</span>` : ''}
+        ${x.confirmation ? `<span>🔖 ${esc(x.confirmation)}</span>` : ''}
+        ${x.price ? `<span>💶 ${esc(x.price)}</span>` : ''}
+        ${isUrl(x.link) ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">Prenotazione ↗</a>` : ''}
+      </div>${x.note ? `<div class="place-note">${esc(x.note)}</div>` : ''}</div>`).join('')
+    : '<p class="empty">Nessun albergo prenotato per ora. Quando prenotate, inoltrate la conferma a PicoClaw e la aggiungo qui.</p>';
+
+  renderNotes(); renderTodo(); counts();
+  document.getElementById('footer').textContent = 'Ultimo aggiornamento dati: ' + (T.updated_at ? new Date(T.updated_at).toLocaleString('it-IT') : '—') + ' · 🦞 PicoClaw';
+}
+
+function renderPlaces(city) {
+  const list = (TRIP.places || []).filter(p => city === 'tutti' || p.city === city);
+  document.getElementById('places').innerHTML = list.length ? list.map(p => `
+    <div class="place"><div class="place-top"><div><div class="place-name">${esc(p.name)}</div><div class="place-city">${esc(p.city)}${p.type ? ' · ' + esc(p.type) : ''}</div></div>
+      <span class="chip ${p.status === 'confermato' ? 'ok' : 'idea'}">${p.status === 'confermato' ? '✔ in programma' : '💡 idea'}</span></div>
+      ${p.note ? `<div class="place-note">${esc(p.note)}</div>` : ''}
+      ${isUrl(p.link) ? `<div class="place-note"><a href="${esc(p.link)}" target="_blank" rel="noopener">Info ↗</a></div>` : ''}</div>`).join('')
+    : '<p class="empty">Nessun posto in lista.</p>';
+}
+
+function renderNotes() {
+  const shared = (TRIP.notes || []).map(n => ({...n, local: false}));
+  const local = LOCAL.notes.map((n, i) => ({...n, local: true, i}));
+  const all = [...local.slice().reverse(), ...shared.slice().reverse()];
+  document.getElementById('notes').innerHTML = all.length ? all.map(n => `
+    <div class="note ${n.local ? 'local' : ''}"><span class="note-date">${esc(n.date || '')}</span><span>${esc(n.text)}</span>
+      ${n.local ? `<button class="del" title="Elimina" onclick="delNote(${n.i})">✕</button>` : ''}</div>`).join('') : '<p class="empty">Nessuna nota.</p>';
+}
+function addNote() {
+  const inp = document.getElementById('note-input');
+  const text = inp.value.trim(); if (!text) return;
+  LOCAL.notes.push({ date: new Date().toISOString().slice(0, 10), text });
+  saveLocal(); inp.value = ''; renderNotes(); counts();
+}
+document.getElementById('note-input').addEventListener('keydown', e => { if (e.key === 'Enter') addNote(); });
+function delNote(i) { LOCAL.notes.splice(i, 1); saveLocal(); renderNotes(); counts(); }
+
+function todoDone(t, i) { const k = 't' + i; return k in LOCAL.todo ? LOCAL.todo[k] : !!t.done; }
+function renderTodo() {
+  const list = TRIP.todo || [];
+  const groups = {};
+  list.forEach((t, i) => (groups[t.category || 'Altro'] = groups[t.category || 'Altro'] || []).push([t, i]));
+  document.getElementById('todo').innerHTML = list.length ? Object.entries(groups).map(([cat, items]) => `
+    <div class="todo-cat">${esc(cat)}</div>` + items.map(([t, i]) => `
+    <label class="todo ${todoDone(t, i) ? 'done' : ''}"><input type="checkbox" ${todoDone(t, i) ? 'checked' : ''} onchange="setTodo(${i}, this.checked)"><span>${esc(t.text)}</span></label>`).join('')).join('')
+    : '<p class="empty">Nessuna attività.</p>';
+  const done = list.filter((t, i) => todoDone(t, i)).length;
+  const pct = list.length ? Math.round(done / list.length * 100) : 0;
+  document.getElementById('todo-bar').style.width = pct + '%';
+  document.getElementById('todo-label').textContent = `${done} di ${list.length} fatte (${pct}%)`;
+}
+function setTodo(i, v) {
+  const k = 't' + i;
+  if (v === !!TRIP.todo[i].done) delete LOCAL.todo[k]; else LOCAL.todo[k] = v;
+  saveLocal(); renderTodo(); counts();
+}
+
+function counts() {
+  const set = (id, n) => document.getElementById('n-' + id).textContent = n ? ` ${n}` : '';
+  set('itinerary', (TRIP.itinerary || []).filter(s => s.date).length);
+  set('places', (TRIP.places || []).length);
+  set('notes', (TRIP.notes || []).length + LOCAL.notes.length);
+  set('hotels', (TRIP.hotels || []).length);
+  const td = TRIP.todo || []; set('todo', td.length ? `${td.filter((t, i) => todoDone(t, i)).length}/${td.length}` : 0);
+}
+
+function copyLocal() {
+  const lines = ['Aggiorna il Viaggio in Cina 2027:'];
+  Object.entries(LOCAL.todo).forEach(([k, v]) => lines.push(`- to-do "${TRIP.todo[+k.slice(1)].text}" → ${v ? 'FATTO' : 'da fare'}`));
+  LOCAL.notes.forEach(n => lines.push(`- nota (${n.date}): ${n.text}`));
+  if (lines.length === 1) { alert('Nessuna modifica locale da condividere.'); return; }
+  const txt = lines.join('\n');
+  (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(
+    () => alert('Copiato! Incollalo nella chat di PicoClaw.'),
+    () => prompt('Copia questo testo e incollalo a PicoClaw:', txt));
+}
+
+fetch('data/viaggio-cina-2027.json?t=' + Date.now()).then(r => r.json()).then(d => {
+  TRIP = d; renderAll();
+  const h = location.hash.slice(1);
+  if (h) { const t = document.querySelector(`.tab[data-p="${h}"]`); if (t) t.click(); }
+}).catch(e => { document.querySelector('.main-wrapper').insertAdjacentHTML('afterbegin', '<div class="card">⚠️ Impossibile caricare i dati del viaggio.</div>'); console.error(e); });
+</script>
+</body>
+</html>

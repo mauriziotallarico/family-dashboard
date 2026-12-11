@@ -198,6 +198,33 @@
     .reminder-toggle:hover { background: var(--bg); color: var(--text-primary); border-color: var(--text-light); }
     .empty-state { text-align: center; color: var(--text-light); font-size: 0.85rem; padding: 1rem 0; }
 
+    /* ===== METEO IN GIRO ===== */
+    .cw-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    .cw-table th { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-light); font-weight: 600; text-align: center; padding: 0 0.2rem 0.4rem; }
+    .cw-table th:first-child { text-align: left; }
+    .cw-table td { padding: 0.3rem 0.2rem; border-top: 1px solid var(--border); text-align: center; white-space: nowrap; }
+    .cw-city { text-align: left !important; white-space: normal !important; font-weight: 600; line-height: 1.2; }
+    .cw-city small { display: block; font-weight: 400; color: var(--text-light); font-size: 0.7rem; }
+    .cw-now { font-weight: 700; color: var(--accent); }
+    .cw-day { display: inline-flex; align-items: center; gap: 0.1rem; }
+    .cw-day img { width: 30px; height: 30px; }
+    .cw-min { color: var(--text-light); }
+    .cw-foot { font-size: 0.7rem; color: var(--text-light); margin-top: 0.5rem; text-align: right; }
+
+    /* ===== FOTO DEL GIORNO ===== */
+    .potd { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.25rem; align-items: start; }
+    .potd-img-wrap { display: block; border-radius: var(--radius-sm); overflow: hidden; background: var(--border); }
+    .potd-img-wrap img { width: 100%; max-height: 420px; object-fit: cover; display: block; transition: transform 0.4s ease; }
+    .potd-img-wrap:hover img { transform: scale(1.02); }
+    .potd-desc { font-size: 0.95rem; line-height: 1.45; margin-bottom: 0.5rem; }
+    .potd-credit { font-size: 0.75rem; color: var(--text-light); margin-bottom: 1rem; }
+    .potd-credit a, .potd-otd a { color: var(--accent); text-decoration: none; }
+    .potd-otd h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-secondary); margin-bottom: 0.4rem; }
+    .potd-otd ul { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+    .potd-otd li { font-size: 0.85rem; line-height: 1.35; }
+    .potd-otd .yr { font-weight: 700; color: var(--accent); margin-right: 0.3rem; }
+    @media (max-width: 768px) { .potd { grid-template-columns: 1fr; } }
+
     /* ===== MENU ===== */
     .menu-row { margin-bottom: 0.75rem; }
     .menu-row:last-child { margin-bottom: 0; }
@@ -1119,6 +1146,7 @@
       <button class="theme-btn" onclick="setTheme('cool')">🌊 Cool</button>
       <button class="theme-btn" onclick="setTheme('nature')">🌿 Nature</button>
       <button class="theme-btn" onclick="setTheme('dark')">🌙 Dark</button>
+      <a class="theme-btn" href="viaggio-cina-2027.html" style="text-decoration:none">🇨🇳 Cina 2027</a>
     </div>
   </div>
 </header>
@@ -1152,8 +1180,19 @@
       </div>
     </div>
 
-    <!-- MENU OF THE DAY -->
-    <div class="card">
+    <!-- METEO IN GIRO (multi-città, live da Open-Meteo) -->
+    <div class="card" id="cities-weather-card">
+      <div class="card-header">
+        <span class="icon">🗺️</span>
+        <h3>Meteo in giro</h3>
+      </div>
+      <div class="card-body" id="cities-weather-body">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+
+    <!-- MENU OF THE DAY — disabilitato (FEATURES.menu = false), codice mantenuto -->
+    <div class="card" id="menu-card" style="display:none;">
       <div class="card-header">
         <span class="icon">🍽️</span>
         <h3>Menu del Giorno <span class="badge badge-reset" title="Reset giornaliero">reset daily</span></h3>
@@ -1182,6 +1221,17 @@
       </div>
       <div class="card-body" id="notes-body">
         <div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+
+    <!-- FOTO DEL GIORNO (Wikimedia Commons + Accadde oggi) -->
+    <div class="card" id="potd-card" style="grid-column: 1 / -1;">
+      <div class="card-header">
+        <span class="icon">📸</span>
+        <h3>Foto del giorno</h3>
+      </div>
+      <div class="card-body" id="potd-body">
+        <div class="skeleton" style="height:180px"></div>
       </div>
     </div>
 
@@ -1351,6 +1401,14 @@
             </div>
             <span class="link-arrow">→</span>
           </a>
+          <a href="viaggio-cina-2027.html" class="link-item">
+            <span class="link-icon">🇨🇳</span>
+            <div class="link-content">
+              <span class="link-title">Viaggio in Cina 2027</span>
+              <span class="link-desc">Itinerario, posti, hotel, to-do</span>
+            </div>
+            <span class="link-arrow">→</span>
+          </a>
           <a href="https://mauriziotallarico.github.io/NpL-Library/" target="_blank" rel="noopener" class="link-item">
             <span class="link-icon">📚</span>
             <div class="link-content">
@@ -1368,7 +1426,7 @@
 
 <footer class="site-footer">
   <span id="footer-family">Family Dashboard</span> &bull; Aggiornato automaticamente 2x/giorno &bull;
-  Dati via Telegram Bot &bull; Meteo: OpenWeatherMap
+  Dati via Telegram Bot &bull; Meteo: Open-Meteo &bull; Foto: Wikimedia Commons
 </footer>
 
 <script>
@@ -1431,6 +1489,121 @@ function renderWeather(weather) {
     <div class="weather-divider"></div>
     ${dayHTML(weather.tomorrow, 'Domani')}
   `;
+}
+
+// ===== FEATURE FLAGS =====
+// menu: card "Menu del Giorno" disabilitata (codice mantenuto; rimettere true per riattivarla)
+const FEATURES = { menu: false, citiesWeather: true, photoOfDay: true };
+
+// ===== METEO IN GIRO (Open-Meteo, live dal browser, nessuna chiave) =====
+const WEATHER_CITIES = [
+  { name: 'Vimercate',           sub: 'MB · Lombardia',      lat: 45.6155, lon: 9.3680,  tz: 'Europe/Rome' },
+  { name: 'Ascoli Piceno',       sub: 'AP · Marche',         lat: 42.8535, lon: 13.5740, tz: 'Europe/Rome' },
+  { name: 'Catanzaro',           sub: 'CZ · Calabria',       lat: 38.8825, lon: 16.6009, tz: 'Europe/Rome' },
+  { name: 'Montepaone Lido',     sub: 'CZ · Calabria',       lat: 38.7295, lon: 16.5424, tz: 'Europe/Rome' },
+  { name: 'Villa Rosa',          sub: 'Martinsicuro (TE)',   lat: 42.8506, lon: 13.9202, tz: 'Europe/Rome' },
+  { name: 'Monaco di Baviera',   sub: 'Baviera · DE',        lat: 48.1374, lon: 11.5755, tz: 'Europe/Berlin' },
+];
+const WMO_ICON_JS = {0:'01d',1:'02d',2:'03d',3:'04d',45:'50d',48:'50d',51:'09d',53:'09d',55:'09d',56:'09d',57:'09d',
+  61:'10d',63:'10d',65:'10d',66:'10d',67:'10d',71:'13d',73:'13d',75:'13d',77:'13d',80:'09d',81:'09d',82:'09d',
+  85:'13d',86:'13d',95:'11d',96:'11d',99:'11d'};
+const WMO_DESC_JS = {0:'Sereno',1:'Prev. sereno',2:'Parz. nuvoloso',3:'Nuvoloso',45:'Nebbia',48:'Nebbia con brina',
+  51:'Pioviggine leggera',53:'Pioviggine',55:'Pioviggine intensa',56:'Pioviggine gelata',57:'Pioviggine gelata',
+  61:'Pioggia leggera',63:'Pioggia',65:'Pioggia intensa',66:'Pioggia gelata',67:'Pioggia gelata',
+  71:'Neve leggera',73:'Neve',75:'Neve intensa',77:'Nevischio',80:'Rovesci leggeri',81:'Rovesci',82:'Rovesci intensi',
+  85:'Rovesci di neve',86:'Rovesci di neve',95:'Temporale',96:'Temporale con grandine',99:'Temporale con grandine'};
+
+async function loadCitiesWeather() {
+  const body = document.getElementById('cities-weather-body');
+  if (!body) return;
+  const url = 'https://api.open-meteo.com/v1/forecast?'
+    + 'latitude=' + WEATHER_CITIES.map(c => c.lat).join(',')
+    + '&longitude=' + WEATHER_CITIES.map(c => c.lon).join(',')
+    + '&current=temperature_2m,weather_code'
+    + '&daily=weather_code,temperature_2m_max,temperature_2m_min'
+    + '&forecast_days=2&timezone=auto';
+  try {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    let data = await r.json();
+    if (!Array.isArray(data)) data = [data];
+    renderCitiesWeather(data);
+  } catch (e) {
+    console.warn('Meteo città:', e);
+    body.innerHTML = '<p class="empty-state">Meteo delle città non disponibile</p>';
+  }
+}
+
+function renderCitiesWeather(list) {
+  const body = document.getElementById('cities-weather-body');
+  const day = (d, i) => {
+    const code = d.daily.weather_code[i];
+    const desc = WMO_DESC_JS[code] || ('Codice ' + code);
+    return `<span class="cw-day" title="${escapeHTML(desc)}"><img src="${weatherIconURL(WMO_ICON_JS[code] || '03d')}" alt="${escapeHTML(desc)}" loading="lazy">`
+      + `${Math.round(d.daily.temperature_2m_max[i])}°<span class="cw-min">/${Math.round(d.daily.temperature_2m_min[i])}°</span></span>`;
+  };
+  const rows = WEATHER_CITIES.map((c, i) => {
+    const d = list[i];
+    if (!d || !d.daily) return `<tr><td class="cw-city">${escapeHTML(c.name)}</td><td colspan="3">—</td></tr>`;
+    const now = d.current ? Math.round(d.current.temperature_2m) + '°' : '—';
+    return `<tr>
+      <td class="cw-city">${escapeHTML(c.name)}<small>${escapeHTML(c.sub)}</small></td>
+      <td class="cw-now">${now}</td>
+      <td>${day(d, 0)}</td>
+      <td>${day(d, 1)}</td>
+    </tr>`;
+  }).join('');
+  const t = new Date().toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+  body.innerHTML = `<table class="cw-table">
+      <thead><tr><th>Città</th><th>Ora</th><th>Oggi</th><th>Domani</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="cw-foot">Open-Meteo · aggiornato alle ${t}</div>`;
+}
+
+// ===== FOTO DEL GIORNO (Wikimedia: Picture of the Day + "Accadde oggi") =====
+// Cambia ogni giorno, è legata alla data, licenza libera con attribuzione, nessuna chiave API.
+async function loadPhotoOfDay() {
+  const body = document.getElementById('potd-body');
+  if (!body) return;
+  const d = new Date();
+  const ymd = `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}`;
+  try {
+    const r = await fetch(`https://api.wikimedia.org/feed/v1/wikipedia/it/featured/${ymd}`);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    renderPhotoOfDay(await r.json(), d);
+  } catch (e) {
+    console.warn('Foto del giorno:', e);
+    document.getElementById('potd-card').style.display = 'none';
+  }
+}
+
+function renderPhotoOfDay(feed, d) {
+  const body = document.getElementById('potd-body');
+  const im = feed && feed.image;
+  if (!im || !im.thumbnail) { document.getElementById('potd-card').style.display = 'none'; return; }
+  // miniatura ~1280px (più leggera dell'originale)
+  const src = im.thumbnail.source.replace(/\/(\d+)px-/, '/1280px-');
+  const desc = (im.description && im.description.text) || im.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, '');
+  const artist = (im.artist && (im.artist.text || im.artist.name)) || 'Autore sconosciuto';
+  const lic = im.license ? `<a href="${escapeHTML(im.license.url || '#')}" target="_blank" rel="noopener">${escapeHTML(im.license.type)}</a>` : '';
+  const otd = (feed.onthisday || []).slice().sort((a, b) => b.year - a.year).slice(0, 5).map(e => {
+    const p = (e.pages || [])[0];
+    const link = p && p.content_urls ? p.content_urls.desktop.page : null;
+    const txt = escapeHTML(e.text);
+    return `<li><span class="yr">${e.year}</span>${link ? `<a href="${escapeHTML(link)}" target="_blank" rel="noopener">${txt}</a>` : txt}</li>`;
+  }).join('');
+  const dateStr = d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long' });
+  body.innerHTML = `<div class="potd">
+      <a class="potd-img-wrap" href="${escapeHTML(im.file_page)}" target="_blank" rel="noopener">
+        <img src="${escapeHTML(src)}" alt="${escapeHTML(desc)}" loading="lazy" onerror="this.src='${escapeHTML(im.thumbnail.source)}'">
+      </a>
+      <div>
+        <div class="potd-desc">${escapeHTML(desc)}</div>
+        <div class="potd-credit">📷 ${escapeHTML(artist)} · ${lic} · <a href="${escapeHTML(im.file_page)}" target="_blank" rel="noopener">Wikimedia Commons</a></div>
+        ${otd ? `<div class="potd-otd"><h4>🗓️ Accadde il ${dateStr}</h4><ul>${otd}</ul></div>` : ''}
+      </div>
+    </div>`;
 }
 
 // ===== MENU =====
@@ -2403,7 +2576,10 @@ function renderDashboard(data) {
   // Shared
   if (data.shared) {
     renderWeather(data.shared.weather);
-    renderMenu(data.shared.menu_of_the_day);
+    if (FEATURES.menu) {
+      document.getElementById('menu-card').style.display = '';
+      renderMenu(data.shared.menu_of_the_day);
+    }
     renderReminders(data.shared.reminders);
     renderNotes(data.shared.notes);
     // Sensors
@@ -2449,8 +2625,11 @@ function renderDashboard(data) {
 
 // Init
 loadDashboard();
+if (FEATURES.citiesWeather) loadCitiesWeather();
+if (FEATURES.photoOfDay) loadPhotoOfDay();
 // Auto-refresh every 10 minutes
 setInterval(loadDashboard, 10 * 60 * 1000);
+if (FEATURES.citiesWeather) setInterval(loadCitiesWeather, 30 * 60 * 1000);
 </script>
 
 </body>
