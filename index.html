@@ -184,6 +184,18 @@
     .high .reminder-dot { background: #ef4444; }
     .medium .reminder-dot { background: #f59e0b; }
     .low .reminder-dot { background: #22c55e; }
+    .reminder-extra.reminder-hidden { display: none; }
+    .reminder-toggle {
+      margin-top: 0.6rem; width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px dashed var(--border);
+      background: transparent; color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      cursor: pointer; font-family: inherit;
+      font-size: 0.8rem; font-weight: 600;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .reminder-toggle:hover { background: var(--bg); color: var(--text-primary); border-color: var(--text-light); }
     .empty-state { text-align: center; color: var(--text-light); font-size: 0.85rem; padding: 1rem 0; }
 
     /* ===== MENU ===== */
@@ -1435,22 +1447,57 @@ function renderMenu(menu) {
 }
 
 // ===== REMINDERS =====
+// Estrae una chiave temporale dal testo del promemoria (YYYY-MM-DD [HH:MM]),
+// con fallback su added_at. Serve per ordinare i più vicini nel tempo.
+function reminderSortKey(r) {
+  const m = String(r.text || '').match(/(\d{4}-\d{2}-\d{2})(?:[^\d]*?(\d{2}):(\d{2}))?/);
+  if (m) {
+    const t = Date.parse(`${m[1]}T${m[2] || '00'}:${m[3] || '00'}:00`);
+    if (!isNaN(t)) return t;
+  }
+  const a = Date.parse(r.added_at || '');
+  return isNaN(a) ? Infinity : a;
+}
+
+function reminderItemHTML(r, hidden) {
+  return `
+      <li class="reminder-item ${r.priority}${hidden ? ' reminder-extra reminder-hidden' : ''}">
+        <span class="reminder-dot"></span>
+        <div>
+          <div class="reminder-text">${escapeHTML(r.text)}</div>
+          <div class="reminder-meta">da ${escapeHTML(r.added_by)} &bull; ${formatRelativeTime(r.added_at)}</div>
+        </div>
+      </li>`;
+}
+
 function renderReminders(reminders) {
   const body = document.getElementById('reminders-body');
   if (!reminders || reminders.length === 0) {
     body.innerHTML = '<p class="empty-state">✅ Nessun promemoria attivo</p>';
     return;
   }
+  const VISIBLE = 3;
+  // Ordina per data più vicina nel tempo (i prossimi per primi)
+  const sorted = reminders.slice().sort((a, b) => reminderSortKey(a) - reminderSortKey(b));
+  const head = sorted.slice(0, VISIBLE);
+  const extra = sorted.slice(VISIBLE);
+
   body.innerHTML = `<ul class="reminder-list">` +
-    reminders.map(r => `
-      <li class="reminder-item ${r.priority}">
-        <span class="reminder-dot"></span>
-        <div>
-          <div class="reminder-text">${r.text}</div>
-          <div class="reminder-meta">da ${r.added_by} &bull; ${formatRelativeTime(r.added_at)}</div>
-        </div>
-      </li>`).join('') +
-    `</ul>`;
+    head.map(r => reminderItemHTML(r, false)).join('') +
+    extra.map(r => reminderItemHTML(r, true)).join('') +
+    `</ul>` +
+    (extra.length
+      ? `<button class="reminder-toggle" id="reminder-toggle-btn" data-count="${extra.length}" data-expanded="0" onclick="toggleReminders(this)">▾ Mostra altri ${extra.length} promemoria</button>`
+      : '');
+}
+
+function toggleReminders(btn) {
+  const body = document.getElementById('reminders-body');
+  const extras = body.querySelectorAll('.reminder-extra');
+  const expanded = btn.dataset.expanded === '1';
+  extras.forEach(el => el.classList.toggle('reminder-hidden', expanded));
+  btn.dataset.expanded = expanded ? '0' : '1';
+  btn.textContent = expanded ? `▾ Mostra altri ${btn.dataset.count} promemoria` : '▴ Mostra meno';
 }
 
 // ===== NOTES =====
