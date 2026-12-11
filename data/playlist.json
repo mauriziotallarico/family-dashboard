@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-10 07:30",
+  "generated": "2026-12-11 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-11",
+          "artist": "Wayne Shorter",
+          "track": "Infant Eyes",
+          "album": "Speak No Evil",
+          "year": "1964",
+          "context": "Dedicata alla figlia. Ballad di una tenerezza disarmante.",
+          "youtube_url": "https://www.youtube.com/watch?v=CYg_3pQN-LU"
+        },
         {
           "type": "track",
           "date": "2026-12-10",
