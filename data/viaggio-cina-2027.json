@@ -1,0 +1,36 @@
+{
+  "_info": "Sorgente della pagina viaggio-cina-2027.html. Si aggiorna chiedendo a PicoClaw (es. 'aggiungi alla to-do Cina: ...').",
+  "title": "Viaggio in Cina 2027",
+  "updated_at": "2026-12-11T21:30:00+01:00",
+  "departure": "",
+  "return": "",
+  "travelers": [],
+  "itinerary": [
+    { "date": "", "city": "Da definire", "plan": "Aggiungi le tappe: data, città e programma della giornata.", "transport": "" }
+  ],
+  "places": [
+    { "name": "Città Proibita", "city": "Pechino", "type": "storia", "note": "Prenotazione online obbligatoria (con passaporto), biglietti finiti presto.", "status": "idea" },
+    { "name": "Grande Muraglia — Mutianyu", "city": "Pechino", "type": "storia", "note": "Meno affollata di Badaling; funivia e slittino, adatta ai ragazzi.", "status": "idea" },
+    { "name": "Esercito di terracotta", "city": "Xi'an", "type": "storia", "note": "Da Pechino ~4,5 h di treno alta velocità.", "status": "idea" },
+    { "name": "The Bund e Yu Garden", "city": "Shanghai", "type": "città", "note": "Skyline di Pudong la sera.", "status": "idea" },
+    { "name": "Fiume Li e Yangshuo", "city": "Guilin", "type": "natura", "note": "Paesaggi carsici, bici e bambù-rafting.", "status": "idea" },
+    { "name": "Centro di ricerca dei panda giganti", "city": "Chengdu", "type": "natura", "note": "Andare all'apertura, la mattina i panda sono attivi.", "status": "idea" }
+  ],
+  "hotels": [],
+  "notes": [
+    { "date": "2026-12-11", "text": "Ingresso senza visto per italiani fino a 30 giorni, prorogato fino al 31/12/2028 (annuncio ambasciata 01/12/2026). Ricontrollare prima della partenza." }
+  ],
+  "todo": [
+    { "text": "Fissare le date e prenotare i voli", "done": false, "category": "Viaggio" },
+    { "text": "Passaporti: validità residua ≥ 6 mesi e almeno 2 pagine libere (tutti e 4)", "done": false, "category": "Documenti" },
+    { "text": "Verificare le regole di ingresso senza visto (30 giorni) per i minori", "done": false, "category": "Documenti" },
+    { "text": "Assicurazione sanitaria di viaggio", "done": false, "category": "Documenti" },
+    { "text": "Installare Alipay e/o WeChat Pay e collegare la carta", "done": false, "category": "Pagamenti" },
+    { "text": "eSIM o roaming con accesso a Google/WhatsApp (oppure VPN)", "done": false, "category": "Tecnologia" },
+    { "text": "App utili: Amap, Trip.com (treni), traduttore offline, Didi", "done": false, "category": "Tecnologia" },
+    { "text": "Prenotare i treni ad alta velocità (aprono ~15 giorni prima)", "done": false, "category": "Viaggio" },
+    { "text": "Prenotare gli ingressi a Città Proibita e siti principali", "done": false, "category": "Viaggio" },
+    { "text": "Adattatori di corrente (tipo A/C/I) e powerbank in bagaglio a mano", "done": false, "category": "Bagagli" },
+    { "text": "Registrazione Dove siamo nel mondo (Farnesina)", "done": false, "category": "Documenti" }
+  ]
+}
