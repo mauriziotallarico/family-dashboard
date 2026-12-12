@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-11 15:00",
+  "generated": "2026-12-12 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-12",
+          "artist": "Joe Henderson",
+          "track": "Recorda Me",
+          "album": "Page One",
+          "year": "1963",
+          "context": "Bossa nova meets hard bop — una melodia che resta in testa per giorni.",
+          "youtube_url": "https://www.youtube.com/watch?v=tYv3jgbD_Hs"
+        },
         {
           "type": "track",
           "date": "2026-12-11",
@@ -818,6 +828,20 @@
           "youtube_url": "",
           "link": "",
           "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/boards-of-canada-inferno/3095278705.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "God is an astronaut - Embers",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/god-is-an-astronaut-embers/216433132.jpg",
           "source": "time-means-nothing.it"
         },
         {
