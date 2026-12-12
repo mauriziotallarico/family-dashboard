@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-11T15:00:44.198393",
+    "last_updated": "2026-12-12T07:30:31.448904",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-11T15:00:44.198410"
+    "school_data_updated": "2026-12-12T07:30:31.448927"
   },
   "config": {
     "family_name": "Tallarico",
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -31,147 +31,122 @@
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.197884"
+        "added_at": "2026-12-12T07:30:31.448330"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.197984"
+        "added_at": "2026-12-12T07:30:31.448417"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198017"
+        "added_at": "2026-12-12T07:30:31.448456"
       },
       {
         "id": "didup_3",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198047"
+        "added_at": "2026-12-12T07:30:31.448486"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198076"
+        "added_at": "2026-12-12T07:30:31.448583"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198105"
+        "added_at": "2026-12-12T07:30:31.448615"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198139"
+        "added_at": "2026-12-12T07:30:31.448644"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198166"
+        "added_at": "2026-12-12T07:30:31.448672"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198193"
+        "added_at": "2026-12-12T07:30:31.448700"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198222"
+        "added_at": "2026-12-12T07:30:31.448728"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-14 (08:10-09:10) — Verifica di geografia [M. ROSSI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198249"
+        "added_at": "2026-12-12T07:30:31.448756"
       },
       {
         "id": "didup_11",
         "text": "📚 2026-12-14 (09:30-10:30) — Interrogazione TAC: Paleari; Pisanu [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198277"
+        "added_at": "2026-12-12T07:30:31.448784"
       },
       {
         "id": "didup_12",
         "text": "📚 2026-12-12 (11:30-12:00) — st arte programmato Lin Ting E. , Giorgi [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-11T15:00:44.198305"
+        "added_at": "2026-12-12T07:30:31.448812"
       }
     ],
     "calendar_events": {
       "today": [
-        {
-          "time": "15:00",
-          "event": "📅 Batteria Flavio",
-          "all_day": false,
-          "summary": "Batteria Flavio"
-        },
-        {
-          "time": "17:00",
-          "event": "📅 Ada ginnastica",
-          "all_day": false,
-          "summary": "Ada ginnastica"
-        },
-        {
-          "time": "18:30",
-          "event": "📅 Maurizio Patrizia",
-          "all_day": false,
-          "summary": "Maurizio Patrizia"
-        },
-        {
-          "time": "18:30",
-          "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)",
-          "all_day": false,
-          "summary": "Visita sportiva Flavio"
-        }
-      ],
-      "tomorrow": [
         {
           "time": "11:00",
           "event": "📅 Catechismo Ada",
           "all_day": false,
           "summary": "Catechismo Ada"
         }
-      ]
+      ],
+      "tomorrow": []
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-11",
-        "description": "Rovesci leggeri",
-        "temp_min": 5,
-        "temp_max": 13,
-        "icon": "09d",
-        "humidity": 76,
-        "wind_speed": 2,
+        "date": "2026-12-12",
+        "description": "Nebbia",
+        "temp_min": 2,
+        "temp_max": 14,
+        "icon": "50d",
+        "humidity": 89,
+        "wind_speed": 4,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-12",
-        "description": "Nebbia",
-        "temp_min": 1,
-        "temp_max": 13,
-        "icon": "50d",
+        "date": "2026-12-13",
+        "description": "Pioggia leggera",
+        "temp_min": 0,
+        "temp_max": 7,
+        "icon": "10d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -182,30 +157,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 17.7,
-        "humidity": 71,
-        "battery": 88,
-        "last_update": "2026-12-11 14:48:46",
+        "temp": 17.9,
+        "humidity": 72,
+        "battery": 87,
+        "last_update": "2026-12-12 06:50:11",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 19.0,
-        "humidity": 70,
-        "battery": 82,
-        "last_update": "2026-12-11 14:49:02",
+        "temp": 19.2,
+        "humidity": 71,
+        "battery": 83,
+        "last_update": "2026-12-12 06:51:32",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 16.2,
-        "humidity": 66,
-        "battery": 74,
-        "last_update": "2026-12-11 14:48:32",
+        "temp": 16.7,
+        "humidity": 73,
+        "battery": 71,
+        "last_update": "2026-12-12 06:51:22",
         "battery_warning": false
       }
     ],
@@ -412,29 +387,6 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-11",
-        "schedule": [
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          },
-          {
-            "time": "18:30",
-            "event": "📅 Maurizio Patrizia"
-          },
-          {
-            "time": "18:30",
-            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
-          }
-        ],
-        "status": "💼 Lavoro",
-        "mood": "😊"
-      },
-      "tomorrow": {
         "date": "2026-12-12",
         "schedule": [
           {
@@ -442,6 +394,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "💼 Lavoro",
+        "mood": "😊"
+      },
+      "tomorrow": {
+        "date": "2026-12-13",
+        "schedule": [],
         "status": ""
       },
       "personal_notes": ""
@@ -453,45 +411,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-11",
-        "schedule": [
-          {
-            "time": "09:00",
-            "event": "Scuola: 2B (2ª ora)"
-          },
-          {
-            "time": "10:00",
-            "event": "Scuola: 2B (3ª ora)"
-          },
-          {
-            "time": "11:00",
-            "event": "Scuola: 1B (4ª ora)"
-          },
-          {
-            "time": "12:00",
-            "event": "Scuola: 1B (5ª ora)"
-          },
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          },
-          {
-            "time": "18:30",
-            "event": "📅 Maurizio Patrizia"
-          },
-          {
-            "time": "18:30",
-            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
-          }
-        ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-12",
         "schedule": [
           {
@@ -499,6 +418,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-13",
+        "schedule": [],
         "status": "🏠 A casa"
       },
       "full_schedule": {
@@ -649,33 +574,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-11",
-        "schedule": [
-          {
-            "time": "08:10",
-            "event": "TAC (2h) — Meli A."
-          },
-          {
-            "time": "10:10",
-            "event": "Motorie (2h) — Tedeschi B."
-          },
-          {
-            "time": "12:10",
-            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
-          },
-          {
-            "time": "15:00",
-            "event": "📅 Batteria Flavio"
-          },
-          {
-            "time": "18:30",
-            "event": "📅 Visita sportiva Flavio (Ilex Centro Medico dello Sport, Via Cesare Battisti, 87/A, 50054 Fucecchio FI, Italia)"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita ~12:10",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-12",
         "schedule": [
           {
@@ -695,7 +593,13 @@
             "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~12:10"
+        "status": "🏫 Scuola — Uscita ~12:10",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-13",
+        "schedule": [],
+        "status": "🏠 A casa"
       },
       "transport": [
         {
@@ -981,15 +885,15 @@
         ]
       },
       "jazz_pick": {
-        "artist": "Wayne Shorter",
-        "track": "Infant Eyes",
-        "album": "Speak No Evil",
-        "year": "1964",
-        "context": "Dedicata alla figlia. Ballad di una tenerezza disarmante.",
-        "youtube_url": "https://www.youtube.com/watch?v=CYg_3pQN-LU"
+        "artist": "Joe Henderson",
+        "track": "Recorda Me",
+        "album": "Page One",
+        "year": "1963",
+        "context": "Bossa nova meets hard bop — una melodia che resta in testa per giorni.",
+        "youtube_url": "https://www.youtube.com/watch?v=3c9zSAVWKEs"
       },
       "voti": {
-        "updated": "2026-12-11",
+        "updated": "2026-12-12",
         "media_generale": 6.36,
         "totale_voti": 23,
         "materie": [
@@ -1264,7 +1168,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-11: TEORIA, ANALISI E COMPOSIZIONE: Classroom: sulla dispensa chiamata \"Solfeggi\" studiare due esercizi \n📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi\n📝 2026-12-12: LING. LETT. ITALIANA: Gruppi di lavoro da inserire su Classroom\n📝 2026-12-12: LING. LETT. ITALIANA: Portare il materiale necessario per svolgere il lavoro di gruppo\n📝 2026-12-14: LINGUA STRANIERA-ING: studia e sottolinea p 205, fai p 210,211 2 a p 215 n2 in GRAMMAR.\n📝 2026-12-14: STORIA DELLA MUSICA: Il Rinascimento e i suoi generi e strumenti. Ripassare il Medioevo in prevision\n📝 2026-12-14: STORIA E GEOGRAFIA: Studiare per la verifica di geografia. Gli argomenti e il materiale è pubblicato\n📝 2026-12-15: MATEMATICA: Es. 390 pag. 138, es. 416 pag. 141, es. 470 e es. 472 pag. 146"
+      "personal_notes": "📝 2026-12-12: LING. LETT. ITALIANA: Vol.narrativa pag.173 e 213/216 con tutti gli esercizi\n📝 2026-12-12: LING. LETT. ITALIANA: Gruppi di lavoro da inserire su Classroom\n📝 2026-12-12: LING. LETT. ITALIANA: Portare il materiale necessario per svolgere il lavoro di gruppo\n📝 2026-12-14: LINGUA STRANIERA-ING: studia e sottolinea p 205, fai p 210,211 2 a p 215 n2 in GRAMMAR.\n📝 2026-12-14: STORIA DELLA MUSICA: Il Rinascimento e i suoi generi e strumenti. Ripassare il Medioevo in prevision\n📝 2026-12-14: STORIA E GEOGRAFIA: Studiare per la verifica di geografia. Gli argomenti e il materiale è pubblicato\n📝 2026-12-15: MATEMATICA: Es. 390 pag. 138, es. 416 pag. 141, es. 470 e es. 472 pag. 146\n📝 2026-12-15: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche i corpi minori p. 88-89"
     },
     "ada": {
       "display_name": "Ada",
@@ -1273,25 +1177,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-11",
-        "schedule": [
-          {
-            "time": "08:15",
-            "event": "Ingresso scuola"
-          },
-          {
-            "time": "12:15",
-            "event": "Uscita scuola (giorno corto)"
-          },
-          {
-            "time": "17:00",
-            "event": "📅 Ada ginnastica"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita 12:15",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-12",
         "schedule": [
           {
@@ -1299,6 +1184,12 @@
             "event": "📅 Catechismo Ada"
           }
         ],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-13",
+        "schedule": [],
         "status": "🏠 A casa"
       },
       "personal_notes": ""
