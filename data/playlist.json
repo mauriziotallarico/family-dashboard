@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 07:30",
+  "generated": "2026-12-12 15:00",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
@@ -3669,6 +3669,13 @@
         },
         {
           "type": "artist",
+          "artist": "Grace Ives",
+          "track": "Grace Ives",
+          "link": "https://www.graceives4u.com/",
+          "source": "Raindrop"
+        },
+        {
+          "type": "artist",
           "artist": "Grizzly Bear - 'Painted Ruins' out now.",
           "track": "Grizzly Bear - 'Painted Ruins' out now.",
           "link": "http://grizzly-bear.net",
@@ -4023,6 +4030,13 @@
           "track": "Queens of the stona age",
           "link": "http://www.qotsa.com/",
           "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "ratboys",
+          "track": "ratboys",
+          "link": "https://www.ratboysband.com/",
+          "source": "Raindrop"
         },
         {
           "type": "artist",
