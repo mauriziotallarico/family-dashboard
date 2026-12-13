@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-12 15:00",
+  "generated": "2026-12-13 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-13",
+          "artist": "Joe Henderson",
+          "track": "Mode for Joe",
+          "album": "Mode for Joe",
+          "year": "1966",
+          "context": "Groove modale con un sestetto stellare. Quintessenza del suono Blue Note anni '60.",
+          "youtube_url": "https://www.youtube.com/watch?v=sk1rT9Xsuc0"
+        },
         {
           "type": "track",
           "date": "2026-12-12",

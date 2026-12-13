@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_updated": "2026-12-12T15:00:36.309630",
+    "last_updated": "2026-12-13T07:30:13.232189",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
-    "school_day": true,
-    "no_school_reason": "",
+    "school_day": false,
+    "no_school_reason": "Domenica",
     "school_data_updated": "2026-12-12T15:00:36.309646"
   },
   "config": {
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -119,34 +119,46 @@
       }
     ],
     "calendar_events": {
-      "today": [
+      "today": [],
+      "tomorrow": [
         {
-          "time": "11:00",
-          "event": "📅 Catechismo Ada",
+          "time": "tutto il giorno",
+          "event": "📅 Maurizio Milano",
+          "all_day": true,
+          "summary": "Maurizio Milano"
+        },
+        {
+          "time": "17:30",
+          "event": "📅 Piano Ada",
           "all_day": false,
-          "summary": "Catechismo Ada"
+          "summary": "Piano Ada"
+        },
+        {
+          "time": "18:15",
+          "event": "📅 Giapponese",
+          "all_day": false,
+          "summary": "Giapponese"
         }
-      ],
-      "tomorrow": []
+      ]
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-12",
-        "description": "Nebbia",
-        "temp_min": 1,
-        "temp_max": 14,
-        "icon": "50d",
-        "humidity": 40,
+        "date": "2026-12-13",
+        "description": "Pioggia leggera",
+        "temp_min": -2,
+        "temp_max": 7,
+        "icon": "10d",
+        "humidity": 98,
         "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-13",
-        "description": "Pioggia leggera",
-        "temp_min": -1,
-        "temp_max": 7,
-        "icon": "10d",
+        "date": "2026-12-14",
+        "description": "Nebbia",
+        "temp_min": 0,
+        "temp_max": 11,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -157,30 +169,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.2,
+        "temp": 17.9,
         "humidity": 64,
-        "battery": 86,
-        "last_update": "2026-12-12 14:50:46",
+        "battery": 85,
+        "last_update": "2026-12-13 06:52:19",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 15.5,
-        "humidity": 71,
-        "battery": 82,
-        "last_update": "2026-12-12 14:52:41",
+        "temp": 14.3,
+        "humidity": 75,
+        "battery": 80,
+        "last_update": "2026-12-13 06:54:55",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.1,
-        "humidity": 68,
-        "battery": 70,
-        "last_update": "2026-12-12 14:52:44",
+        "temp": 16.6,
+        "humidity": 72,
+        "battery": 72,
+        "last_update": "2026-12-13 06:55:31",
         "battery_warning": false
       }
     ],
@@ -387,19 +399,27 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-12",
-        "schedule": [
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-13",
+        "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-13",
-        "schedule": [],
+        "date": "2026-12-14",
+        "schedule": [
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Maurizio Milano"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Piano Ada"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
         "status": ""
       },
       "personal_notes": ""
@@ -411,20 +431,44 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-12",
-        "schedule": [
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-13",
+        "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-13",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "date": "2026-12-14",
+        "schedule": [
+          {
+            "time": "08:00",
+            "event": "Scuola: 2B (1ª ora)"
+          },
+          {
+            "time": "09:00",
+            "event": "Scuola: 2B (2ª ora)"
+          },
+          {
+            "time": "10:00",
+            "event": "Scuola: 2B (3ª ora)"
+          },
+          {
+            "time": "11:00",
+            "event": "Scuola: 1B (4ª ora)"
+          },
+          {
+            "time": "tutto il giorno",
+            "event": "📅 Maurizio Milano"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Piano Ada"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -574,7 +618,13 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
+        "schedule": [],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-14",
         "schedule": [
           {
             "time": "08:10",
@@ -582,24 +632,38 @@
           },
           {
             "time": "09:10",
-            "event": "Italiano (2h) — Moncini M."
+            "event": "TAC — Meli A."
+          },
+          {
+            "time": "10:10",
+            "event": "Inglese — Febi R."
           },
           {
             "time": "11:10",
-            "event": "Storia dell'Arte — Lorenzini M."
+            "event": "Storia della Musica — Mascolo F."
           },
           {
             "time": "12:10",
-            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
+            "event": "Religione — Battaglia M."
+          },
+          {
+            "time": "14:10",
+            "event": "Pianoforte (2° str.) — Pieruccioni L."
+          },
+          {
+            "time": "15:30",
+            "event": "Sax — Mazzola M. 📍 Fillungo"
+          },
+          {
+            "time": "16:30",
+            "event": "Ritorno: 🚆 Treno 17:31 (Stazione FS → 17:40 Altopascio)"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~12:10",
-        "mood": ""
-      },
-      "tomorrow": {
-        "date": "2026-12-13",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "status": "🏫 Scuola — Uscita ~16:30"
       },
       "transport": [
         {
@@ -886,11 +950,11 @@
       },
       "jazz_pick": {
         "artist": "Joe Henderson",
-        "track": "Recorda Me",
-        "album": "Page One",
-        "year": "1963",
-        "context": "Bossa nova meets hard bop — una melodia che resta in testa per giorni.",
-        "youtube_url": "https://www.youtube.com/watch?v=3c9zSAVWKEs"
+        "track": "Mode for Joe",
+        "album": "Mode for Joe",
+        "year": "1966",
+        "context": "Groove modale con un sestetto stellare. Quintessenza del suono Blue Note anni '60.",
+        "youtube_url": "https://www.youtube.com/watch?v=sk1rT9Xsuc0"
       },
       "voti": {
         "updated": "2026-12-12",
@@ -1177,20 +1241,32 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-12",
-        "schedule": [
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-13",
+        "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-13",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "date": "2026-12-14",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "16:15",
+            "event": "Uscita scuola (giorno lungo)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Piano Ada"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 16:15"
       },
       "personal_notes": ""
     }
