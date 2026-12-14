@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-13 15:00",
+  "generated": "2026-12-14 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-14",
+          "artist": "Joe Henderson",
+          "track": "Tetragon",
+          "album": "Tetragon",
+          "year": "1967",
+          "context": "Composizione angolare e affascinante — Henderson esplora forme inusuali.",
+          "youtube_url": "https://www.youtube.com/watch?v=xtk_TIf8MSk"
+        },
         {
           "type": "track",
           "date": "2026-12-13",
