@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-15T07:30:35.686497",
+    "last_updated": "2026-12-15T15:00:36.581823",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-15T07:30:35.686514"
+    "school_data_updated": "2026-12-15T15:00:36.581840"
   },
   "config": {
     "family_name": "Tallarico",
@@ -31,77 +31,77 @@
         "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686045"
+        "added_at": "2026-12-15T15:00:36.581372"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686147"
+        "added_at": "2026-12-15T15:00:36.581465"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686181"
+        "added_at": "2026-12-15T15:00:36.581498"
       },
       {
         "id": "didup_3",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686211"
+        "added_at": "2026-12-15T15:00:36.581528"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686241"
+        "added_at": "2026-12-15T15:00:36.581558"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686269"
+        "added_at": "2026-12-15T15:00:36.581586"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686297"
+        "added_at": "2026-12-15T15:00:36.581620"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686325"
+        "added_at": "2026-12-15T15:00:36.581649"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686352"
+        "added_at": "2026-12-15T15:00:36.581677"
       },
       {
         "id": "didup_9",
         "text": "📚 2026-12-15 (11:00-11:30) — arte No interrogazioni [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686379"
+        "added_at": "2026-12-15T15:00:36.581705"
       },
       {
         "id": "didup_10",
         "text": "📚 2026-12-15 (09:00-10:00) — Verifica Storia della musica scritta su Medioevo, Rinascimento e concetti generali [F. MASCOLO]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-15T07:30:35.686406"
+        "added_at": "2026-12-15T15:00:36.581733"
       }
     ],
     "calendar_events": {
@@ -134,17 +134,17 @@
         "date": "2026-12-15",
         "description": "Pioviggine leggera",
         "temp_min": 1,
-        "temp_max": 11,
+        "temp_max": 8,
         "icon": "09d",
-        "humidity": 98,
-        "wind_speed": 2,
+        "humidity": 88,
+        "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
         "date": "2026-12-16",
         "description": "Pioviggine leggera",
-        "temp_min": 0,
-        "temp_max": 10,
+        "temp_min": 4,
+        "temp_max": 9,
         "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
@@ -156,30 +156,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 17.9,
+        "temp": 18.2,
         "humidity": 66,
         "battery": 83,
-        "last_update": "2026-12-15 06:56:01",
+        "last_update": "2026-12-15 14:56:42",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 14.1,
+        "temp": 13.5,
         "humidity": 76,
         "battery": 80,
-        "last_update": "2026-12-15 07:02:13",
+        "last_update": "2026-12-15 14:03:13",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 15.9,
-        "humidity": 76,
+        "temp": 15.2,
+        "humidity": 73,
         "battery": 74,
-        "last_update": "2026-12-15 07:03:51",
+        "last_update": "2026-12-15 14:05:04",
         "battery_warning": false
       }
     ],
@@ -1250,7 +1250,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-15: MATEMATICA: Es. 390 pag. 138, es. 416 pag. 141, es. 470 e es. 472 pag. 146\n📝 2026-12-15: STORIA DELL' ARTE: controllare su classroom il calendario delle presentazioni\n📝 2026-12-15: STORIA DELLA MUSICA: Verifica scritta sugli argomenti spiegati e ripassati: alto e basso Medioevo e \n📝 2026-12-15: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche i corpi minori p. 88-89\n📝 2026-12-16: LINGUA STRANIERA-ING: DAL LIBRO GIALLO DI GRAMMATICA \"INSIDE GRAMMAR\" FAI P 61, 62 P 77 E A P 62 N1,\n📝 2026-12-16: LABORATORIO DI MUSICA D'INSIEME: Lab. Archi Junior: saper cantare il tema di Astro del Ciel\n📝 2026-12-17: STORIA E GEOGRAFIA: Storia: studiare la religione mesopotamica (in generale) p.44, la ziqqurat p.45,\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Classroom: dispensa Solfeggi (4 dic.): melodie 9-12-14-15 trasportar"
+      "personal_notes": "📝 2026-12-15: MATEMATICA: Es. 390 pag. 138, es. 416 pag. 141, es. 470 e es. 472 pag. 146\n📝 2026-12-15: STORIA DELL' ARTE: controllare su classroom il calendario delle presentazioni\n📝 2026-12-15: STORIA DELLA MUSICA: Verifica scritta sugli argomenti spiegati e ripassati: alto e basso Medioevo e \n📝 2026-12-15: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche i corpi minori p. 88-89\n📝 2026-12-16: LINGUA STRANIERA-ING: DAL LIBRO GIALLO DI GRAMMATICA \"INSIDE GRAMMAR\" FAI P 61, 62 P 77 E A P 62 N1,\n📝 2026-12-16: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): studiare anche comete e origine sistema s\n📝 2026-12-16: LABORATORIO DI MUSICA D'INSIEME: Lab. Archi Junior: saper cantare il tema di Astro del Ciel\n📝 2026-12-17: STORIA E GEOGRAFIA: Storia: studiare la religione mesopotamica (in generale) p.44, la ziqqurat p.45,"
     },
     "ada": {
       "display_name": "Ada",
