@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-14 15:00",
+  "generated": "2026-12-15 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-15",
+          "artist": "Joe Henderson",
+          "track": "Black Narcissus",
+          "album": "Black Narcissus",
+          "year": "1969",
+          "context": "Ballad sensuale e misteriosa — il tono di Henderson è pura seta.",
+          "youtube_url": "https://www.youtube.com/watch?v=MigYYKlttV8"
+        },
         {
           "type": "track",
           "date": "2026-12-14",
