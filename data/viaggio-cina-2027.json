@@ -1,7 +1,7 @@
 {
   "_info": "Sorgente della pagina viaggio-cina-2027.html. Si aggiorna chiedendo a PicoClaw (es. 'aggiungi alla to-do Cina: ...').",
   "title": "Viaggio in Cina 2027",
-  "updated_at": "2026-12-11T21:30:00+01:00",
+  "updated_at": "2026-12-16T08:50:00+01:00",
   "departure": "",
   "return": "",
   "travelers": [],
@@ -21,7 +21,7 @@
     { "date": "2026-12-11", "text": "Ingresso senza visto per italiani fino a 30 giorni, prorogato fino al 31/12/2028 (annuncio ambasciata 01/12/2026). Ricontrollare prima della partenza." }
   ],
   "todo": [
-    { "text": "Fissare le date e prenotare i voli", "done": false, "category": "Viaggio" },
+    { "text": "Fissare le date e prenotare i voli", "done": true, "category": "Viaggio" },
     { "text": "Passaporti: validità residua ≥ 6 mesi e almeno 2 pagine libere (tutti e 4)", "done": false, "category": "Documenti" },
     { "text": "Verificare le regole di ingresso senza visto (30 giorni) per i minori", "done": false, "category": "Documenti" },
     { "text": "Assicurazione sanitaria di viaggio", "done": false, "category": "Documenti" },
