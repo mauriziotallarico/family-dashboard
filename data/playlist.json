@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-15 15:00",
+  "generated": "2026-12-16 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-16",
+          "artist": "Kamasi Washington",
+          "track": "Street Fighter Mas",
+          "album": "Heaven and Earth",
+          "year": "2018",
+          "context": "Groove funky e sax potente — perfetto per alzare l'energia.",
+          "youtube_url": "https://www.youtube.com/watch?v=YFe5a66BuCw"
+        },
         {
           "type": "track",
           "date": "2026-12-15",
