@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-17T07:30:42.875376",
+    "last_updated": "2026-12-17T15:00:44.413749",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-17T07:30:42.875393"
+    "school_data_updated": "2026-12-17T15:00:44.413769"
   },
   "config": {
     "family_name": "Tallarico",
@@ -31,63 +31,63 @@
         "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.874968"
+        "added_at": "2026-12-17T15:00:44.413313"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875083"
+        "added_at": "2026-12-17T15:00:44.413430"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875117"
+        "added_at": "2026-12-17T15:00:44.413467"
       },
       {
         "id": "didup_3",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875147"
+        "added_at": "2026-12-17T15:00:44.413498"
       },
       {
         "id": "didup_4",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875177"
+        "added_at": "2026-12-17T15:00:44.413530"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875206"
+        "added_at": "2026-12-17T15:00:44.413560"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875234"
+        "added_at": "2026-12-17T15:00:44.413588"
       },
       {
         "id": "didup_7",
         "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875261"
+        "added_at": "2026-12-17T15:00:44.413617"
       },
       {
         "id": "didup_8",
         "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T07:30:42.875289"
+        "added_at": "2026-12-17T15:00:44.413644"
       }
     ],
     "calendar_events": {
@@ -124,23 +124,23 @@
     "weather": {
       "today": {
         "date": "2026-12-17",
-        "description": "Pioggia",
+        "description": "Pioggia leggera",
         "temp_min": 5,
         "temp_max": 11,
         "icon": "10d",
-        "humidity": 97,
-        "wind_speed": 2,
-        "precipitation_mm": 7.4
+        "humidity": 85,
+        "wind_speed": 4,
+        "precipitation_mm": 3.4
       },
       "tomorrow": {
         "date": "2026-12-18",
-        "description": "Pioggia",
-        "temp_min": 9,
-        "temp_max": 14,
-        "icon": "10d",
+        "description": "Rovesci leggeri",
+        "temp_min": 10,
+        "temp_max": 12,
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 13.1
+        "precipitation_mm": 12.5
       }
     },
     "sensors": [
@@ -148,30 +148,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.4,
-        "humidity": 69,
+        "temp": 18.1,
+        "humidity": 71,
         "battery": 82,
-        "last_update": "2026-12-17 07:02:11",
+        "last_update": "2026-12-17 14:03:24",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 16.8,
-        "humidity": 72,
-        "battery": 80,
-        "last_update": "2026-12-17 07:03:59",
+        "temp": 21.2,
+        "humidity": 69,
+        "battery": 84,
+        "last_update": "2026-12-17 14:05:08",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.0,
-        "humidity": 73,
+        "temp": 16.3,
+        "humidity": 70,
         "battery": 68,
-        "last_update": "2026-12-17 07:04:14",
+        "last_update": "2026-12-17 14:05:29",
         "battery_warning": false
       }
     ],
@@ -1253,7 +1253,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-17: LINGUA STRANIERA-ING: porta il libro giallo di grammatica.\n📝 2026-12-17: STORIA E GEOGRAFIA: Storia: studiare la religione mesopotamica (in generale) p.44, la ziqqurat p.45,\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Classroom: dispensa Solfeggi (4 dic.): melodie 9-12-14-15 trasportar\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Venerdì 18/12 si svolgerà il controllo dei quaderni (chi è rimasta/o\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
+      "personal_notes": "📝 2026-12-17: LINGUA STRANIERA-ING: porta il libro giallo di grammatica.\n📝 2026-12-17: STORIA E GEOGRAFIA: Storia: studiare la religione mesopotamica (in generale) p.44, la ziqqurat p.45,\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Classroom: dispensa Solfeggi (4 dic.): melodie 9-12-14-15 trasportar\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Venerdì 18/12 si svolgerà il controllo dei quaderni (chi è rimasta/o\n📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
     },
     "ada": {
       "display_name": "Ada",
