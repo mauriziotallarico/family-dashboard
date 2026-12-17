@@ -1,0 +1,550 @@
+{
+ "updated_at": "2026-12-16T18:03:08+01:00",
+ "bacino": "Piana di Lucca (Altopascio, Capannori, Porcari, Montecarlo)",
+ "regole": {
+  "cambio_turno": "sabato 8:00",
+  "diurno": "8:00–20:00",
+  "notturno": "20:00–8:00 a battenti aperti"
+ },
+ "fonte": {
+  "pdf": "https://comune.altopascio.lu.it/s3/197/allegati/suap/calendario-turni-2026-lucca-e-piana-di-lucca.pdf",
+  "pagina": "https://www.comune.altopascio.lu.it/index.php/it/documenti_pubblici/turni-farmacie-piana-di-lucca-anno-2026",
+  "verifica_live": "https://farmaciediturno.org/comune.asp?cod=46001"
+ },
+ "valido_fino_a": "2027-01-02",
+ "sempre_aperta": {
+  "nome": "Farmacia Comunale 24h (Boots)",
+  "comune": "Lucca",
+  "zona": "Piazza Curtatone (stazione)",
+  "indirizzo": "Piazza Curtatone, 7",
+  "tel": "0583491398",
+  "orario": "aperta 24 ore su 24"
+ },
+ "farmacie": {
+  "regoli": {
+   "nome": "Farmacia Regoli",
+   "comune": "Altopascio",
+   "zona": "Altopascio centro",
+   "indirizzo": "Via Gavinana, 62",
+   "tel": "058325108",
+   "orario": "8:00–20:00"
+  },
+  "marginone": {
+   "nome": "Farmacia Marginone",
+   "comune": "Altopascio",
+   "zona": "Marginone",
+   "indirizzo": "Via Prov. Mammianese Sud, 3",
+   "tel": "0583286515",
+   "orario": "8:00–13:00 · 15:30–20:00"
+  },
+  "calendula": {
+   "nome": "Farmacia La Calendula",
+   "comune": "Altopascio",
+   "zona": "Chimenti",
+   "indirizzo": "Via Prov. Lucchese Romana, 85/D",
+   "tel": "05831924233",
+   "orario": "8:00–13:15 · 15:30–19:30"
+  },
+  "baldacci": {
+   "nome": "Farmacia Baldacci",
+   "comune": "Altopascio",
+   "zona": "Spianate",
+   "indirizzo": "Via Mazzei, 34/36",
+   "tel": "058320870",
+   "orario": "9:00–13:00 · 15:30–19:30"
+  },
+  "com_badia": {
+   "nome": "Farmacia Comunale Altopascio",
+   "comune": "Altopascio",
+   "zona": "Badia Pozzeveri",
+   "indirizzo": "Via Lucchese Romana, 21",
+   "tel": "0583278652",
+   "orario": "8:00–20:00"
+  },
+  "san_paolo": {
+   "nome": "Farmacia San Paolo",
+   "comune": "Capannori",
+   "zona": "Pieve San Paolo",
+   "indirizzo": "Via di Tiglio, 41/B",
+   "tel": "0583980875"
+  },
+  "troilo": {
+   "nome": "Farmacia Troilo",
+   "comune": "Montecarlo",
+   "zona": "Turchetto",
+   "indirizzo": "Via di Montecarlo, 140/B",
+   "tel": "058322036"
+  },
+  "giannini_lu": {
+   "nome": "Farmacia Giannini",
+   "comune": "Capannori",
+   "zona": "Lunata",
+   "indirizzo": "Via Pesciatina, 60",
+   "tel": "0583436043"
+  },
+  "giannini_ca": {
+   "nome": "Farmacia Giannini",
+   "comune": "Capannori",
+   "zona": "Capannori centro",
+   "indirizzo": "Via del Popolo, 25/A",
+   "tel": "0583935106"
+  },
+  "com_cap_nord": {
+   "nome": "Farmacia Comunale Capannori Nord (Boots)",
+   "comune": "Capannori",
+   "zona": "Capannori",
+   "indirizzo": "Viale Europa, 2/a",
+   "tel": "0583429751"
+  },
+  "com_cap_c": {
+   "nome": "Farmacia Comunale Capannori Centro (Boots)",
+   "comune": "Capannori",
+   "zona": "Capannori centro",
+   "indirizzo": "Piazza Aldo Moro, 4/a",
+   "tel": "0583933260"
+  },
+  "porcari_com": {
+   "nome": "Farmacia di Porcari (Comunale)",
+   "comune": "Porcari",
+   "zona": "Porcari",
+   "indirizzo": "Via Romana Est, 78/4",
+   "tel": "0583295733"
+  },
+  "felia": {
+   "nome": "Farmacia Felia Porcari (ex Piegaia)",
+   "comune": "Porcari",
+   "zona": "Porcari",
+   "indirizzo": "Via Romana Ovest, 45b",
+   "tel": "0583299007"
+  },
+  "salerno": {
+   "nome": "Farmacia Salerno",
+   "comune": "Capannori",
+   "zona": "Matraia",
+   "indirizzo": "Via di Matraia, 32",
+   "tel": "0583392813"
+  },
+  "le_ville": {
+   "nome": "Farmacia Le Ville",
+   "comune": "Capannori",
+   "zona": "Lammari",
+   "indirizzo": "Via delle Ville, 128",
+   "tel": "0583962013"
+  },
+  "biagi": {
+   "nome": "Farmacia Biagi",
+   "comune": "Capannori",
+   "zona": "San Leonardo in Treponzio",
+   "indirizzo": "Via di Tiglio, 513",
+   "tel": "058390422"
+  },
+  "drmax_marlia": {
+   "nome": "Farmacia Dr. Max",
+   "comune": "Capannori",
+   "zona": "Marlia",
+   "indirizzo": "Viale Europa, 313/v",
+   "tel": "058330206"
+  },
+  "drmax_colle": {
+   "nome": "Farmacia Dr. Max",
+   "comune": "Capannori",
+   "zona": "Colle di Compito",
+   "indirizzo": "Via di Tiglio, 512",
+   "tel": "0583979064"
+  },
+  "lappato": {
+   "nome": "Farmacia di Lappato",
+   "comune": "Capannori",
+   "zona": "Lappato",
+   "indirizzo": "Via Pesciatina, 922",
+   "tel": "05831711519"
+  },
+  "guamo": {
+   "nome": "Farmacia di Guamo",
+   "comune": "Capannori",
+   "zona": "Guamo",
+   "indirizzo": "Via di Vorno, 12/Z",
+   "tel": "0583947831"
+  },
+  "ss_annunziata": {
+   "nome": "Farmacia SS. Annunziata",
+   "comune": "Capannori",
+   "zona": "Segromigno in Monte",
+   "indirizzo": "Via Nuova, 60/b",
+   "tel": "0583928052"
+  },
+  "s_gemma": {
+   "nome": "Farmacia Santa Gemma",
+   "comune": "Capannori",
+   "zona": "Borgonuovo",
+   "indirizzo": "Via Pesciatina, 481",
+   "tel": "0583927173"
+  }
+ },
+ "turni": [
+  {
+   "dal": "2026-01-03",
+   "farmacie": [
+    "san_paolo",
+    "troilo"
+   ]
+  },
+  {
+   "dal": "2026-01-10",
+   "farmacie": [
+    "giannini_lu",
+    "calendula"
+   ]
+  },
+  {
+   "dal": "2026-01-17",
+   "farmacie": [
+    "com_cap_nord",
+    "marginone"
+   ]
+  },
+  {
+   "dal": "2026-01-24",
+   "farmacie": [
+    "porcari_com",
+    "salerno"
+   ]
+  },
+  {
+   "dal": "2026-01-31",
+   "farmacie": [
+    "com_cap_c",
+    "regoli"
+   ]
+  },
+  {
+   "dal": "2026-02-07",
+   "farmacie": [
+    "le_ville",
+    "biagi"
+   ]
+  },
+  {
+   "dal": "2026-02-14",
+   "farmacie": [
+    "drmax_marlia",
+    "baldacci"
+   ]
+  },
+  {
+   "dal": "2026-02-21",
+   "farmacie": [
+    "giannini_ca",
+    "lappato"
+   ]
+  },
+  {
+   "dal": "2026-02-28",
+   "farmacie": [
+    "felia",
+    "guamo"
+   ]
+  },
+  {
+   "dal": "2026-03-07",
+   "farmacie": [
+    "ss_annunziata",
+    "drmax_colle"
+   ]
+  },
+  {
+   "dal": "2026-03-14",
+   "farmacie": [
+    "s_gemma",
+    "com_badia"
+   ]
+  },
+  {
+   "dal": "2026-03-21",
+   "farmacie": [
+    "san_paolo",
+    "troilo"
+   ]
+  },
+  {
+   "dal": "2026-03-28",
+   "farmacie": [
+    "com_cap_nord",
+    "calendula"
+   ]
+  },
+  {
+   "dal": "2026-04-04",
+   "farmacie": [
+    "giannini_lu",
+    "marginone"
+   ]
+  },
+  {
+   "dal": "2026-04-11",
+   "farmacie": [
+    "porcari_com",
+    "salerno"
+   ]
+  },
+  {
+   "dal": "2026-04-18",
+   "farmacie": [
+    "com_cap_c",
+    "regoli"
+   ]
+  },
+  {
+   "dal": "2026-04-25",
+   "farmacie": [
+    "le_ville",
+    "biagi"
+   ]
+  },
+  {
+   "dal": "2026-05-02",
+   "farmacie": [
+    "drmax_marlia",
+    "baldacci"
+   ]
+  },
+  {
+   "dal": "2026-05-09",
+   "farmacie": [
+    "giannini_ca",
+    "lappato"
+   ]
+  },
+  {
+   "dal": "2026-05-16",
+   "farmacie": [
+    "felia",
+    "guamo"
+   ]
+  },
+  {
+   "dal": "2026-05-23",
+   "farmacie": [
+    "ss_annunziata",
+    "drmax_colle"
+   ]
+  },
+  {
+   "dal": "2026-05-30",
+   "farmacie": [
+    "s_gemma",
+    "com_badia"
+   ]
+  },
+  {
+   "dal": "2026-06-06",
+   "farmacie": [
+    "san_paolo",
+    "troilo"
+   ]
+  },
+  {
+   "dal": "2026-06-13",
+   "farmacie": [
+    "com_cap_nord",
+    "calendula"
+   ]
+  },
+  {
+   "dal": "2026-06-20",
+   "farmacie": [
+    "giannini_lu",
+    "marginone"
+   ]
+  },
+  {
+   "dal": "2026-06-27",
+   "farmacie": [
+    "porcari_com",
+    "salerno"
+   ]
+  },
+  {
+   "dal": "2026-07-04",
+   "farmacie": [
+    "com_cap_c",
+    "regoli"
+   ]
+  },
+  {
+   "dal": "2026-07-11",
+   "farmacie": [
+    "le_ville",
+    "biagi"
+   ]
+  },
+  {
+   "dal": "2026-07-18",
+   "farmacie": [
+    "drmax_marlia",
+    "baldacci"
+   ]
+  },
+  {
+   "dal": "2026-07-25",
+   "farmacie": [
+    "giannini_ca",
+    "lappato"
+   ]
+  },
+  {
+   "dal": "2026-08-01",
+   "farmacie": [
+    "felia",
+    "guamo"
+   ]
+  },
+  {
+   "dal": "2026-08-08",
+   "farmacie": [
+    "ss_annunziata",
+    "drmax_colle"
+   ]
+  },
+  {
+   "dal": "2026-08-15",
+   "farmacie": [
+    "s_gemma",
+    "com_badia"
+   ]
+  },
+  {
+   "dal": "2026-08-22",
+   "farmacie": [
+    "san_paolo",
+    "troilo"
+   ]
+  },
+  {
+   "dal": "2026-08-29",
+   "farmacie": [
+    "com_cap_nord",
+    "calendula"
+   ]
+  },
+  {
+   "dal": "2026-09-05",
+   "farmacie": [
+    "giannini_lu",
+    "marginone"
+   ]
+  },
+  {
+   "dal": "2026-09-12",
+   "farmacie": [
+    "porcari_com",
+    "salerno"
+   ]
+  },
+  {
+   "dal": "2026-09-19",
+   "farmacie": [
+    "com_cap_c",
+    "regoli"
+   ]
+  },
+  {
+   "dal": "2026-09-26",
+   "farmacie": [
+    "le_ville",
+    "biagi"
+   ]
+  },
+  {
+   "dal": "2026-10-03",
+   "farmacie": [
+    "drmax_marlia",
+    "baldacci"
+   ]
+  },
+  {
+   "dal": "2026-10-10",
+   "farmacie": [
+    "giannini_ca",
+    "lappato"
+   ]
+  },
+  {
+   "dal": "2026-10-17",
+   "farmacie": [
+    "felia",
+    "guamo"
+   ]
+  },
+  {
+   "dal": "2026-10-24",
+   "farmacie": [
+    "ss_annunziata",
+    "drmax_colle"
+   ]
+  },
+  {
+   "dal": "2026-10-31",
+   "farmacie": [
+    "s_gemma",
+    "com_badia"
+   ]
+  },
+  {
+   "dal": "2026-11-07",
+   "farmacie": [
+    "san_paolo",
+    "troilo"
+   ]
+  },
+  {
+   "dal": "2026-11-14",
+   "farmacie": [
+    "com_cap_nord",
+    "calendula"
+   ]
+  },
+  {
+   "dal": "2026-11-21",
+   "farmacie": [
+    "giannini_lu",
+    "marginone"
+   ]
+  },
+  {
+   "dal": "2026-11-28",
+   "farmacie": [
+    "porcari_com",
+    "salerno"
+   ]
+  },
+  {
+   "dal": "2026-12-05",
+   "farmacie": [
+    "com_cap_c",
+    "regoli"
+   ]
+  },
+  {
+   "dal": "2026-12-12",
+   "farmacie": [
+    "le_ville",
+    "biagi"
+   ]
+  },
+  {
+   "dal": "2026-12-19",
+   "farmacie": [
+    "drmax_marlia",
+    "baldacci"
+   ]
+  },
+  {
+   "dal": "2026-12-26",
+   "farmacie": [
+    "giannini_ca",
+    "lappato"
+   ]
+  }
+ ]
+}

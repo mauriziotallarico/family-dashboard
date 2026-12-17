@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💊 Farmacie di turno — Altopascio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-main: 'Inter', sans-serif; --font-display: 'Playfair Display', serif;
+      --radius: 16px; --radius-sm: 10px; --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --bg: #f2f8f4; --bg-card: #ffffff;
+      --bg-header: linear-gradient(135deg, #0f9d58 0%, #0b7a45 55%, #075232 100%);
+      --text-primary: #1a1a2e; --text-secondary: #6b7280; --text-light: #9ca3af;
+      --border: #d8e8de; --accent: #0b8a4e; --accent-soft: #e3f5ea; --warn: #b45309; --warn-soft: #fff7e6;
+    }
+    [data-theme="dark"] {
+      --bg: #0f172a; --bg-card: #1e293b; --bg-header: linear-gradient(135deg, #075232 0%, #1e293b 100%);
+      --text-primary: #f1f5f9; --text-secondary: #94a3b8; --text-light: #64748b;
+      --border: #334155; --accent: #34d399; --accent-soft: #12352a; --warn: #fbbf24; --warn-soft: #3b2f0b;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-main); background: var(--bg); color: var(--text-primary); min-height: 100vh; }
+    .site-header { background: var(--bg-header); color: #fff; padding: 2rem 2rem 3.5rem; position: relative; overflow: hidden; }
+    .site-header::after { content: '✚'; position: absolute; right: 4%; top: -18px; font-size: 9rem; opacity: 0.15; }
+    .header-inner { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: relative; z-index: 1; }
+    .header-title { font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.4rem); }
+    .header-subtitle { opacity: 0.88; font-size: 0.9rem; margin-top: 0.25rem; }
+    .btn { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.35); color: #fff; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.8rem; cursor: pointer; font-family: var(--font-main); text-decoration: none; font-weight: 600; }
+    .btn:hover { background: rgba(255,255,255,0.3); }
+    .main-wrapper { max-width: 1000px; margin: -1.5rem auto 0; padding: 0 1.25rem 3rem; position: relative; z-index: 2; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.25rem; margin-bottom: 1rem; }
+    .card h2 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-secondary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .card h2 .sub { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--text-light); font-size: 0.8rem; }
+    .now-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.9rem; }
+    .ph { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+    .ph.home { border: 2px solid var(--accent); background: var(--accent-soft); }
+    .ph .name { font-weight: 700; font-size: 1.05rem; }
+    .ph .where { color: var(--text-secondary); font-size: 0.85rem; }
+    .ph .hours { font-size: 0.8rem; color: var(--text-secondary); }
+    .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 999px; background: var(--accent); color: #fff; vertical-align: middle; margin-left: 0.3rem; }
+    .badge.grey { background: var(--text-light); }
+    .actions { display: flex; gap: 0.5rem; margin-top: 0.4rem; flex-wrap: wrap; }
+    .actions a { font-size: 0.85rem; font-weight: 600; text-decoration: none; padding: 0.45rem 0.8rem; border-radius: 999px; border: 1px solid var(--accent); color: var(--accent); }
+    .actions a.call { background: var(--accent); color: #fff; }
+    .status { font-size: 0.9rem; margin-bottom: 0.9rem; color: var(--text-secondary); }
+    .status b { color: var(--text-primary); }
+    .alert { background: var(--warn-soft); color: var(--warn); border-radius: var(--radius-sm); padding: 0.8rem 1rem; font-size: 0.88rem; margin-bottom: 0.9rem; }
+    .alert a { color: inherit; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.55rem 0.4rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 0.72rem; text-transform: uppercase; color: var(--text-light); letter-spacing: 0.5px; }
+    tr.current td { background: var(--accent-soft); font-weight: 600; }
+    td .alto { color: var(--accent); font-weight: 700; }
+    .muted { color: var(--text-light); font-size: 0.8rem; }
+    .filter { display: flex; gap: 0.5rem; align-items: center; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.6rem; }
+    .list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.7rem; }
+    .info li { margin: 0.35rem 0 0.35rem 1.2rem; font-size: 0.88rem; color: var(--text-secondary); }
+    .info a { color: var(--accent); }
+    footer { text-align: center; font-size: 0.75rem; color: var(--text-light); padding: 1rem 0 2rem; }
+    @media (max-width: 600px) { .site-header { padding: 1.5rem 1rem 3rem; } .hide-sm { display: none; } }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <h1 class="header-title">💊 Farmacie di turno</h1>
+      <p class="header-subtitle">Altopascio e Piana di Lucca (Capannori · Porcari · Montecarlo)</p>
+    </div>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <a class="btn" href="index.html">← Dashboard</a>
+      <button class="btn" onclick="toggleDark()">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="main-wrapper">
+  <section class="card">
+    <h2>🟢 Di turno adesso <span class="sub" id="now-range"></span></h2>
+    <div id="now-alert"></div>
+    <div class="status" id="now-status"></div>
+    <div class="now-grid" id="now"></div>
+  </section>
+
+  <section class="card">
+    <h2>🏥 Sempre aperta</h2>
+    <div class="list" id="always"></div>
+  </section>
+
+  <section class="card">
+    <h2>📅 Prossimi turni <span class="sub">cambio ogni sabato alle 8:00</span></h2>
+    <label class="filter"><input type="checkbox" id="only-alto"> Solo le settimane con una farmacia di Altopascio</label>
+    <table>
+      <thead><tr><th>Settimana</th><th>Farmacie di turno</th></tr></thead>
+      <tbody id="weeks"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>📍 Farmacie di Altopascio <span class="sub">orari normali</span></h2>
+    <div class="list" id="alto"></div>
+  </section>
+
+  <section class="card info">
+    <h2>ℹ️ Come funziona</h2>
+    <ul id="rules"></ul>
+  </section>
+
+  <footer id="footer">—</footer>
+</main>
+
+<script>
+function toggleDark() {
+  const dark = document.body.getAttribute('data-theme') === 'dark';
+  document.body.setAttribute('data-theme', dark ? '' : 'dark');
+  localStorage.setItem('fd-theme', dark ? 'warm' : 'dark');
+}
+if (localStorage.getItem('fd-theme') === 'dark') document.body.setAttribute('data-theme', 'dark');
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtTel = t => t.replace(/^(0\d{3})(\d+)$/, '$1 $2');
+const DAY = 86400000;
+// Data "YYYY-MM-DD" → sabato alle 8:00 ora locale
+const startOf = iso => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d, 8, 0, 0); };
+const fmtDay = d => d.toLocaleDateString('it-IT', { weekday: 'short', day: 'numeric', month: 'short' });
+const mapsUrl = f => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${f.nome}, ${f.indirizzo}, ${f.comune} LU`);
+
+function phCard(f, opts = {}) {
+  const home = f.comune === 'Altopascio';
+  return `<div class="ph ${home && opts.highlight ? 'home' : ''}">
+    <div class="name">${esc(f.nome)}${home ? '<span class="badge">Altopascio</span>' : `<span class="badge grey">${esc(f.comune)}</span>`}</div>
+    <div class="where">📍 ${esc(f.indirizzo)} — ${esc(f.zona)}</div>
+    ${f.orario && opts.hours !== false ? `<div class="hours">🕘 ${esc(f.orario)}</div>` : ''}
+    <div class="actions">
+      <a class="call" href="tel:${esc(f.tel)}">📞 ${esc(fmtTel(f.tel))}</a>
+      <a href="${mapsUrl(f)}" target="_blank" rel="noopener">🗺️ Mappa</a>
+    </div></div>`;
+}
+
+function render(D) {
+  const F = D.farmacie, now = new Date();
+  const weeks = D.turni.map(w => ({ ...w, start: startOf(w.dal), end: new Date(startOf(w.dal).getTime() + 7 * DAY) }));
+  const cur = weeks.find(w => now >= w.start && now < w.end);
+  const live = D.fonte.verifica_live;
+
+  // --- Di turno adesso
+  if (!cur) {
+    document.getElementById('now-alert').innerHTML = `<div class="alert">⚠️ Il calendario caricato non copre la data di oggi
+      (valido fino al ${esc(startOf(D.valido_fino_a).toLocaleDateString('it-IT'))} ore 8:00): probabilmente manca il calendario del nuovo anno.
+      Controlla su <a href="${esc(live)}" target="_blank" rel="noopener">farmaciediturno.org</a> o chiedi a PicoClaw di aggiornarlo.</div>`;
+  } else {
+    const h = now.getHours(), night = h >= 20 || h < 8;
+    const endLabel = new Date(cur.end.getTime() - 1);
+    document.getElementById('now-range').textContent = `dal ${fmtDay(cur.start)} 8:00 al ${fmtDay(cur.end)} 8:00`;
+    document.getElementById('now-status').innerHTML = night
+      ? '🌙 È <b>notte</b> (20–8): sono aperte solo le farmacie di turno qui sotto, "a battenti aperti".'
+      : '☀️ È <b>giorno</b>: oltre a quelle di turno sono aperte anche le altre nei loro orari normali (turno diurno 8–20).';
+    const list = cur.farmacie.map(k => F[k]).sort((a, b) => (b.comune === 'Altopascio') - (a.comune === 'Altopascio'));
+    document.getElementById('now').innerHTML = list.map(f => phCard(f, { highlight: true, hours: false })).join('');
+    const nextIdx = weeks.indexOf(cur) + 1;
+    if (endLabel - now < 2 * DAY && weeks[nextIdx]) {
+      document.getElementById('now-status').innerHTML += `<br>⏭️ Da ${fmtDay(cur.end)} alle 8:00: <b>${weeks[nextIdx].farmacie.map(k => esc(F[k].nome + ' (' + F[k].zona + ')')).join(' e ')}</b>.`;
+    }
+  }
+
+  // --- Sempre aperta
+  document.getElementById('always').innerHTML = phCard(D.sempre_aperta);
+
+  // --- Prossimi turni (dalla settimana corrente in poi)
+  const tbody = document.getElementById('weeks'), only = document.getElementById('only-alto');
+  const drawWeeks = () => {
+    const from = cur ? weeks.indexOf(cur) : weeks.findIndex(w => w.start > now);
+    const rows = (from < 0 ? [] : weeks.slice(from))
+      .filter(w => !only.checked || w.farmacie.some(k => F[k].comune === 'Altopascio'));
+    tbody.innerHTML = rows.length ? rows.map(w => `<tr class="${w === cur ? 'current' : ''}">
+        <td>${fmtDay(w.start)}<span class="hide-sm"> → ${fmtDay(w.end)}</span>${w === cur ? ' <span class="badge">ora</span>' : ''}</td>
+        <td>${w.farmacie.map(k => { const f = F[k]; const a = f.comune === 'Altopascio';
+          return `<a href="tel:${esc(f.tel)}" style="color:inherit;text-decoration:none"><span class="${a ? 'alto' : ''}">${esc(f.nome)}</span> <span class="muted">${esc(f.zona)}${a ? '' : ', ' + esc(f.comune)}</span></a>`; }).join('<br>')}</td></tr>`).join('')
+      : '<tr><td colspan="2" class="muted">Nessun turno nel calendario caricato.</td></tr>';
+  };
+  only.onchange = drawWeeks; drawWeeks();
+
+  // --- Farmacie di Altopascio
+  document.getElementById('alto').innerHTML = Object.values(F).filter(f => f.comune === 'Altopascio').map(f => phCard(f)).join('');
+
+  // --- Regole e fonti
+  document.getElementById('rules').innerHTML = `
+    <li>Turno <b>settimanale</b> per tutta la ${esc(D.bacino)}: ogni settimana ci sono 2 farmacie di turno, dalle ${esc(D.regole.cambio_turno)} al sabato successivo.</li>
+    <li>Turno diurno ${esc(D.regole.diurno)}; turno notturno ${esc(D.regole.notturno)} (la farmacia è aperta e lavora come di giorno).</li>
+    <li>Fonte: <a href="${esc(D.fonte.pagina)}" target="_blank" rel="noopener">calendario ufficiale del Comune di Altopascio</a> (<a href="${esc(D.fonte.pdf)}" target="_blank" rel="noopener">PDF</a>). I turni possono cambiare: in caso di dubbio telefona prima o verifica su <a href="${esc(live)}" target="_blank" rel="noopener">farmaciediturno.org</a>.</li>
+    <li>🚑 Per un'emergenza chiama il <b><a href="tel:118">118</a></b> (o il 112). Guardia medica (continuità assistenziale, ASL Toscana Nord Ovest): <b><a href="tel:116117">116117</a></b>.</li>`;
+
+  document.getElementById('footer').textContent = 'Calendario caricato il ' + new Date(D.updated_at).toLocaleString('it-IT') + ' · 🦞 PicoClaw';
+}
+
+fetch('data/farmacie.json?t=' + Date.now()).then(r => r.json()).then(render).catch(e => {
+  document.getElementById('now').innerHTML = `<div class="alert">⚠️ Impossibile caricare i dati (${esc(e.message)}). Usa <a href="https://farmaciediturno.org/comune.asp?cod=46001" target="_blank" rel="noopener">farmaciediturno.org</a>.</div>`;
+});
+// Aggiorna da sola ogni 10 minuti (passaggio giorno/notte e cambio turno del sabato)
+setInterval(() => fetch('data/farmacie.json?t=' + Date.now()).then(r => r.json()).then(render).catch(() => {}), 600000);
+</script>
+</body>
+</html>
