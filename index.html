@@ -610,6 +610,12 @@
     .bo-warn { color:#dc2626; font-weight:700; }
     .bo-ok { color:#16a34a; font-weight:700; }
     .bo-bars rect.h { fill:#f97316; } .bo-bars rect.w { fill:#3b82f6; }
+    .cl-tabs { display:flex; gap:.4rem; flex-wrap:wrap; margin-bottom:.6rem; }
+    .cl-sess { margin-top:.6rem; font-size:.78rem; color:var(--text-secondary); }
+    .cl-sess table { width:100%; border-collapse:collapse; }
+    .cl-sess td { padding:.2rem .4rem; border-bottom:1px solid var(--border); }
+    .cl-sub { font-size:.8rem; font-weight:700; color:var(--text-secondary); margin:.9rem 0 .4rem; }
+    .cl-bars rect { fill:#38bdf8; } .cl-on { fill:#f9731622; }
     /* ===== SENSORS (Domoticz) ===== */
     .sensors-grid {
       display: grid;
@@ -1288,6 +1294,35 @@
           <div class="sh-chart" id="bo-chart"><div class="sh-tip" id="bo-tip"></div></div>
           <div class="sh-note" id="bo-note"></div>
         </div>
+      </div>
+    </div>
+
+    <!-- CLIMA & FRIGO (LG ThinQ) -->
+    <div class="card" id="climate-card" style="grid-column: 1 / -1; display:none;">
+      <div class="card-header">
+        <span class="icon">❄️</span>
+        <h3>Clima &amp; Frigo</h3>
+        <span class="bo-state" id="cl-state">—</span>
+      </div>
+      <div class="card-body">
+        <div class="cl-tabs" id="cl-tabs"></div>
+        <div class="bo-grid" id="cl-grid"></div>
+        <div class="sh-wrap" id="cl-history">
+          <div class="sh-toolbar">
+            <span class="sh-title">📈 Storico</span>
+            <button class="sh-btn active" data-v="t">🌡️ Temperature</button>
+            <button class="sh-btn" data-v="h">⏱️ Ore accese</button>
+            <button class="sh-btn" data-r="2">2 giorni</button>
+            <button class="sh-btn active" data-r="7">7 giorni</button>
+            <button class="sh-btn" data-r="31">1 mese</button>
+          </div>
+          <div class="sh-legend" id="cl-legend"></div>
+          <div class="sh-chart" id="cl-chart"><div class="sh-tip" id="cl-tip"></div></div>
+          <div class="cl-sess" id="cl-sess"></div>
+          <div class="sh-note" id="cl-note"></div>
+        </div>
+        <div class="cl-sub" id="cl-fr-title" style="display:none">🧊 Frigorifero</div>
+        <div class="bo-grid" id="cl-fridge"></div>
       </div>
     </div>
   </div>
@@ -2260,6 +2295,154 @@ function drawBoiler() {
   svg.onmouseleave = () => { tip.style.display = 'none'; if (cross) { cross.setAttribute('x1', -10); cross.setAttribute('x2', -10); } };
 }
 
+// ===== CLIMA & FRIGO (LG ThinQ) =====
+const CL = { data: null, ac: 0, view: 't', days: 7 };
+const CL_MODE = { HEAT: '🔥 caldo', COOL: '❄️ freddo', AUTO: '🔄 auto', AIR_DRY: '💧 deumidifica', FAN: '🌀 ventola' };
+const CL_FAN = { LOW: 'bassa', MID: 'media', HIGH: 'alta', AUTO: 'auto', SLOW: 'molto bassa', POWER: 'turbo' };
+function clMin(m) { m = Math.round(m || 0); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`; }
+
+async function loadClimate() {
+  try {
+    const res = await fetch(`data/climate.json?t=${Math.floor(Date.now()/60000)}`);
+    if (!res.ok) return;
+    CL.data = await res.json();
+    if (!CL.data.ac?.length && !CL.data.fridge?.length) return;
+    document.getElementById('climate-card').style.display = '';
+    document.querySelectorAll('#cl-history .sh-btn').forEach(b => b.onclick = () => {
+      if (b.dataset.v) { CL.view = b.dataset.v;
+        document.querySelectorAll('#cl-history .sh-btn[data-v]').forEach(x => x.classList.toggle('active', x === b)); }
+      else { CL.days = +b.dataset.r;
+        document.querySelectorAll('#cl-history .sh-btn[data-r]').forEach(x => x.classList.toggle('active', x === b)); }
+      drawClimate();
+    });
+    if (!CL.bound) { CL.bound = true; window.addEventListener('resize', () => drawClimate()); }
+    renderClimate();
+  } catch (e) { console.warn('climate', e); }
+}
+
+function renderClimate() {
+  const D = CL.data, acs = D.ac || [];
+  if (CL.ac >= acs.length) CL.ac = 0;
+  const tabs = document.getElementById('cl-tabs');
+  tabs.innerHTML = acs.length > 1 ? acs.map((a, k) =>
+    `<button class="sh-btn ${k === CL.ac ? 'active' : ''}" data-k="${k}">${a.latest.power ? '🟢' : '⚪'} ${escapeHTML(a.name)}</button>`).join('') : '';
+  tabs.querySelectorAll('button').forEach(b => b.onclick = () => { CL.ac = +b.dataset.k; renderClimate(); });
+
+  const st = document.getElementById('cl-state');
+  const on = acs.filter(a => a.latest.power);
+  const old = D.updated && (Date.now() - new Date(D.updated).getTime()) > 30 * 60000;
+  st.textContent = old ? '⚠️ dati vecchi' : on.length ? `🟢 ${on.map(a => a.name).join(', ')} acceso` : '⚪ clima spento';
+  st.className = 'bo-state' + (on.length && !old ? ' on' : '');
+
+  const A = acs[CL.ac];
+  document.getElementById('cl-history').style.display = A ? '' : 'none';
+  if (A) {
+    const L = A.latest, today = (A.daily || []).slice(-1)[0];
+    const _n = new Date(), todayIso = `${_n.getFullYear()}-${String(_n.getMonth() + 1).padStart(2, '0')}-${String(_n.getDate()).padStart(2, '0')}`;
+    const isToday = today && today[0] === todayIso;
+    const cur = (A.sessions || []).slice(-1)[0];
+    const tiles = [
+      [`${escapeHTML(A.name)}`, L.power ? '🟢 acceso' : '⚪ spento',
+        A.online === false ? '<span class="bo-warn">offline</span>' : L.power && cur && !cur[1] ? `da ${clMin(cur[3])}` : (L.state === 'ERROR' ? '<span class="bo-warn">errore</span>' : '')],
+      ['🌡️ Stanza', `${boFmt(L.current)}<small> °C</small>`, L.power ? 'sensore del clima' : 'sensore del clima (anche da spento)'],
+      ['🎯 Impostata', `${boFmt(L.target)}<small> °C</small>`, `${CL_MODE[L.mode] || escapeHTML(L.mode || '—')}${L.power ? '' : ' (alla prossima accensione)'}`],
+      ['🌀 Ventola', escapeHTML(CL_FAN[L.fan] || L.fan || '—'), L.swing ? 'oscillazione attiva' : 'alette ferme'],
+      ['⏱️ Acceso oggi', isToday ? clMin(today[1]) : '0 min', isToday ? `${today[2]} accensioni` : 'nessuna accensione'],
+    ];
+    document.getElementById('cl-grid').innerHTML = tiles.map(([l, v, s]) =>
+      `<div class="bo-tile"><div class="bo-lab">${l}</div><div class="bo-val">${v}</div><div class="bo-sub">${s}</div></div>`).join('');
+    const ss = (A.sessions || []).slice(-6).reverse();
+    const f = t => new Date(t).toLocaleString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    document.getElementById('cl-sess').innerHTML = ss.length ? `<b>Ultime accensioni</b><table>` + ss.map(x =>
+      `<tr><td>${f(x[0])}</td><td>→ ${x[1] ? new Date(x[1]).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) : '<b>in corso</b>'}</td><td>${CL_MODE[x[2]] || escapeHTML(x[2] || '')}</td><td>${clMin(x[3])}</td></tr>`).join('') + '</table>' : '';
+    drawClimate();
+  }
+
+  const fr = D.fridge || [];
+  document.getElementById('cl-fr-title').style.display = fr.length ? '' : 'none';
+  document.getElementById('cl-fridge').innerHTML = fr.map(F => {
+    const L = F.latest, open = L.door === 'OPEN';
+    return [
+      ['🧊 Frigo', `${boFmt(L.fridge, 0)}<small> °C</small>`, 'temperatura impostata'],
+      ['❄️ Freezer', `${boFmt(L.freezer, 0)}<small> °C</small>`, L.express ? 'express attivo' : 'temperatura impostata'],
+      ['🚪 Porta', open ? '<span class="bo-warn">aperta</span>' : '<span class="bo-ok">chiusa</span>',
+        F.door_open_events?.length ? `ultima apertura vista: ${escapeHTML(F.door_open_events.slice(-1)[0].slice(5))}` : (F.online === false ? '<span class="bo-warn">offline</span>' : '')],
+    ].map(([l, v, s]) => `<div class="bo-tile"><div class="bo-lab">${l}</div><div class="bo-val">${v}</div><div class="bo-sub">${s}</div></div>`).join('');
+  }).join('');
+}
+
+function drawClimate() {
+  const A = CL.data?.ac?.[CL.ac]; if (!A) return;
+  const box = document.getElementById('cl-chart'), tip = document.getElementById('cl-tip');
+  const W = Math.max(box.clientWidth, 300), H = 200, Lm = 34, R = 10, T = 10, B = 26;
+  const now = Date.now(), from = now - CL.days * 86400000;
+  box.querySelector('svg')?.remove();
+  document.querySelectorAll('#cl-history .sh-btn[data-r]').forEach(b => b.style.display = CL.view === 't' ? '' : 'none');
+  let g = '', hover = null;
+  if (CL.view === 't') {
+    const pts = A.history.map(r => ({ t: shParse(r[0]), r })).filter(p => p.t >= from);
+    document.getElementById('cl-legend').innerHTML =
+      `<span class="sh-leg"><span class="sh-dot" style="background:#0ea5e9"></span>Stanza</span>` +
+      `<span class="sh-leg"><span class="sh-dot" style="background:#f97316"></span>Impostata (solo da acceso)</span>` +
+      `<span class="sh-leg"><span class="sh-dot" style="background:#f9731644"></span>Acceso</span>`;
+    if (pts.length < 2) {
+      box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}"><text x="${W/2}" y="${H/2}" text-anchor="middle">Pochi dati: il grafico si riempie con una lettura ogni 5 minuti</text></svg>`);
+    } else {
+      const tMin = pts[0].t, tMax = Math.max(pts[pts.length - 1].t, tMin + 3600000);
+      const vals = pts.flatMap(p => [p.r[4], p.r[1] ? p.r[3] : null]).filter(v => v != null);
+      const vMin = Math.floor(Math.min(...vals) - 1), vMax = Math.ceil(Math.max(...vals) + 1);
+      const x = t => Lm + (t - tMin) / (tMax - tMin) * (W - Lm - R), y = v => T + (1 - (v - vMin) / (vMax - vMin)) * (H - T - B);
+      (A.sessions || []).forEach(s => { const a = Math.max(shParse(s[0].replace('T', ' ')), tMin), b = s[1] ? shParse(s[1].replace('T', ' ')) : tMax;
+        if (b > tMin) g += `<rect class="cl-on" x="${x(a)}" y="${T}" width="${Math.max(1, x(b) - x(a))}" height="${H - T - B}"/>`; });
+      const step = vMax - vMin > 12 ? 4 : vMax - vMin > 6 ? 2 : 1;
+      for (let v = vMin; v <= vMax; v += step) g += `<line class="grid" x1="${Lm}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm - 5}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+      const nX = Math.max(2, Math.floor((W - Lm - R) / 90));
+      for (let i = 0; i <= nX; i++) { const t = tMin + (tMax - tMin) * i / nX, d = new Date(t);
+        const lab = CL.days <= 2 ? d.toLocaleString('it-IT', { weekday: 'short', hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString('it-IT', { day: '2-digit', month: 'short' });
+        g += `<text x="${x(t)}" y="${H - 8}" text-anchor="${i === 0 ? 'start' : i === nX ? 'end' : 'middle'}">${lab}</text>`; }
+      g += `<line class="axis" x1="${Lm}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+      const line = (pick, color, dash) => { let seg = [], segs = [];
+        pts.forEach((p, k) => { const v = pick(p.r); if ((k && p.t - pts[k - 1].t > 20 * 60000) || v == null) { segs.push(seg); seg = []; } if (v != null) seg.push([p.t, v]); });
+        segs.push(seg);
+        segs.forEach(sg => { if (sg.length > 1) g += `<path d="M${sg.map(([t, v]) => `${x(t).toFixed(1)},${y(v).toFixed(1)}`).join('L')}" fill="none" stroke="${color}" stroke-width="1.8" ${dash ? 'stroke-dasharray="4 3"' : ''}/>`; }); };
+      line(r => r[4], '#0ea5e9', false);
+      line(r => r[1] ? r[3] : null, '#f97316', true);
+      hover = cx => { const t = tMin + (cx - Lm) / (W - Lm - R) * (tMax - tMin);
+        let b = pts[0]; pts.forEach(p => { if (Math.abs(p.t - t) < Math.abs(b.t - t)) b = p; });
+        return `<b>${new Date(b.t).toLocaleString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })}</b><br>` +
+          `${b.r[1] ? '🟢 acceso · ' + (CL_MODE[b.r[2]] || b.r[2]) : '⚪ spento'}<br>🌡️ Stanza: <b>${boFmt(b.r[4])} °C</b>` +
+          (b.r[1] ? `<br>🎯 Impostata: <b>${boFmt(b.r[3])} °C</b>` : ''); };
+    }
+  } else {
+    const days = (A.daily || []).slice(-31);
+    document.getElementById('cl-legend').innerHTML = `<span class="sh-leg"><span class="sh-dot" style="background:#38bdf8"></span>Ore di funzionamento al giorno</span>`;
+    const vMax = Math.max(1, ...days.map(d => d[1] / 60)) * 1.15, bw = (W - Lm - R) / Math.max(days.length, 7);
+    const y = v => T + (1 - v / vMax) * (H - T - B), step = vMax > 12 ? 4 : vMax > 5 ? 2 : 1;
+    for (let v = 0; v <= vMax; v += step) g += `<line class="grid" x1="${Lm}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm - 5}" y="${y(v) + 4}" text-anchor="end">${v}h</text>`;
+    g += '<g class="cl-bars">';
+    days.forEach((d, k) => { const x0 = Lm + k * bw + bw * 0.15, w = bw * 0.7, h = d[1] / 60;
+      g += `<rect x="${x0}" width="${w}" y="${y(h)}" height="${y(0) - y(h)}" rx="2"/>`;
+      if (days.length <= 10 || k % Math.ceil(days.length / 8) === 0)
+        g += `<text x="${x0 + w / 2}" y="${H - 8}" text-anchor="middle">${new Date(shParse(d[0])).toLocaleDateString('it-IT', { day: '2-digit', month: 'short' })}</text>`; });
+    g += `</g><line class="axis" x1="${Lm}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+    hover = cx => { const d = days[Math.floor((cx - Lm) / bw)]; if (!d) return null;
+      return `<b>${new Date(shParse(d[0])).toLocaleDateString('it-IT', { weekday: 'short', day: '2-digit', month: 'short' })}</b><br>⏱️ Acceso: <b>${clMin(d[1])}</b><br>🔁 Accensioni: <b>${d[2]}</b>`; };
+  }
+  document.getElementById('cl-note').textContent = `Lettura ogni 5 minuti dal cloud LG ThinQ: orari di accensione e spegnimento precisi a ±5 min. Aggiornato: ${CL.data.generated}.`;
+  if (!box.querySelector('svg')) box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${g}<line id="cl-cross" class="axis" y1="${T}" y2="${H - B}" x1="-10" x2="-10"/></svg>`);
+  const svg = box.querySelector('svg'), cross = svg.querySelector('#cl-cross');
+  svg.onmousemove = svg.ontouchmove = ev => {
+    if (!hover) return;
+    const r = svg.getBoundingClientRect(), cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * W / r.width;
+    const html = cx >= Lm && cx <= W - R ? hover(cx) : null;
+    if (!html) { tip.style.display = 'none'; return; }
+    tip.innerHTML = html; tip.style.display = 'block';
+    tip.style.left = Math.min(cx * r.width / W + 12, r.width - tip.offsetWidth - 4) + 'px'; tip.style.top = '8px';
+    if (cross) { cross.setAttribute('x1', cx); cross.setAttribute('x2', cx); }
+  };
+  svg.onmouseleave = () => { tip.style.display = 'none'; if (cross) { cross.setAttribute('x1', -10); cross.setAttribute('x2', -10); } };
+}
+
 // ===== MEMBER CARDS =====
 const MEMBER_ORDER = ['maurizio','alessandra','flavio','ada'];
 
@@ -2602,6 +2785,9 @@ function renderDashboard(data) {
 
   // Caldaia (ViCare)
   loadBoiler();
+
+  // Clima & Frigo (LG ThinQ)
+  loadClimate();
 
   // Members
   const grid = document.getElementById('members-grid');
