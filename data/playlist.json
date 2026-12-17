@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-16 15:02",
+  "generated": "2026-12-17 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-17",
+          "artist": "Cannonball Adderley",
+          "track": "Work Song",
+          "album": "Them Dirty Blues",
+          "year": "1960",
+          "context": "Blues funky e contagioso — impossibile stare fermi.",
+          "youtube_url": "https://www.youtube.com/watch?v=VlepuNi40M8"
+        },
         {
           "type": "track",
           "date": "2026-12-16",
