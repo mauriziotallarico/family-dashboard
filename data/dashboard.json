@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-17T15:00:44.413749",
+    "last_updated": "2026-12-18T07:30:38.674420",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-17T15:00:44.413769"
+    "school_data_updated": "2026-12-18T07:30:38.674437"
   },
   "config": {
     "family_name": "Tallarico",
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -28,78 +28,70 @@
     "reminders": [
       {
         "id": "didup_0",
-        "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
+        "text": "📚 2027-04-19 — Uscita didattica Dynamo Camp [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413313"
+        "added_at": "2026-12-18T07:30:38.674024"
       },
       {
         "id": "didup_1",
-        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
+        "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413430"
+        "added_at": "2026-12-18T07:30:38.674129"
       },
       {
         "id": "didup_2",
-        "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
+        "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413467"
+        "added_at": "2026-12-18T07:30:38.674163"
       },
       {
         "id": "didup_3",
-        "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
+        "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413498"
+        "added_at": "2026-12-18T07:30:38.674193"
       },
       {
         "id": "didup_4",
-        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
+        "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413530"
+        "added_at": "2026-12-18T07:30:38.674223"
       },
       {
         "id": "didup_5",
-        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
+        "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413560"
+        "added_at": "2026-12-18T07:30:38.674252"
       },
       {
         "id": "didup_6",
-        "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
+        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413588"
+        "added_at": "2026-12-18T07:30:38.674279"
       },
       {
         "id": "didup_7",
-        "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
+        "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413617"
+        "added_at": "2026-12-18T07:30:38.674307"
       },
       {
         "id": "didup_8",
-        "text": "📚 2026-12-17 (08:10-10:00) — Verifica di TEM [M. GIUSTI]",
+        "text": "📚 2026-12-18 (10:10-12:00) — ATTIVITA' PRESSO PISTA DI PATTINAGGIO SUL GHIACCIO [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-17T15:00:44.413644"
+        "added_at": "2026-12-18T07:30:38.674334"
       }
     ],
     "calendar_events": {
       "today": [
-        {
-          "time": "17:55",
-          "event": "📅 Colloqui individuali cl.4A giovedi 17 dicembre",
-          "all_day": false,
-          "summary": "Colloqui individuali cl.4A giovedi 17 dicembre"
-        }
-      ],
-      "tomorrow": [
         {
           "time": "15:00",
           "event": "📅 Batteria Flavio",
@@ -114,33 +106,53 @@
         },
         {
           "time": "17:00",
+          "event": "📅 Letture di Natale in Biblioteca (Biblioteca Comunale “Aldo Carrara”, Piazza Vittorio Emanuele, 23, 55011 Altopascio LU, Italia)",
+          "all_day": false,
+          "summary": "Letture di Natale in Biblioteca"
+        },
+        {
+          "time": "17:00",
           "event": "📅 Ada ginnastica",
           "all_day": false,
           "summary": "Ada ginnastica"
+        }
+      ],
+      "tomorrow": [
+        {
+          "time": "09:00",
+          "event": "📅 Patrizia",
+          "all_day": false,
+          "summary": "Patrizia"
+        },
+        {
+          "time": "11:00",
+          "event": "📅 Catechismo Ada",
+          "all_day": false,
+          "summary": "Catechismo Ada"
         }
       ]
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-17",
-        "description": "Pioggia leggera",
-        "temp_min": 5,
-        "temp_max": 11,
+        "date": "2026-12-18",
+        "description": "Pioggia",
+        "temp_min": 10,
+        "temp_max": 13,
         "icon": "10d",
-        "humidity": 85,
-        "wind_speed": 4,
-        "precipitation_mm": 3.4
+        "humidity": 91,
+        "wind_speed": 9,
+        "precipitation_mm": 11.4
       },
       "tomorrow": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "description": "Rovesci leggeri",
-        "temp_min": 10,
-        "temp_max": 12,
+        "temp_min": 9,
+        "temp_max": 13,
         "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 12.5
+        "precipitation_mm": 11.0
       }
     },
     "sensors": [
@@ -148,30 +160,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.1,
-        "humidity": 71,
+        "temp": 18.6,
+        "humidity": 74,
         "battery": 82,
-        "last_update": "2026-12-17 14:03:24",
+        "last_update": "2026-12-18 07:06:06",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 21.2,
-        "humidity": 69,
-        "battery": 84,
-        "last_update": "2026-12-17 14:05:08",
+        "temp": 17.5,
+        "humidity": 76,
+        "battery": 82,
+        "last_update": "2026-12-18 07:07:57",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 16.3,
-        "humidity": 70,
-        "battery": 68,
-        "last_update": "2026-12-17 14:05:29",
+        "temp": 17.4,
+        "humidity": 73,
+        "battery": 60,
+        "last_update": "2026-12-18 07:08:30",
         "battery_warning": false
       }
     ],
@@ -378,17 +390,6 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-17",
-        "schedule": [
-          {
-            "time": "17:55",
-            "event": "📅 Colloqui individuali cl.4A giovedi 17 dicembre"
-          }
-        ],
-        "status": "💼 Lavoro",
-        "mood": "😊"
-      },
-      "tomorrow": {
         "date": "2026-12-18",
         "schedule": [
           {
@@ -401,7 +402,26 @@
           },
           {
             "time": "17:00",
+            "event": "📅 Letture di Natale in Biblioteca (Biblioteca Comunale “Aldo Carrara”, Piazza Vittorio Emanuele, 23, 55011 Altopascio LU, Italia)"
+          },
+          {
+            "time": "17:00",
             "event": "📅 Ada ginnastica"
+          }
+        ],
+        "status": "💼 Lavoro",
+        "mood": "😊"
+      },
+      "tomorrow": {
+        "date": "2026-12-19",
+        "schedule": [
+          {
+            "time": "09:00",
+            "event": "📅 Patrizia"
+          },
+          {
+            "time": "11:00",
+            "event": "📅 Catechismo Ada"
           }
         ],
         "status": ""
@@ -415,29 +435,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-17",
-        "schedule": [
-          {
-            "time": "10:00",
-            "event": "Scuola: 2B (3ª ora)"
-          },
-          {
-            "time": "11:00",
-            "event": "Scuola: 2B (4ª ora)"
-          },
-          {
-            "time": "13:00",
-            "event": "Scuola: 1B (6ª ora)"
-          },
-          {
-            "time": "17:55",
-            "event": "📅 Colloqui individuali cl.4A giovedi 17 dicembre"
-          }
-        ],
-        "status": "👩‍🏫 Scuola Valchiusa — 3 ore",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-18",
         "schedule": [
           {
@@ -466,10 +463,29 @@
           },
           {
             "time": "17:00",
+            "event": "📅 Letture di Natale in Biblioteca (Biblioteca Comunale “Aldo Carrara”, Piazza Vittorio Emanuele, 23, 55011 Altopascio LU, Italia)"
+          },
+          {
+            "time": "17:00",
             "event": "📅 Ada ginnastica"
           }
         ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-19",
+        "schedule": [
+          {
+            "time": "09:00",
+            "event": "📅 Patrizia"
+          },
+          {
+            "time": "11:00",
+            "event": "📅 Catechismo Ada"
+          }
+        ],
+        "status": "🏠 A casa"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -619,41 +635,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-17",
-        "schedule": [
-          {
-            "time": "08:10",
-            "event": "TEM (2h) — Giusti M."
-          },
-          {
-            "time": "10:10",
-            "event": "Storia e Geografia — Rossi M."
-          },
-          {
-            "time": "11:10",
-            "event": "Inglese — Febi R."
-          },
-          {
-            "time": "12:10",
-            "event": "Italiano — Moncini M."
-          },
-          {
-            "time": "14:10",
-            "event": "Orchestra di Fiati — Cesari D., Fortino S., Gaggini E., Manente D."
-          },
-          {
-            "time": "14:10",
-            "event": "Ritorno: 🚆 Treno 14:31 (Stazione FS → 14:40 Altopascio)"
-          },
-          {
-            "time": "17:55",
-            "event": "📅 Colloqui individuali cl.4A giovedi 17 dicembre"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita ~14:10",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-18",
         "schedule": [
           {
@@ -675,6 +656,33 @@
           {
             "time": "16:10",
             "event": "📅 Flavio Pallavolo"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita ~12:10",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-19",
+        "schedule": [
+          {
+            "time": "08:10",
+            "event": "Storia e Geografia — Rossi M."
+          },
+          {
+            "time": "09:10",
+            "event": "Italiano (2h) — Moncini M."
+          },
+          {
+            "time": "11:10",
+            "event": "Storia dell'Arte — Lorenzini M."
+          },
+          {
+            "time": "12:10",
+            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
+          },
+          {
+            "time": "09:00",
+            "event": "📅 Patrizia"
           }
         ],
         "status": "🏫 Scuola — Uscita ~12:10"
@@ -963,15 +971,15 @@
         ]
       },
       "jazz_pick": {
-        "artist": "Cannonball Adderley",
-        "track": "Work Song",
-        "album": "Them Dirty Blues",
-        "year": "1960",
-        "context": "Blues funky e contagioso — impossibile stare fermi.",
-        "youtube_url": "https://www.youtube.com/watch?v=VlepuNi40M8"
+        "artist": "Stan Getz",
+        "track": "Desafinado",
+        "album": "Jazz Samba",
+        "year": "1962",
+        "context": "Il brano che ha lanciato la bossa nova negli USA. Cool jazz incontra il Brasile.",
+        "youtube_url": "https://www.youtube.com/watch?v=npKGdsiQz9Q"
       },
       "voti": {
-        "updated": "2026-12-17",
+        "updated": "2026-12-18",
         "media_generale": 6.3,
         "totale_voti": 24,
         "materie": [
@@ -1253,7 +1261,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-17: LINGUA STRANIERA-ING: porta il libro giallo di grammatica.\n📝 2026-12-17: STORIA E GEOGRAFIA: Storia: studiare la religione mesopotamica (in generale) p.44, la ziqqurat p.45,\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Classroom: dispensa Solfeggi (4 dic.): melodie 9-12-14-15 trasportar\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Venerdì 18/12 si svolgerà il controllo dei quaderni (chi è rimasta/o\n📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
+      "personal_notes": "📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Classroom: dispensa Solfeggi (4 dic.): melodie 9-12-14-15 trasportar\n📝 2026-12-18: TEORIA, ANALISI E COMPOSIZIONE: Venerdì 18/12 si svolgerà il controllo dei quaderni (chi è rimasta/o\n📝 2026-12-19: STORIA E GEOGRAFIA: Studiare il codice di Hammurabi pp.34 e 35; rispondere alle domande p.35. Studia\n📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
     },
     "ada": {
       "display_name": "Ada",
@@ -1262,25 +1270,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-17",
-        "schedule": [
-          {
-            "time": "08:15",
-            "event": "Ingresso scuola"
-          },
-          {
-            "time": "16:15",
-            "event": "Uscita scuola (giorno lungo)"
-          },
-          {
-            "time": "17:55",
-            "event": "📅 Colloqui individuali cl.4A giovedi 17 dicembre"
-          }
-        ],
-        "status": "🏫 Scuola — Uscita 16:15",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-18",
         "schedule": [
           {
@@ -1296,7 +1285,22 @@
             "event": "📅 Ada ginnastica"
           }
         ],
-        "status": "🏫 Scuola — Uscita 12:15"
+        "status": "🏫 Scuola — Uscita 12:15",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-19",
+        "schedule": [
+          {
+            "time": "09:00",
+            "event": "📅 Patrizia"
+          },
+          {
+            "time": "11:00",
+            "event": "📅 Catechismo Ada"
+          }
+        ],
+        "status": "🏠 A casa"
       },
       "personal_notes": ""
     }
