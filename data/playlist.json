@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-17 15:00",
+  "generated": "2026-12-18 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-18",
+          "artist": "Stan Getz",
+          "track": "Desafinado",
+          "album": "Jazz Samba",
+          "year": "1962",
+          "context": "Il brano che ha lanciato la bossa nova negli USA. Cool jazz incontra il Brasile.",
+          "youtube_url": "https://www.youtube.com/watch?v=npKGdsiQz9Q"
+        },
         {
           "type": "track",
           "date": "2026-12-17",
