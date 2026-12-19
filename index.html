@@ -612,6 +612,10 @@
     .bo-bars rect.h { fill:#f97316; } .bo-bars rect.w { fill:#3b82f6; }
     .cl-tabs { display:flex; gap:.4rem; flex-wrap:wrap; margin-bottom:.6rem; }
     .cl-sess { margin-top:.6rem; font-size:.78rem; color:var(--text-secondary); }
+    .vc-bar { height:6px; border-radius:3px; background:var(--border); margin-top:.35rem; overflow:hidden; }
+    .vc-bar > i { display:block; height:100%; background:#16a34a; }
+    .vc-bar > i.low { background:#f59e0b; } .vc-bar > i.over { background:#dc2626; }
+    .vc-bars rect { fill:#8b5cf6; }
     .cl-sess table { width:100%; border-collapse:collapse; }
     .cl-sess td { padding:.2rem .4rem; border-bottom:1px solid var(--border); }
     .cl-sub { font-size:.8rem; font-weight:700; color:var(--text-secondary); margin:.9rem 0 .4rem; }
@@ -1323,6 +1327,26 @@
         </div>
         <div class="cl-sub" id="cl-fr-title" style="display:none">🧊 Frigorifero</div>
         <div class="bo-grid" id="cl-fridge"></div>
+      </div>
+    </div>
+
+    <!-- ASPIRAPOLVERE (Roborock S7) -->
+    <div class="card" id="vacuum-card" style="grid-column: 1 / -1; display:none;">
+      <div class="card-header">
+        <span class="icon">🤖</span>
+        <h3>Aspirapolvere</h3>
+        <span class="bo-state" id="vc-state">—</span>
+      </div>
+      <div class="card-body">
+        <div class="bo-grid" id="vc-grid"></div>
+        <div class="cl-sub">🔧 Consumabili</div>
+        <div class="bo-grid" id="vc-cons"></div>
+        <div class="sh-wrap" id="vc-history">
+          <div class="sh-toolbar"><span class="sh-title">📈 m² puliti al giorno (31 giorni)</span></div>
+          <div class="sh-chart" id="vc-chart"><div class="sh-tip" id="vc-tip"></div></div>
+          <div class="cl-sess" id="vc-sess"></div>
+          <div class="sh-note" id="vc-note"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -2443,6 +2467,96 @@ function drawClimate() {
   svg.onmouseleave = () => { tip.style.display = 'none'; if (cross) { cross.setAttribute('x1', -10); cross.setAttribute('x2', -10); } };
 }
 
+// ===== ASPIRAPOLVERE (Roborock) =====
+const VC = { data: null };
+const VC_STATE = { charging: '🔌 in carica', charging_complete: '🔋 carico', cleaning: '🧹 sta pulendo', segment_cleaning: '🧹 pulisce stanze',
+  zoned_cleaning: '🧹 pulizia a zone', spot_cleaning: '🌀 spirale', returning_home: '↩️ torna alla base', docking: '↩️ aggancio', paused: '⏸️ in pausa',
+  idle: '⏹️ fermo', error: '⚠️ errore', charger_disconnected: '⏹️ fuori base', device_offline: '📴 offline', starting: '▶️ in avvio', updating: '⬆️ aggiornamento' };
+const VC_FAN = { 101: 'silenziosa', 102: 'bilanciata', 103: 'turbo', 104: 'max', 105: 'spenta', 106: 'personalizzata' };
+const VC_WATER = { 200: 'spento', 201: 'poca', 202: 'media', 203: 'molta', 204: 'personalizzata' };
+const VC_START = { schedule: '⏰ programmata', app: '📱 app', button: '🔘 pulsante', remote: '📡 remoto' };
+const VC_FIN = { finished_cleaning: 'completata', manual_interrupt: 'interrotta', cleanup_interrupted: 'interrotta', low_battery: 'batteria scarica' };
+const VC_BUSY = ['cleaning', 'segment_cleaning', 'zoned_cleaning', 'spot_cleaning', 'returning_home', 'docking', 'starting'];
+
+async function loadVacuum() {
+  try {
+    const res = await fetch(`data/vacuum.json?t=${Math.floor(Date.now()/60000)}`);
+    if (!res.ok) return;
+    VC.data = await res.json();
+    if (!VC.data.status) return;
+    document.getElementById('vacuum-card').style.display = '';
+    if (!VC.bound) { VC.bound = true; window.addEventListener('resize', () => drawVacuum()); }
+    renderVacuum();
+  } catch (e) { console.warn('vacuum', e); }
+}
+
+function renderVacuum() {
+  const D = VC.data, S = D.status;
+  const old = D.updated && (Date.now() - new Date(D.updated).getTime()) > 3 * 3600000;
+  const st = document.getElementById('vc-state');
+  st.textContent = old ? '⚠️ dati vecchi' : (VC_STATE[S.state] || S.state);
+  st.className = 'bo-state' + (VC_BUSY.includes(S.state) && !old ? ' on' : '');
+  const recs = D.records || [], last = recs[recs.length - 1];
+  const f = t => new Date(t).toLocaleString('it-IT', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const _n = new Date(), todayIso = `${_n.getFullYear()}-${String(_n.getMonth() + 1).padStart(2, '0')}-${String(_n.getDate()).padStart(2, '0')}`;
+  const today = (D.daily || []).find(d => d[0] === todayIso);
+  const map = (D.maps || []).find(m => m.flag === D.current_map);
+  const err = S.error && S.error !== 'none';
+  const tiles = [
+    ['🔋 Batteria', `${S.battery ?? '—'}<small> %</small>`, err ? `<span class="bo-warn">errore: ${escapeHTML(S.error)}</span>` : escapeHTML(VC_STATE[S.state] || S.state || '')],
+    ['🧹 Ultima pulizia', last ? `${boFmt(last.m2, 1)}<small> m²</small>` : '—',
+      last ? `${f(last.begin)} · ${last.min} min · ${VC_FIN[last.finish] || escapeHTML(last.finish || '')}` : ''],
+    ['📅 Oggi', today ? `${boFmt(today[1], 1)}<small> m²</small>` : '0<small> m²</small>', today ? `${today[3]} pulizie · ${today[2]} min` : 'nessuna pulizia'],
+    ['🌀 Impostazioni', escapeHTML(VC_FAN[S.fan] || S.fan || '—'), `acqua mop: ${escapeHTML(VC_WATER[S.water] || S.water || '—')}${map ? ' · ' + escapeHTML(map.name) : ''}`],
+    ['📊 Totale', `${(D.totals?.count ?? 0).toLocaleString('it-IT')}`, `pulizie · ${(D.totals?.hours ?? 0).toLocaleString('it-IT')} h · ${(D.totals?.area_m2 ?? 0).toLocaleString('it-IT')} m²`],
+  ];
+  document.getElementById('vc-grid').innerHTML = tiles.map(([l, v, s]) =>
+    `<div class="bo-tile"><div class="bo-lab">${l}</div><div class="bo-val">${v}</div><div class="bo-sub">${s}</div></div>`).join('');
+  document.getElementById('vc-cons').innerHTML = (D.consumables || []).map(c => {
+    const p = Math.max(0, Math.min(100, c.left_pct));
+    const sub = c.level === 'over' ? '<span class="bo-warn">da cambiare</span>' : c.level === 'low' ? '<span class="bo-warn">quasi finito</span>' : `${boFmt(c.used_h, 0)} h su ${c.limit_h} h`;
+    return `<div class="bo-tile"><div class="bo-lab">${escapeHTML(c.name)}</div><div class="bo-val">${p}<small> %</small></div>` +
+      `<div class="vc-bar"><i class="${c.level === 'ok' ? '' : c.level}" style="width:${p}%"></i></div><div class="bo-sub">${sub}</div></div>`;
+  }).join('');
+  const rs = recs.slice(-8).reverse();
+  document.getElementById('vc-sess').innerHTML = rs.length ? `<b>Ultime pulizie</b><table>` + rs.map(x =>
+    `<tr><td>${f(x.begin)}</td><td>${x.min} min</td><td>${boFmt(x.m2, 1)} m²</td><td>${VC_START[x.start] || escapeHTML(x.start || '')}</td><td>${x.complete ? '✅' : '⚠️'} ${VC_FIN[x.finish] || escapeHTML(x.finish || '')}</td></tr>`).join('') + '</table>' : '';
+  document.getElementById('vc-note').textContent = `Dati dal robot (rete locale) ogni 30 minuti. Comandi: chiedili a PicoClaw su Telegram. Aggiornato: ${D.generated}.`;
+  drawVacuum();
+}
+
+function drawVacuum() {
+  const D = VC.data; if (!D) return;
+  const box = document.getElementById('vc-chart'), tip = document.getElementById('vc-tip');
+  const W = Math.max(box.clientWidth, 300), H = 160, Lm = 34, R = 10, T = 10, B = 26;
+  box.querySelector('svg')?.remove();
+  const days = [], by = Object.fromEntries((D.daily || []).map(d => [d[0], d]));
+  for (let k = 30; k >= 0; k--) { const t = new Date(Date.now() - k * 86400000);
+    const iso = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+    days.push(by[iso] || [iso, 0, 0, 0]); }
+  const vMax = Math.max(10, ...days.map(d => d[1])) * 1.1, bw = (W - Lm - R) / days.length;
+  const y = v => T + (1 - v / vMax) * (H - T - B);
+  let g = '';
+  const step = vMax > 60 ? 20 : 10;
+  for (let v = 0; v <= vMax; v += step) g += `<line class="grid" x1="${Lm}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${Lm - 5}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  g += '<g class="vc-bars">';
+  days.forEach((d, k) => { const x0 = Lm + k * bw + 1, w = Math.max(1, bw - 2);
+    if (d[1] > 0) g += `<rect x="${x0}" y="${y(d[1])}" width="${w}" height="${y(0) - y(d[1])}" rx="2"/>`;
+    if (k % 5 === 0 || k === days.length - 1) g += `<text x="${x0 + w / 2}" y="${H - 8}" text-anchor="middle">${new Date(shParse(d[0])).toLocaleDateString('it-IT', { day: '2-digit', month: 'short' })}</text>`; });
+  g += `</g><line class="axis" x1="${Lm}" x2="${W - R}" y1="${H - B}" y2="${H - B}"/>`;
+  box.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${g}</svg>`);
+  const svg = box.querySelector('svg');
+  svg.onmousemove = svg.ontouchmove = ev => {
+    const r = svg.getBoundingClientRect(), cx = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * W / r.width;
+    const d = days[Math.floor((cx - Lm) / bw)];
+    if (!d || cx < Lm) { tip.style.display = 'none'; return; }
+    tip.innerHTML = `<b>${new Date(shParse(d[0])).toLocaleDateString('it-IT', { weekday: 'short', day: '2-digit', month: 'short' })}</b><br>🧹 ${boFmt(d[1], 1)} m² · ${d[2]} min · ${d[3]} pulizie`;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(cx * r.width / W + 12, r.width - tip.offsetWidth - 4) + 'px'; tip.style.top = '8px';
+  };
+  svg.onmouseleave = () => { tip.style.display = 'none'; };
+}
+
 // ===== MEMBER CARDS =====
 const MEMBER_ORDER = ['maurizio','alessandra','flavio','ada'];
 
@@ -2788,6 +2902,9 @@ function renderDashboard(data) {
 
   // Clima & Frigo (LG ThinQ)
   loadClimate();
+
+  // Aspirapolvere (Roborock)
+  loadVacuum();
 
   // Members
   const grid = document.getElementById('members-grid');
