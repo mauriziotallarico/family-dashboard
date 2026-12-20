@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_updated": "2026-12-19T15:00:44.670490",
+    "last_updated": "2026-12-20T07:30:16.865341",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
-    "school_day": true,
-    "no_school_reason": "",
+    "school_day": false,
+    "no_school_reason": "Domenica",
     "school_data_updated": "2026-12-19T15:00:44.670511"
   },
   "config": {
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -91,43 +91,49 @@
       }
     ],
     "calendar_events": {
-      "today": [
+      "today": [],
+      "tomorrow": [
         {
-          "time": "09:00",
-          "event": "📅 Patrizia",
+          "time": "10:20",
+          "event": "📅 Appuntamento da Dott. Alessandro Fulceri (Via Giovanni Paolo, 55011 Altopascio)",
           "all_day": false,
-          "summary": "Patrizia"
+          "summary": "Appuntamento da Dott. Alessandro Fulceri"
         },
         {
-          "time": "11:00",
-          "event": "📅 Catechismo Ada",
+          "time": "17:30",
+          "event": "📅 Appuntamento stile casa",
           "all_day": false,
-          "summary": "Catechismo Ada"
+          "summary": "Appuntamento stile casa"
+        },
+        {
+          "time": "18:15",
+          "event": "📅 Giapponese",
+          "all_day": false,
+          "summary": "Giapponese"
         }
-      ],
-      "tomorrow": []
+      ]
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-19",
-        "description": "Rovesci leggeri",
-        "temp_min": 9,
-        "temp_max": 14,
-        "icon": "09d",
-        "humidity": 82,
-        "wind_speed": 5,
-        "precipitation_mm": 8.1
-      },
-      "tomorrow": {
         "date": "2026-12-20",
-        "description": "Pioggia leggera",
+        "description": "Pioggia intensa",
         "temp_min": 9,
         "temp_max": 15,
         "icon": "10d",
+        "humidity": 98,
+        "wind_speed": 5,
+        "precipitation_mm": 39.9
+      },
+      "tomorrow": {
+        "date": "2026-12-21",
+        "description": "Rovesci leggeri",
+        "temp_min": 6,
+        "temp_max": 11,
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 3.78
+        "precipitation_mm": 0.0
       }
     },
     "sensors": [
@@ -135,30 +141,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.6,
-        "humidity": 75,
+        "temp": 18.1,
+        "humidity": 77,
         "battery": 82,
-        "last_update": "2026-12-19 14:09:06",
+        "last_update": "2026-12-20 07:10:46",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 16.7,
-        "humidity": 77,
+        "temp": 16.8,
+        "humidity": 78,
         "battery": 82,
-        "last_update": "2026-12-19 14:12:36",
+        "last_update": "2026-12-20 07:15:01",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.1,
-        "humidity": 72,
-        "battery": 60,
-        "last_update": "2026-12-19 14:13:57",
+        "temp": 17.7,
+        "humidity": 77,
+        "battery": 59,
+        "last_update": "2026-12-20 07:16:56",
         "battery_warning": false
       }
     ],
@@ -365,23 +371,27 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-19",
-        "schedule": [
-          {
-            "time": "09:00",
-            "event": "📅 Patrizia"
-          },
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-20",
+        "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-20",
-        "schedule": [],
+        "date": "2026-12-21",
+        "schedule": [
+          {
+            "time": "10:20",
+            "event": "📅 Appuntamento da Dott. Alessandro Fulceri (Via Giovanni Paolo, 55011 Altopascio)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Appuntamento stile casa"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
         "status": ""
       },
       "personal_notes": ""
@@ -393,24 +403,44 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-19",
-        "schedule": [
-          {
-            "time": "09:00",
-            "event": "📅 Patrizia"
-          },
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-20",
+        "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "date": "2026-12-21",
+        "schedule": [
+          {
+            "time": "08:00",
+            "event": "Scuola: 2B (1ª ora)"
+          },
+          {
+            "time": "09:00",
+            "event": "Scuola: 2B (2ª ora)"
+          },
+          {
+            "time": "10:00",
+            "event": "Scuola: 2B (3ª ora)"
+          },
+          {
+            "time": "11:00",
+            "event": "Scuola: 1B (4ª ora)"
+          },
+          {
+            "time": "10:20",
+            "event": "📅 Appuntamento da Dott. Alessandro Fulceri (Via Giovanni Paolo, 55011 Altopascio)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Appuntamento stile casa"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -560,7 +590,13 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
+        "schedule": [],
+        "status": "🏠 A casa",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-21",
         "schedule": [
           {
             "time": "08:10",
@@ -568,28 +604,42 @@
           },
           {
             "time": "09:10",
-            "event": "Italiano (2h) — Moncini M."
+            "event": "TAC — Meli A."
+          },
+          {
+            "time": "10:10",
+            "event": "Inglese — Febi R."
           },
           {
             "time": "11:10",
-            "event": "Storia dell'Arte — Lorenzini M."
+            "event": "Storia della Musica — Mascolo F."
           },
           {
             "time": "12:10",
-            "event": "Ritorno: 🚆 Treno 12:31 (Stazione FS → 12:40 Altopascio)"
+            "event": "Religione — Battaglia M."
           },
           {
-            "time": "09:00",
-            "event": "📅 Patrizia"
+            "time": "14:10",
+            "event": "Pianoforte (2° str.) — Pieruccioni L."
+          },
+          {
+            "time": "15:30",
+            "event": "Sax — Mazzola M. 📍 Fillungo"
+          },
+          {
+            "time": "16:30",
+            "event": "Ritorno: 🚆 Treno 17:31 (Stazione FS → 17:40 Altopascio)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Appuntamento stile casa"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~12:10",
-        "mood": ""
-      },
-      "tomorrow": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "status": "🏫 Scuola — Uscita ~16:30"
       },
       "transport": [
         {
@@ -876,11 +926,11 @@
       },
       "jazz_pick": {
         "artist": "Charlie Parker",
-        "track": "Confirmation",
-        "album": "Confirmation",
-        "year": "1953",
-        "context": "Bebop puro — Parker inventa un linguaggio che tutti i sassofonisti studiano ancora oggi.",
-        "youtube_url": "https://www.youtube.com/watch?v=yXK0pZx92MU"
+        "track": "Ornithology",
+        "album": "Dial Sessions",
+        "year": "1946",
+        "context": "Basato su \"How High the Moon\" — velocità, inventiva e genio puro.",
+        "youtube_url": "https://www.youtube.com/watch?v=uCeu1tD0yEo"
       },
       "voti": {
         "updated": "2026-12-19",
@@ -1174,24 +1224,32 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-19",
-        "schedule": [
-          {
-            "time": "09:00",
-            "event": "📅 Patrizia"
-          },
-          {
-            "time": "11:00",
-            "event": "📅 Catechismo Ada"
-          }
-        ],
+        "date": "2026-12-20",
+        "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa"
+        "date": "2026-12-21",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "16:15",
+            "event": "Uscita scuola (giorno lungo)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Appuntamento stile casa"
+          },
+          {
+            "time": "18:15",
+            "event": "📅 Giapponese"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 16:15"
       },
       "personal_notes": ""
     }
