@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-20T07:30:16.865341",
+    "last_updated": "2026-12-20T15:00:16.599602",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -117,20 +117,20 @@
     "weather": {
       "today": {
         "date": "2026-12-20",
-        "description": "Pioggia intensa",
+        "description": "Rovesci leggeri",
         "temp_min": 9,
         "temp_max": 15,
-        "icon": "10d",
-        "humidity": 98,
-        "wind_speed": 5,
-        "precipitation_mm": 39.9
+        "icon": "09d",
+        "humidity": 84,
+        "wind_speed": 9,
+        "precipitation_mm": 23.3
       },
       "tomorrow": {
         "date": "2026-12-21",
-        "description": "Rovesci leggeri",
-        "temp_min": 6,
-        "temp_max": 11,
-        "icon": "09d",
+        "description": "Pioggia leggera",
+        "temp_min": 8,
+        "temp_max": 12,
+        "icon": "10d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -141,30 +141,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.1,
-        "humidity": 77,
-        "battery": 82,
-        "last_update": "2026-12-20 07:10:46",
+        "temp": 18.0,
+        "humidity": 78,
+        "battery": 81,
+        "last_update": "2026-12-20 14:11:26",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 16.8,
-        "humidity": 78,
+        "temp": 17.5,
+        "humidity": 79,
         "battery": 82,
-        "last_update": "2026-12-20 07:15:01",
+        "last_update": "2026-12-20 14:15:58",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.7,
-        "humidity": 77,
+        "temp": 17.4,
+        "humidity": 74,
         "battery": 59,
-        "last_update": "2026-12-20 07:16:56",
+        "last_update": "2026-12-20 14:18:09",
         "battery_warning": false
       }
     ],
