@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-20T15:00:16.599602",
+    "last_updated": "2026-12-21T07:30:41.142136",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
-    "school_day": false,
-    "no_school_reason": "Domenica",
-    "school_data_updated": "2026-12-19T15:00:44.670511"
+    "school_day": true,
+    "no_school_reason": "",
+    "school_data_updated": "2026-12-21T07:30:41.142153"
   },
   "config": {
     "family_name": "Tallarico",
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -31,68 +31,53 @@
         "text": "📚 2027-04-19 — Uscita didattica Dynamo Camp [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670024"
+        "added_at": "2026-12-21T07:30:41.141814"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670161"
+        "added_at": "2026-12-21T07:30:41.141908"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670200"
+        "added_at": "2026-12-21T07:30:41.141941"
       },
       {
         "id": "didup_3",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670230"
+        "added_at": "2026-12-21T07:30:41.141977"
       },
       {
         "id": "didup_4",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670261"
+        "added_at": "2026-12-21T07:30:41.142009"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670291"
+        "added_at": "2026-12-21T07:30:41.142038"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-21 (09:00-09:30) — Interrogazioni programmate TAC: Brunelli [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670319"
-      },
-      {
-        "id": "didup_7",
-        "text": "📚 2026-12-19 (11:00-11:30) — arte interrogazioni Acci e Brunelli Rucher [M. LORENZINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670348"
-      },
-      {
-        "id": "didup_8",
-        "text": "📚 2026-12-19 (09:00-10:00) — Ritiro del quaderno di Italiano (completo di ogni esercizio, schemi, grammatica, regole ecc.) [M. MONCINI]",
-        "priority": "high",
-        "added_by": "picoclaw",
-        "added_at": "2026-12-19T15:00:44.670391"
+        "added_at": "2026-12-21T07:30:41.142065"
       }
     ],
     "calendar_events": {
-      "today": [],
-      "tomorrow": [
+      "today": [
         {
           "time": "10:20",
           "event": "📅 Appuntamento da Dott. Alessandro Fulceri (Via Giovanni Paolo, 55011 Altopascio)",
@@ -111,26 +96,40 @@
           "all_day": false,
           "summary": "Giapponese"
         }
+      ],
+      "tomorrow": [
+        {
+          "time": "17:00",
+          "event": "📅 Ada ginnastica",
+          "all_day": false,
+          "summary": "Ada ginnastica"
+        },
+        {
+          "time": "17:30",
+          "event": "📅 Pallavolo Flavio",
+          "all_day": false,
+          "summary": "Pallavolo Flavio"
+        }
       ]
     },
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-20",
-        "description": "Rovesci leggeri",
-        "temp_min": 9,
-        "temp_max": 15,
-        "icon": "09d",
-        "humidity": 84,
-        "wind_speed": 9,
-        "precipitation_mm": 23.3
+        "date": "2026-12-21",
+        "description": "Nebbia",
+        "temp_min": 6,
+        "temp_max": 11,
+        "icon": "50d",
+        "humidity": 100,
+        "wind_speed": 2,
+        "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-21",
-        "description": "Pioggia leggera",
-        "temp_min": 8,
-        "temp_max": 12,
-        "icon": "10d",
+        "date": "2026-12-22",
+        "description": "Nebbia",
+        "temp_min": 5,
+        "temp_max": 11,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -141,30 +140,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.0,
-        "humidity": 78,
-        "battery": 81,
-        "last_update": "2026-12-20 14:11:26",
+        "temp": 18.7,
+        "humidity": 83,
+        "battery": 77,
+        "last_update": "2026-12-21 07:12:52",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 17.5,
-        "humidity": 79,
+        "temp": 17.9,
+        "humidity": 78,
         "battery": 82,
-        "last_update": "2026-12-20 14:15:58",
+        "last_update": "2026-12-21 07:18:28",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.4,
-        "humidity": 74,
-        "battery": 59,
-        "last_update": "2026-12-20 14:18:09",
+        "temp": 17.2,
+        "humidity": 77,
+        "battery": 62,
+        "last_update": "2026-12-21 07:21:06",
         "battery_warning": false
       }
     ],
@@ -371,12 +370,6 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "💼 Lavoro",
-        "mood": "😊"
-      },
-      "tomorrow": {
         "date": "2026-12-21",
         "schedule": [
           {
@@ -392,6 +385,21 @@
             "event": "📅 Giapponese"
           }
         ],
+        "status": "💼 Lavoro",
+        "mood": "😊"
+      },
+      "tomorrow": {
+        "date": "2026-12-22",
+        "schedule": [
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
+          }
+        ],
         "status": ""
       },
       "personal_notes": ""
@@ -403,12 +411,6 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-21",
         "schedule": [
           {
@@ -440,7 +442,34 @@
             "event": "📅 Giapponese"
           }
         ],
-        "status": "👩‍🏫 Scuola Valchiusa — 4 ore"
+        "status": "👩‍🏫 Scuola Valchiusa — 4 ore",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-22",
+        "schedule": [
+          {
+            "time": "08:00",
+            "event": "Scuola: 2B (1ª ora)"
+          },
+          {
+            "time": "09:00",
+            "event": "Scuola: 1B (2ª ora)"
+          },
+          {
+            "time": "10:00",
+            "event": "Scuola: 1B (3ª ora)"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
+          }
+        ],
+        "status": "👩‍🏫 Scuola Valchiusa — 3 ore"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -590,12 +619,6 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-21",
         "schedule": [
           {
@@ -639,7 +662,42 @@
             "event": "📅 Giapponese"
           }
         ],
-        "status": "🏫 Scuola — Uscita ~16:30"
+        "status": "🏫 Scuola — Uscita ~16:30",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-22",
+        "schedule": [
+          {
+            "time": "08:10",
+            "event": "Scienze — Lovi I."
+          },
+          {
+            "time": "09:10",
+            "event": "Storia della Musica — Mascolo F."
+          },
+          {
+            "time": "10:10",
+            "event": "Italiano — Moncini M."
+          },
+          {
+            "time": "11:10",
+            "event": "Storia dell'Arte — Lorenzini M."
+          },
+          {
+            "time": "12:10",
+            "event": "Matematica — Marini F."
+          },
+          {
+            "time": "13:10",
+            "event": "Ritorno: 🚆 Treno 13:31 (Stazione FS → 13:40 Altopascio)"
+          },
+          {
+            "time": "17:30",
+            "event": "📅 Pallavolo Flavio"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita ~13:10"
       },
       "transport": [
         {
@@ -925,15 +983,15 @@
         ]
       },
       "jazz_pick": {
-        "artist": "Charlie Parker",
-        "track": "Ornithology",
-        "album": "Dial Sessions",
-        "year": "1946",
-        "context": "Basato su \"How High the Moon\" — velocità, inventiva e genio puro.",
-        "youtube_url": "https://www.youtube.com/watch?v=uCeu1tD0yEo"
+        "artist": "Joshua Redman",
+        "track": "Wish",
+        "album": "Wish",
+        "year": "1993",
+        "context": "Con Pat Metheny alla chitarra. Jazz contemporaneo elegante e accessibile.",
+        "youtube_url": "https://www.youtube.com/watch?v=3vTD8rnrlYk"
       },
       "voti": {
-        "updated": "2026-12-19",
+        "updated": "2026-12-21",
         "media_generale": 6.3,
         "totale_voti": 24,
         "materie": [
@@ -1215,7 +1273,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-19: STORIA E GEOGRAFIA: Studiare il codice di Hammurabi pp.34 e 35; rispondere alle domande p.35. Studia\n📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-21: STORIA E GEOGRAFIA: Studiare le piramidi di Giza p. 52 e 64; Antico Regno, primo e secondo periodo i\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
+      "personal_notes": "📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-21: STORIA E GEOGRAFIA: Studiare le piramidi di Giza p. 52 e 64; Antico Regno, primo e secondo periodo i\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
     },
     "ada": {
       "display_name": "Ada",
@@ -1224,12 +1282,6 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-20",
-        "schedule": [],
-        "status": "🏠 A casa",
-        "mood": ""
-      },
-      "tomorrow": {
         "date": "2026-12-21",
         "schedule": [
           {
@@ -1249,7 +1301,26 @@
             "event": "📅 Giapponese"
           }
         ],
-        "status": "🏫 Scuola — Uscita 16:15"
+        "status": "🏫 Scuola — Uscita 16:15",
+        "mood": ""
+      },
+      "tomorrow": {
+        "date": "2026-12-22",
+        "schedule": [
+          {
+            "time": "08:15",
+            "event": "Ingresso scuola"
+          },
+          {
+            "time": "13:15",
+            "event": "Uscita scuola (giorno corto)"
+          },
+          {
+            "time": "17:00",
+            "event": "📅 Ada ginnastica"
+          }
+        ],
+        "status": "🏫 Scuola — Uscita 13:15"
       },
       "personal_notes": ""
     }

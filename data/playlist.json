@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-20 15:00",
+  "generated": "2026-12-21 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-21",
+          "artist": "Joshua Redman",
+          "track": "Wish",
+          "album": "Wish",
+          "year": "1993",
+          "context": "Con Pat Metheny alla chitarra. Jazz contemporaneo elegante e accessibile.",
+          "youtube_url": "https://www.youtube.com/watch?v=3vTD8rnrlYk"
+        },
         {
           "type": "track",
           "date": "2026-12-20",
