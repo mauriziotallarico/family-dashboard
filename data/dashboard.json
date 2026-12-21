@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-21T07:30:41.142136",
+    "last_updated": "2026-12-21T15:01:08.522102",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-21T07:30:41.142153"
+    "school_data_updated": "2026-12-21T15:01:08.522120"
   },
   "config": {
     "family_name": "Tallarico",
@@ -31,49 +31,49 @@
         "text": "📚 2027-04-19 — Uscita didattica Dynamo Camp [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.141814"
+        "added_at": "2026-12-21T15:01:08.521715"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.141908"
+        "added_at": "2026-12-21T15:01:08.521817"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.141941"
+        "added_at": "2026-12-21T15:01:08.521866"
       },
       {
         "id": "didup_3",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.141977"
+        "added_at": "2026-12-21T15:01:08.521898"
       },
       {
         "id": "didup_4",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.142009"
+        "added_at": "2026-12-21T15:01:08.521935"
       },
       {
         "id": "didup_5",
         "text": "📚 2026-12-22 (11:00-11:30) — St arte interrogazioni Satta e Pisanu [M. LORENZINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.142038"
+        "added_at": "2026-12-21T15:01:08.521966"
       },
       {
         "id": "didup_6",
         "text": "📚 2026-12-21 (09:00-09:30) — Interrogazioni programmate TAC: Brunelli [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-21T07:30:41.142065"
+        "added_at": "2026-12-21T15:01:08.521994"
       }
     ],
     "calendar_events": {
@@ -116,23 +116,23 @@
     "weather": {
       "today": {
         "date": "2026-12-21",
-        "description": "Nebbia",
-        "temp_min": 6,
+        "description": "Rovesci leggeri",
+        "temp_min": 7,
         "temp_max": 11,
-        "icon": "50d",
-        "humidity": 100,
-        "wind_speed": 2,
-        "precipitation_mm": 0.0
+        "icon": "09d",
+        "humidity": 88,
+        "wind_speed": 5,
+        "precipitation_mm": 0.5
       },
       "tomorrow": {
         "date": "2026-12-22",
-        "description": "Nebbia",
+        "description": "Rovesci leggeri",
         "temp_min": 5,
         "temp_max": 11,
-        "icon": "50d",
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 0.0
+        "precipitation_mm": 0.4
       }
     },
     "sensors": [
@@ -140,30 +140,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.7,
-        "humidity": 83,
-        "battery": 77,
-        "last_update": "2026-12-21 07:12:52",
+        "temp": 18.1,
+        "humidity": 75,
+        "battery": 81,
+        "last_update": "2026-12-21 14:14:51",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 17.9,
-        "humidity": 78,
-        "battery": 82,
-        "last_update": "2026-12-21 07:18:28",
+        "temp": 19.4,
+        "humidity": 75,
+        "battery": 83,
+        "last_update": "2026-12-21 14:19:29",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 17.2,
-        "humidity": 77,
+        "temp": 16.6,
+        "humidity": 73,
         "battery": 62,
-        "last_update": "2026-12-21 07:21:06",
+        "last_update": "2026-12-21 14:22:19",
         "battery_warning": false
       }
     ],
@@ -992,8 +992,8 @@
       },
       "voti": {
         "updated": "2026-12-21",
-        "media_generale": 6.3,
-        "totale_voti": 24,
+        "media_generale": 6.22,
+        "totale_voti": 25,
         "materie": [
           {
             "materia": "ES.INT.1 MAZZOLA SAX",
@@ -1190,11 +1190,18 @@
           },
           {
             "materia": "STORIA DELLA MUSICA",
-            "media": 6.25,
-            "n_voti": 3,
-            "ultimo_voto": "7",
-            "ultimo_data": "2026-10-20",
+            "media": 5.58,
+            "n_voti": 4,
+            "ultimo_voto": "4+",
+            "ultimo_data": "2026-12-15",
             "voti": [
+              {
+                "data": "2026-12-15",
+                "voto": "4+",
+                "tipo": "S",
+                "commento": "",
+                "valore": 4.25
+              },
               {
                 "data": "2026-10-20",
                 "voto": "7",
@@ -1273,7 +1280,7 @@
           }
         ]
       },
-      "personal_notes": "📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-21: STORIA E GEOGRAFIA: Studiare le piramidi di Giza p. 52 e 64; Antico Regno, primo e secondo periodo i\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist"
+      "personal_notes": "📝 2026-12-21: LINGUA STRANIERA-ING: PORTA SOLTANTO IL LIBRO A2 E FAI SU A2 P 55 N2\n📝 2026-12-21: STORIA DELLA MUSICA: Ripasso e interrogazioni su Rinascimento e sui generi musicali ad esso apparten\n📝 2026-12-21: STORIA E GEOGRAFIA: Studiare le piramidi di Giza p. 52 e 64; Antico Regno, primo e secondo periodo i\n📝 2026-12-22: MATEMATICA: Es. 623 e 624 dalle dispense caricate su Classroom. Es. 423 pag. 141\n📝 2026-12-22: STORIA DELLA MUSICA: Ripasso e interrogazioni di recupero insufficienza scritta; verifica scritta pe\n📝 2026-12-22: SCIENZE NATURALI (BIOLOGIA, CHIMICA, SCIENZE DELLA TERRA): ricordarsi di portare il disegno del sist\n📝 2026-12-23: LINGUA STRANIERA-ING: p 302 STUDENT A  IMMAGINA CHE PARLA CON  STUDENT B sviluppa una conversazione "
     },
     "ada": {
       "display_name": "Ada",
