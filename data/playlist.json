@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-21 15:01",
+  "generated": "2026-12-22 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-22",
+          "artist": "Hank Mobley",
+          "track": "Soul Station",
+          "album": "Soul Station",
+          "year": "1960",
+          "context": "Forse il miglior album hard bop di sempre. Tono rotondo, swing perfetto.",
+          "youtube_url": "https://www.youtube.com/watch?v=UhWQkr4Ym94"
+        },
         {
           "type": "track",
           "date": "2026-12-21",
