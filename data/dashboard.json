@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "last_updated": "2026-12-23T07:30:48.778289",
+    "last_updated": "2026-12-23T15:01:14.113051",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": true,
     "no_school_reason": "",
-    "school_data_updated": "2026-12-23T07:30:48.778305"
+    "school_data_updated": "2026-12-23T15:01:14.113071"
   },
   "config": {
     "family_name": "Tallarico",
@@ -31,42 +31,42 @@
         "text": "📚 2027-04-19 — Uscita didattica Dynamo Camp [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778035"
+        "added_at": "2026-12-23T15:01:14.112767"
       },
       {
         "id": "didup_1",
         "text": "📚 2027-01-22 (08:00-10:00) — Verifica di TAC [A. MELI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778123"
+        "added_at": "2026-12-23T15:01:14.112885"
       },
       {
         "id": "didup_2",
         "text": "📚 2027-01-15 (10:10-12:10) — Incontro Scuole Sicure, intervento sulla prevenzione al bullismo e al cyberbullismo. [B. TEDESCHI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778156"
+        "added_at": "2026-12-23T15:01:14.112921"
       },
       {
         "id": "didup_3",
         "text": "📚 2027-01-13 (10:00-12:00) — Verifica scritta di matematica [F. MARINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778187"
+        "added_at": "2026-12-23T15:01:14.112953"
       },
       {
         "id": "didup_4",
         "text": "📚 2027-01-09 (09:00-10:00) — Per gli alunni L.T.E e Z.Y.L.C. : cercare fiabe, favole o novelle provenienti dalla nazione d'origine dei propri genitori. [M. MONCINI]",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778217"
+        "added_at": "2026-12-23T15:01:14.112984"
       },
       {
         "id": "didup_5",
         "text": "📚 2027-01-09 (11:00-11:30) — ST ARTE",
         "priority": "high",
         "added_by": "picoclaw",
-        "added_at": "2026-12-23T07:30:48.778246"
+        "added_at": "2026-12-23T15:01:14.113013"
       }
     ],
     "calendar_events": {
@@ -84,19 +84,19 @@
     "weather": {
       "today": {
         "date": "2026-12-23",
-        "description": "Nuvoloso",
+        "description": "Nebbia",
         "temp_min": 3,
         "temp_max": 12,
-        "icon": "04d",
-        "humidity": 92,
+        "icon": "50d",
+        "humidity": 67,
         "wind_speed": 2,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
         "date": "2026-12-24",
         "description": "Nebbia",
-        "temp_min": 1,
-        "temp_max": 10,
+        "temp_min": 0,
+        "temp_max": 9,
         "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
@@ -108,30 +108,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 18.2,
-        "humidity": 74,
-        "battery": 82,
-        "last_update": "2026-12-23 07:18:01",
+        "temp": 17.9,
+        "humidity": 71,
+        "battery": 81,
+        "last_update": "2026-12-23 14:18:39",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 16.8,
-        "humidity": 78,
-        "battery": 82,
-        "last_update": "2026-12-23 07:24:56",
+        "temp": 18.5,
+        "humidity": 73,
+        "battery": 83,
+        "last_update": "2026-12-23 14:25:58",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 16.4,
-        "humidity": 75,
-        "battery": 60,
-        "last_update": "2026-12-23 07:29:27",
+        "temp": 16.1,
+        "humidity": 69,
+        "battery": 67,
+        "last_update": "2026-12-23 14:30:42",
         "battery_warning": false
       }
     ],
@@ -865,7 +865,7 @@
         "album": "The Shape of Jazz to Come",
         "year": "1959",
         "context": "L'inizio del free jazz — una melodia struggente che ha cambiato tutto.",
-        "youtube_url": "https://www.youtube.com/watch?v=DNbD1JIH344"
+        "youtube_url": "https://www.youtube.com/watch?v=OIIyCOAByDU"
       },
       "voti": {
         "updated": "2026-12-23",
