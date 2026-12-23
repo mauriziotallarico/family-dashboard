@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-22 15:00",
+  "generated": "2026-12-23 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-23",
+          "artist": "Ornette Coleman",
+          "track": "Lonely Woman",
+          "album": "The Shape of Jazz to Come",
+          "year": "1959",
+          "context": "L'inizio del free jazz — una melodia struggente che ha cambiato tutto.",
+          "youtube_url": "https://www.youtube.com/watch?v=DNbD1JIH344"
+        },
         {
           "type": "track",
           "date": "2026-12-22",
@@ -984,6 +994,34 @@
           "youtube_url": "",
           "link": "",
           "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/hatchie-liquorice/2348408957.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Fine - Jazz Dreams",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/fine-jazz-dreams/3274240225.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "My New Band Believe - My New Band Believe",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/my-new-band-believe-my-new-band-believe/313755967.jpg",
           "source": "time-means-nothing.it"
         },
         {
