@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-23 15:01",
+  "generated": "2026-12-24 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-24",
+          "artist": "Sonny Rollins",
+          "track": "Blue 7",
+          "album": "Saxophone Colossus",
+          "year": "1956",
+          "context": "11 minuti di improvvisazione tematica pura — Gunther Schuller lo definì un capolavoro di analisi motivica.",
+          "youtube_url": "https://www.youtube.com/watch?v=59aXJ8GvMYE"
+        },
         {
           "type": "track",
           "date": "2026-12-23",
@@ -1022,6 +1032,34 @@
           "youtube_url": "",
           "link": "",
           "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/my-new-band-believe-my-new-band-believe/313755967.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Lambchop - Punching the Clown",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/lambchop-punching-the-clown/2412586927.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Tara Clerkin Trio - Somewhere Good",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/tara-clerkin-trio-somewhere-good/293993507.jpg",
           "source": "time-means-nothing.it"
         },
         {
