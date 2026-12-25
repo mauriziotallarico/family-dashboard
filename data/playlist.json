@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-24 15:00",
+  "generated": "2026-12-25 15:00",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-25",
+          "artist": "Sonny Rollins",
+          "track": "Pent-Up House",
+          "album": "Clifford Brown and Max Roach at Basin Street",
+          "year": "1956",
+          "context": "Rollins con Clifford Brown: due giganti insieme, energia esplosiva.",
+          "youtube_url": "https://www.youtube.com/watch?v=rSjx3KEI_fM"
+        },
         {
           "type": "track",
           "date": "2026-12-24",
