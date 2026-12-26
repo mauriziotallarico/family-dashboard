@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-26T07:30:15.800779",
+    "last_updated": "2026-12-26T15:00:20.229698",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -78,11 +78,11 @@
       "today": {
         "date": "2026-12-26",
         "description": "Nebbia",
-        "temp_min": 3,
+        "temp_min": 2,
         "temp_max": 14,
         "icon": "50d",
-        "humidity": 91,
-        "wind_speed": 5,
+        "humidity": 69,
+        "wind_speed": 1,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
@@ -93,7 +93,7 @@
         "icon": "10d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 2.7
+        "precipitation_mm": 0.33
       }
     },
     "sensors": [
@@ -104,17 +104,17 @@
         "temp": 16.6,
         "humidity": 70,
         "battery": 80,
-        "last_update": "2026-12-26 07:00:20",
+        "last_update": "2026-12-26 14:00:48",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 13.0,
+        "temp": 12.8,
         "humidity": 80,
         "battery": 78,
-        "last_update": "2026-12-26 07:00:29",
+        "last_update": "2026-12-26 14:01:29",
         "battery_warning": false
       },
       {
@@ -123,8 +123,8 @@
         "icon": "🛏️",
         "temp": 14.7,
         "humidity": 71,
-        "battery": 68,
-        "last_update": "2026-12-26 07:00:27",
+        "battery": 67,
+        "last_update": "2026-12-26 14:01:39",
         "battery_warning": false
       }
     ],
@@ -807,7 +807,7 @@
         "album": "The Bridge",
         "year": "1962",
         "context": "La ballad di Billie Holiday reinterpretata con dolcezza e potenza al tempo stesso.",
-        "youtube_url": "https://www.youtube.com/watch?v=mZNEEKtA8hU"
+        "youtube_url": "https://www.youtube.com/watch?v=2qKLBmj1Emc"
       },
       "voti": {
         "updated": "2026-12-23",
