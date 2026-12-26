@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-25 15:00",
+  "generated": "2026-12-26 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-26",
+          "artist": "Sonny Rollins",
+          "track": "God Bless the Child",
+          "album": "The Bridge",
+          "year": "1962",
+          "context": "La ballad di Billie Holiday reinterpretata con dolcezza e potenza al tempo stesso.",
+          "youtube_url": "https://www.youtube.com/watch?v=B0qWAPe_uAw"
+        },
         {
           "type": "track",
           "date": "2026-12-25",
