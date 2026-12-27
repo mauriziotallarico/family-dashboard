@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-27T12:32:02.678253",
+    "last_updated": "2026-12-27T13:42:07.547986",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -81,8 +81,8 @@
         "temp_min": 0,
         "temp_max": 7,
         "icon": "10d",
-        "humidity": 82,
-        "wind_speed": 1,
+        "humidity": 80,
+        "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.7,
-        "humidity": 70,
+        "temp": 16.9,
+        "humidity": 68,
         "battery": 80,
-        "last_update": "2026-12-26 21:01:22",
+        "last_update": "2026-12-27 13:26:55",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.9,
+        "temp": 12.0,
         "humidity": 80,
-        "battery": 78,
-        "last_update": "2026-12-26 21:02:26",
+        "battery": 77,
+        "last_update": "2026-12-27 13:26:54",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 15.4,
+        "temp": 14.2,
         "humidity": 71,
-        "battery": 67,
-        "last_update": "2026-12-26 21:02:53",
+        "battery": 66,
+        "last_update": "2026-12-27 13:26:58",
         "battery_warning": false
       }
     ],
