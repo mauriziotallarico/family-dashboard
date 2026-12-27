@@ -1,15 +1,9 @@
 {
   "_meta": {
-    "last_updated": "2026-12-27T12:10:26.523448",
+    "last_updated": "2026-12-27T12:32:02.678253",
     "version": "2.1",
     "updated_by": "picoclaw",
-    "fetch_errors": [
-      {
-        "source": "Sensori Casa (Domoticz)",
-        "message": "Nessun sensore disponibile — Domoticz potrebbe essere offline",
-        "timestamp": "2026-12-27T12:10:18.369439"
-      }
-    ],
+    "fetch_errors": [],
     "school_day": false,
     "no_school_reason": "Domenica",
     "school_data_updated": "2026-12-23T15:01:14.113071"
@@ -87,7 +81,7 @@
         "temp_min": 0,
         "temp_max": 7,
         "icon": "10d",
-        "humidity": 84,
+        "humidity": 82,
         "wind_speed": 1,
         "precipitation_mm": 0.0
       },
@@ -102,7 +96,38 @@
         "precipitation_mm": 0.0
       }
     },
-    "sensors": [],
+    "sensors": [
+      {
+        "id": "2",
+        "name": "Corridoio",
+        "icon": "🚪",
+        "temp": 16.7,
+        "humidity": 70,
+        "battery": 80,
+        "last_update": "2026-12-26 21:01:22",
+        "battery_warning": false
+      },
+      {
+        "id": "3",
+        "name": "Studio",
+        "icon": "💻",
+        "temp": 12.9,
+        "humidity": 80,
+        "battery": 78,
+        "last_update": "2026-12-26 21:02:26",
+        "battery_warning": false
+      },
+      {
+        "id": "4",
+        "name": "Camera Matrimoniale",
+        "icon": "🛏️",
+        "temp": 15.4,
+        "humidity": 71,
+        "battery": 67,
+        "last_update": "2026-12-26 21:02:53",
+        "battery_warning": false
+      }
+    ],
     "train_timetable": {
       "source": "oraritreniitalia.com",
       "note": "Treni regionali Trenitalia — orari indicativi, verificare su Trenitalia per conferma",
