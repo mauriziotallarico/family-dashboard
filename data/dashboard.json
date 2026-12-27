@@ -1,11 +1,17 @@
 {
   "_meta": {
-    "last_updated": "2026-12-26T15:00:20.229698",
+    "last_updated": "2026-12-27T12:10:26.523448",
     "version": "2.1",
     "updated_by": "picoclaw",
-    "fetch_errors": [],
+    "fetch_errors": [
+      {
+        "source": "Sensori Casa (Domoticz)",
+        "message": "Nessun sensore disponibile — Domoticz potrebbe essere offline",
+        "timestamp": "2026-12-27T12:10:18.369439"
+      }
+    ],
     "school_day": false,
-    "no_school_reason": "Santo Stefano",
+    "no_school_reason": "Domenica",
     "school_data_updated": "2026-12-23T15:01:14.113071"
   },
   "config": {
@@ -20,7 +26,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -76,58 +82,27 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-26",
-        "description": "Nebbia",
-        "temp_min": 2,
-        "temp_max": 14,
-        "icon": "50d",
-        "humidity": 69,
+        "date": "2026-12-27",
+        "description": "Pioggia leggera",
+        "temp_min": 0,
+        "temp_max": 7,
+        "icon": "10d",
+        "humidity": 84,
         "wind_speed": 1,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-27",
-        "description": "Pioggia leggera",
-        "temp_min": 0,
-        "temp_max": 8,
-        "icon": "10d",
+        "date": "2026-12-28",
+        "description": "Nebbia",
+        "temp_min": 3,
+        "temp_max": 12,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 0.33
+        "precipitation_mm": 0.0
       }
     },
-    "sensors": [
-      {
-        "id": "2",
-        "name": "Corridoio",
-        "icon": "🚪",
-        "temp": 16.6,
-        "humidity": 70,
-        "battery": 80,
-        "last_update": "2026-12-26 14:00:48",
-        "battery_warning": false
-      },
-      {
-        "id": "3",
-        "name": "Studio",
-        "icon": "💻",
-        "temp": 12.8,
-        "humidity": 80,
-        "battery": 78,
-        "last_update": "2026-12-26 14:01:29",
-        "battery_warning": false
-      },
-      {
-        "id": "4",
-        "name": "Camera Matrimoniale",
-        "icon": "🛏️",
-        "temp": 14.7,
-        "humidity": 71,
-        "battery": 67,
-        "last_update": "2026-12-26 14:01:39",
-        "battery_warning": false
-      }
-    ],
+    "sensors": [],
     "train_timetable": {
       "source": "oraritreniitalia.com",
       "note": "Treni regionali Trenitalia — orari indicativi, verificare su Trenitalia per conferma",
@@ -331,13 +306,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
         "status": ""
       },
@@ -350,15 +325,15 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa"
+        "status": "🎉 Vacanze di Natale — niente scuola"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -508,15 +483,15 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "schedule": [],
-        "status": "🎉 Santo Stefano — niente scuola",
+        "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa"
+        "status": "🎉 Vacanze di Natale — niente scuola"
       },
       "transport": [
         {
@@ -802,12 +777,12 @@
         ]
       },
       "jazz_pick": {
-        "artist": "Sonny Rollins",
-        "track": "God Bless the Child",
-        "album": "The Bridge",
-        "year": "1962",
-        "context": "La ballad di Billie Holiday reinterpretata con dolcezza e potenza al tempo stesso.",
-        "youtube_url": "https://www.youtube.com/watch?v=2qKLBmj1Emc"
+        "artist": "John Coltrane",
+        "track": "My Favorite Things",
+        "album": "My Favorite Things",
+        "year": "1961",
+        "context": "Un valzer da musical trasformato in un viaggio modale ipnotico al sax soprano.",
+        "youtube_url": "https://www.youtube.com/watch?v=JQvc-Gkwhow"
       },
       "voti": {
         "updated": "2026-12-23",
@@ -1122,15 +1097,15 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "schedule": [],
         "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa"
+        "status": "🎉 Vacanze di Natale — niente scuola"
       },
       "personal_notes": ""
     }

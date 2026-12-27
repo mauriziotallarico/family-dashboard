@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-26 15:00",
+  "generated": "2026-12-27 12:10",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-27",
+          "artist": "John Coltrane",
+          "track": "My Favorite Things",
+          "album": "My Favorite Things",
+          "year": "1961",
+          "context": "Un valzer da musical trasformato in un viaggio modale ipnotico al sax soprano.",
+          "youtube_url": "https://www.youtube.com/watch?v=JQvc-Gkwhow"
+        },
         {
           "type": "track",
           "date": "2026-12-26",
@@ -3592,6 +3602,13 @@
       "artists": [
         {
           "type": "artist",
+          "artist": "A Girl Called Eddy",
+          "track": "A Girl Called Eddy",
+          "link": "https://www.elefant.com/bands/a-girl-called-eddy",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Adrianne Lenker",
           "track": "Adrianne Lenker",
           "link": "https://www.adriannelenker.com/",
@@ -3603,6 +3620,13 @@
           "track": "Aldous Harding",
           "link": "https://www.aldousharding.com",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "Alessandro Fiori",
+          "track": "Alessandro Fiori",
+          "link": "http://www.alessandrofiori.net/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3634,10 +3658,31 @@
         },
         {
           "type": "artist",
+          "artist": "American Football",
+          "track": "American Football",
+          "link": "http://www.americanfootballmusic.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Angel Olsen",
+          "track": "Angel Olsen",
+          "link": "http://angelolsen.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "ARAB STRAP",
           "track": "ARAB STRAP",
           "link": "https://www.arabstrap.scot",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "Arcade Fire",
+          "track": "Arcade Fire",
+          "link": "http://arcadefire.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3655,6 +3700,20 @@
         },
         {
           "type": "artist",
+          "artist": "Bat for Lashes",
+          "track": "Bat for Lashes",
+          "link": "https://www.batforlashes.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Baustelle",
+          "track": "Baustelle",
+          "link": "http://www.baustelle.it/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "BDRMM",
           "track": "BDRMM",
           "link": "https://bdrmm.co.uk/",
@@ -3669,9 +3728,23 @@
         },
         {
           "type": "artist",
+          "artist": "Beatrice Dillon",
+          "track": "Beatrice Dillon",
+          "link": "http://www.dillonwork.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Belle&Sebastian",
           "track": "Belle&Sebastian",
           "link": "http://www.belleandsebastian.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Big Sean",
+          "track": "Big Sean",
+          "link": "https://www.uknowbigsean.com/",
           "source": "sidebar sito"
         },
         {
@@ -3690,24 +3763,59 @@
         },
         {
           "type": "artist",
-          "artist": "Bleechers",
-          "track": "Bleechers",
+          "artist": "Black Mountain",
+          "track": "Black Mountain",
+          "link": "http://www.blackmountainarmy.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Bleachers",
+          "track": "Bleachers",
           "link": "https://www.bleachersmusic.com/",
           "source": "sidebar sito"
         },
         {
           "type": "artist",
-          "artist": "Blue Pills",
-          "track": "Blue Pills",
+          "artist": "Blues Pills",
+          "track": "Blues Pills",
           "link": "https://bluespills.com/",
           "source": "sidebar sito"
         },
         {
           "type": "artist",
-          "artist": "boygenius",
-          "track": "boygenius",
-          "link": "https://xboygeniusx.bandcamp.com",
-          "source": "Raindrop"
+          "artist": "Boards of Canada",
+          "track": "Boards of Canada",
+          "link": "https://warp.net/artists/boards-of-canada",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Born Ruffians",
+          "track": "Born Ruffians",
+          "link": "https://www.bornruffians.ca/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Boygenius",
+          "track": "Boygenius",
+          "link": "https://xboygeniusx.bandcamp.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Brand New",
+          "track": "Brand New",
+          "link": "http://www.fightoffyourdemons.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Brunori Sas",
+          "track": "Brunori Sas",
+          "link": "http://www.brunorisas.it/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3718,10 +3826,17 @@
         },
         {
           "type": "artist",
+          "artist": "Canova",
+          "track": "Canova",
+          "link": "https://www.facebook.com/Canovalaband/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Cassandra Jenkins",
           "track": "Cassandra Jenkins",
-          "link": "https://cassandrajenkins.com",
-          "source": "Raindrop"
+          "link": "https://cassandrajenkins.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3748,15 +3863,15 @@
           "type": "artist",
           "artist": "Cigarettes After Sex",
           "track": "Cigarettes After Sex",
-          "link": "http://www.cigarettesaftersex.com",
-          "source": "Raindrop"
+          "link": "http://www.cigarettesaftersex.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
           "artist": "Cloud Nothings",
           "track": "Cloud Nothings",
-          "link": "http://www.cloudnothings.com",
-          "source": "Raindrop"
+          "link": "http://www.cloudnothings.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3767,16 +3882,51 @@
         },
         {
           "type": "artist",
-          "artist": "Courtney Barnett - Tell Me How You Really Feel",
-          "track": "Courtney Barnett - Tell Me How You Really Feel",
-          "link": "https://courtneybarnett.com.au",
-          "source": "Raindrop"
+          "artist": "Courtney Barnett",
+          "track": "Courtney Barnett",
+          "link": "https://courtneybarnett.com.au/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Crystal Antlers",
+          "track": "Crystal Antlers",
+          "link": "https://en.wikipedia.org/wiki/Crystal_Antlers",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Damien Jurado",
+          "track": "Damien Jurado",
+          "link": "https://damienjuradomusic.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Daniel Blumberg",
+          "track": "Daniel Blumberg",
+          "link": "https://sites.google.com/site/boiledeggink/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Dark Sky",
+          "track": "Dark Sky",
+          "link": "https://soundcloud.com/dark-sky",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
           "artist": "Daughter",
           "track": "Daughter",
           "link": "http://daughter.sandbaghq.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "De La Soul",
+          "track": "De La Soul",
+          "link": "http://www.wearedelasoul.com/",
           "source": "sidebar sito"
         },
         {
@@ -3788,9 +3938,16 @@
         },
         {
           "type": "artist",
-          "artist": "Dean Blunt",
-          "track": "Dean Blunt",
-          "link": "https://en.wikipedia.org/wiki/Dean_Blunt",
+          "artist": "Deftones",
+          "track": "Deftones",
+          "link": "https://www.deftones.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Dente",
+          "track": "Dente",
+          "link": "https://linktr.ee/amodente",
           "source": "sidebar sito"
         },
         {
@@ -3802,10 +3959,24 @@
         },
         {
           "type": "artist",
+          "artist": "Dilaila",
+          "track": "Dilaila",
+          "link": "http://www.dilaila.it/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Dimartino",
+          "track": "Dimartino",
+          "link": "http://www.antoniodimartino.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Dirty Projectors",
           "track": "Dirty Projectors",
-          "link": "https://dirtyprojectors.net",
-          "source": "Raindrop"
+          "link": "https://dirtyprojectors.net/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3847,7 +4018,14 @@
           "artist": "ER Jurken",
           "track": "ER Jurken",
           "link": "https://erjurken.bandcamp.com/",
-          "source": "Raindrop"
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Everything But The Girl",
+          "track": "Everything But The Girl",
+          "link": "https://ebtg.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3865,10 +4043,31 @@
         },
         {
           "type": "artist",
+          "artist": "Fine",
+          "track": "Fine",
+          "link": "https://finefinefinefine.bandcamp.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Firenzerocks",
           "track": "Firenzerocks",
           "link": "http://www.firenzerocks.it",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "Fleet Foxes",
+          "track": "Fleet Foxes",
+          "link": "https://www.fleetfoxes.co/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Foals",
+          "track": "Foals",
+          "link": "https://www.foals.co.uk/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3886,6 +4085,13 @@
         },
         {
           "type": "artist",
+          "artist": "Friko",
+          "track": "Friko",
+          "link": "https://www.whoisfriko.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Fujiya & Miyagi",
           "track": "Fujiya & Miyagi",
           "link": "https://www.fujiya-miyagi.co.uk",
@@ -3900,10 +4106,38 @@
         },
         {
           "type": "artist",
+          "artist": "Giardini di Mirò",
+          "track": "Giardini di Mirò",
+          "link": "http://www.giardinidimiro.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Gillian Welch",
+          "track": "Gillian Welch",
+          "link": "https://www.gillianwelch-davidrawlings.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Giovanni Truppi",
+          "track": "Giovanni Truppi",
+          "link": "http://www.giovannitruppi.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Glass Beams",
           "track": "Glass Beams",
           "link": "https://glassbeams.com",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "God Is an Astronaut",
+          "track": "God Is an Astronaut",
+          "link": "https://godisanastronaut.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -3914,16 +4148,30 @@
         },
         {
           "type": "artist",
-          "artist": "Grizzly Bear - 'Painted Ruins' out now.",
-          "track": "Grizzly Bear - 'Painted Ruins' out now.",
-          "link": "http://grizzly-bear.net",
-          "source": "Raindrop"
+          "artist": "Grizzly Bear",
+          "track": "Grizzly Bear",
+          "link": "http://grizzly-bear.net/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
           "artist": "Harp",
           "track": "Harp",
           "link": "https://harpband.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Hatchie",
+          "track": "Hatchie",
+          "link": "https://www.hatchie.net/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Heartless Bastards",
+          "track": "Heartless Bastards",
+          "link": "http://www.theheartlessbastards.com/",
           "source": "sidebar sito"
         },
         {
@@ -3935,44 +4183,23 @@
         },
         {
           "type": "artist",
-          "artist": "HOME",
-          "track": "HOME",
-          "link": "https://www.kellyleeowens.com",
-          "source": "Raindrop"
-        },
-        {
-          "type": "artist",
-          "artist": "Home",
-          "track": "Home",
-          "link": "http://www.dillonwork.com",
-          "source": "Raindrop"
-        },
-        {
-          "type": "artist",
-          "artist": "Homepage - The War On Drugs",
-          "track": "Homepage - The War On Drugs",
-          "link": "http://www.thewarondrugs.net",
-          "source": "Raindrop"
-        },
-        {
-          "type": "artist",
-          "artist": "Hotel Usona",
-          "track": "Hotel Usona",
-          "link": "https://protomartyrband.com/",
-          "source": "Raindrop"
-        },
-        {
-          "type": "artist",
-          "artist": "https://www.fleetfoxes.co/shore/live-on-boston-harbor",
-          "track": "https://www.fleetfoxes.co/shore/live-on-boston-harbor",
-          "link": "https://www.fleetfoxes.co/shore/live-on-boston-harbor",
-          "source": "Raindrop"
-        },
-        {
-          "type": "artist",
           "artist": "Hurray for the riff raff",
           "track": "Hurray for the riff raff",
           "link": "https://www.hurrayfortheriffraff.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "HÆLOS",
+          "track": "HÆLOS",
+          "link": "http://haelos.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Iceage",
+          "track": "Iceage",
+          "link": "https://iceage.dk/",
           "source": "sidebar sito"
         },
         {
@@ -3984,9 +4211,23 @@
         },
         {
           "type": "artist",
+          "artist": "Il disordine delle cose",
+          "track": "Il disordine delle cose",
+          "link": "http://www.ildisordinedellecose.it/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Indigo de Souza",
           "track": "Indigo de Souza",
           "link": "https://www.indigodesouza.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Interpol",
+          "track": "Interpol",
+          "link": "https://www.interpolnyc.com/",
           "source": "sidebar sito"
         },
         {
@@ -4005,6 +4246,20 @@
         },
         {
           "type": "artist",
+          "artist": "Jason Isbell",
+          "track": "Jason Isbell",
+          "link": "http://www.jasonisbell.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Joan Shelley",
+          "track": "Joan Shelley",
+          "link": "https://joanshelley.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Jono McCleery",
           "track": "Jono McCleery",
           "link": "https://www.jonomccleery.com",
@@ -4012,10 +4267,38 @@
         },
         {
           "type": "artist",
-          "artist": "KIT SEBASTIAN",
-          "track": "KIT SEBASTIAN",
+          "artist": "Keaton Henson",
+          "track": "Keaton Henson",
+          "link": "https://keatonhenson.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Kelly Lee Owens",
+          "track": "Kelly Lee Owens",
+          "link": "https://www.kellyleeowens.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Kendrick Lamar",
+          "track": "Kendrick Lamar",
+          "link": "http://www.kendricklamar.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Kit Sebastian",
+          "track": "Kit Sebastian",
           "link": "https://www.kitsebastian.com/",
-          "source": "Raindrop"
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Kneecap",
+          "track": "Kneecap",
+          "link": "https://www.kneecap.ie/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4040,10 +4323,17 @@
         },
         {
           "type": "artist",
-          "artist": "Lana Del Rey - Let Me Love You Like A Woman",
-          "track": "Lana Del Rey - Let Me Love You Like A Woman",
-          "link": "https://lanadelrey.com",
-          "source": "Raindrop"
+          "artist": "Lambchop",
+          "track": "Lambchop",
+          "link": "https://www.lambchop.net/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Lana Del Rey",
+          "track": "Lana Del Rey",
+          "link": "https://lanadelrey.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4068,9 +4358,9 @@
         },
         {
           "type": "artist",
-          "artist": "Lmbroso",
-          "track": "Lmbroso",
-          "link": "https://linktr.ee/lombrosoband?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+          "artist": "Local Natives",
+          "track": "Local Natives",
+          "link": "https://localnatives.com/",
           "source": "sidebar sito"
         },
         {
@@ -4084,8 +4374,8 @@
           "type": "artist",
           "artist": "Lomelda",
           "track": "Lomelda",
-          "link": "https://lomelda.bandcamp.com",
-          "source": "Raindrop"
+          "link": "https://lomelda.bandcamp.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4124,10 +4414,10 @@
         },
         {
           "type": "artist",
-          "artist": "Malena Zavala | Aliso",
-          "track": "Malena Zavala | Aliso",
-          "link": "http://malenazavala.com",
-          "source": "Raindrop"
+          "artist": "Malena Zavala",
+          "track": "Malena Zavala",
+          "link": "http://malenazavala.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4145,9 +4435,23 @@
         },
         {
           "type": "artist",
+          "artist": "Massimo Volume",
+          "track": "Massimo Volume",
+          "link": "https://it-it.facebook.com/Massimo-Volume-107152269372352/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Midlake",
           "track": "Midlake",
           "link": "https://midlakeband.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Minor Victories",
+          "track": "Minor Victories",
+          "link": "http://minor-victories.com/",
           "source": "sidebar sito"
         },
         {
@@ -4156,6 +4460,13 @@
           "track": "MISSINCAT",
           "link": "http://www.missincat.com",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "Mitski",
+          "track": "Mitski",
+          "link": "https://www.mitski.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4173,9 +4484,23 @@
         },
         {
           "type": "artist",
+          "artist": "Modeselektor",
+          "track": "Modeselektor",
+          "link": "http://www.modeselektor.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Mogwai",
           "track": "Mogwai",
           "link": "http://www.mogwai.co.uk/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Mount Eerie",
+          "track": "Mount Eerie",
+          "link": "http://www.pwelverumandsun.com/",
           "source": "sidebar sito"
         },
         {
@@ -4184,6 +4509,27 @@
           "track": "Music | Negazione",
           "link": "https://negazione.bandcamp.com",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "My New Band Believe",
+          "track": "My New Band Believe",
+          "link": "https://www.mynewbandbelieve.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Nada",
+          "track": "Nada",
+          "link": "http://www.nadamalanima.it/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Nadia Reid",
+          "track": "Nadia Reid",
+          "link": "https://www.nadiareid.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4215,6 +4561,13 @@
         },
         {
           "type": "artist",
+          "artist": "Okkervil River",
+          "track": "Okkervil River",
+          "link": "http://okkervilriver.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "ONEOHTRIX POINT NEVER",
           "track": "ONEOHTRIX POINT NEVER",
           "link": "http://www.pointnever.com",
@@ -4226,13 +4579,6 @@
           "track": "Overmono",
           "link": "https://overmono.com/",
           "source": "sidebar sito"
-        },
-        {
-          "type": "artist",
-          "artist": "P.W. ELVERUM & SUN, LTD. - MOUNT EERIE",
-          "track": "P.W. ELVERUM & SUN, LTD. - MOUNT EERIE",
-          "link": "http://www.pwelverumandsun.com",
-          "source": "Raindrop"
         },
         {
           "type": "artist",
@@ -4257,6 +4603,13 @@
         },
         {
           "type": "artist",
+          "artist": "Phoebe Bridgers",
+          "track": "Phoebe Bridgers",
+          "link": "https://phoebebridgers.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Piano Magic",
           "track": "Piano Magic",
           "link": "https://www.piano-magic.co.uk/",
@@ -4264,17 +4617,31 @@
         },
         {
           "type": "artist",
-          "artist": "Queens of the stona age",
-          "track": "Queens of the stona age",
+          "artist": "Protomartyr",
+          "track": "Protomartyr",
+          "link": "http://www.protomartyrband.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Queens of the Stone Age",
+          "track": "Queens of the Stone Age",
           "link": "http://www.qotsa.com/",
           "source": "sidebar sito"
         },
         {
           "type": "artist",
-          "artist": "ratboys",
-          "track": "ratboys",
+          "artist": "Radiohead",
+          "track": "Radiohead",
+          "link": "https://radiohead.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Ratboys",
+          "track": "Ratboys",
           "link": "https://www.ratboysband.com/",
-          "source": "Raindrop"
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4285,10 +4652,24 @@
         },
         {
           "type": "artist",
+          "artist": "Royel Otis",
+          "track": "Royel Otis",
+          "link": "https://www.royelotis.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Run the Jewels",
+          "track": "Run the Jewels",
+          "link": "https://runthejewels.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Ryley Walker",
           "track": "Ryley Walker",
-          "link": "https://www.ryleywalker.com",
-          "source": "Raindrop"
+          "link": "https://www.ryleywalker.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4299,17 +4680,17 @@
         },
         {
           "type": "artist",
-          "artist": "Scisma",
-          "track": "Scisma",
-          "link": "https://www.facebook.com/Scismaofficial",
+          "artist": "Shame",
+          "track": "Shame",
+          "link": "https://shame.world/",
           "source": "sidebar sito"
         },
         {
           "type": "artist",
-          "artist": "Shame",
-          "track": "Shame",
-          "link": "https://shame.world",
-          "source": "Raindrop"
+          "artist": "Sharon Van Etten",
+          "track": "Sharon Van Etten",
+          "link": "http://www.sharonvanetten.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4320,10 +4701,17 @@
         },
         {
           "type": "artist",
-          "artist": "slowthai",
-          "track": "slowthai",
-          "link": "https://www.slowthai.com",
-          "source": "Raindrop"
+          "artist": "Slowthai",
+          "track": "Slowthai",
+          "link": "https://www.slowthai.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Snail Mail",
+          "track": "Snail Mail",
+          "link": "https://www.snailmail.band/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4369,6 +4757,13 @@
         },
         {
           "type": "artist",
+          "artist": "The Afghan Whigs",
+          "track": "The Afghan Whigs",
+          "link": "https://theafghanwhigs.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "The Afghan Whigs - How Do You Burn?",
           "track": "The Afghan Whigs - How Do You Burn?",
           "link": "https://www.sentireascoltare.com/recensioni/the-afghan-whigs-how-do-you-burn",
@@ -4397,10 +4792,17 @@
         },
         {
           "type": "artist",
+          "artist": "The Drums",
+          "track": "The Drums",
+          "link": "http://thedrums.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "The Japanese House",
           "track": "The Japanese House",
-          "link": "https://thejapanesehouse.co.uk",
-          "source": "Raindrop"
+          "link": "https://thejapanesehouse.co.uk/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4425,9 +4827,23 @@
         },
         {
           "type": "artist",
-          "artist": "The Prettiost",
-          "track": "The Prettiost",
+          "artist": "The Notwist",
+          "track": "The Notwist",
+          "link": "https://www.notwist.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "The Prettiots",
+          "track": "The Prettiots",
           "link": "http://www.theprettiots.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "The Shins",
+          "track": "The Shins",
+          "link": "http://www.theshins.com/",
           "source": "sidebar sito"
         },
         {
@@ -4439,9 +4855,23 @@
         },
         {
           "type": "artist",
+          "artist": "The Twilight Sad",
+          "track": "The Twilight Sad",
+          "link": "http://www.thetwilightsad.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "The Waeve",
           "track": "The Waeve",
           "link": "https://www.thewaeveofficial.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "The War on Drugs",
+          "track": "The War on Drugs",
+          "link": "http://www.thewarondrugs.net/",
           "source": "sidebar sito"
         },
         {
@@ -4453,6 +4883,20 @@
         },
         {
           "type": "artist",
+          "artist": "The xx",
+          "track": "The xx",
+          "link": "https://thexx.info/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "The Zen Circus",
+          "track": "The Zen Circus",
+          "link": "http://www.zencircus.it/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "THEODORE-MUSIC",
           "track": "THEODORE-MUSIC",
           "link": "https://www.theodore-music.com",
@@ -4460,10 +4904,24 @@
         },
         {
           "type": "artist",
+          "artist": "Tokyo Police Club",
+          "track": "Tokyo Police Club",
+          "link": "http://tokyopoliceclub.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "Tool",
           "track": "Tool",
           "link": "https://www.toolband.com",
           "source": "Raindrop"
+        },
+        {
+          "type": "artist",
+          "artist": "Tortoise",
+          "track": "Tortoise",
+          "link": "http://www.trts.com/",
+          "source": "sidebar sito"
         },
         {
           "type": "artist",
@@ -4481,9 +4939,58 @@
         },
         {
           "type": "artist",
+          "artist": "Villagers",
+          "track": "Villagers",
+          "link": "http://www.wearevillagers.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Waxahatchee",
+          "track": "Waxahatchee",
+          "link": "https://www.waxahatchee.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "We Are Scientists",
+          "track": "We Are Scientists",
+          "link": "http://www.wearescientists.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "White Lies",
+          "track": "White Lies",
+          "link": "http://whitelies.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
           "artist": "White Lung",
           "track": "White Lung",
           "link": "http://www.whitelung.ca/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Wild Beasts",
+          "track": "Wild Beasts",
+          "link": "http://wild-beasts.co.uk/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Willie Peyote",
+          "track": "Willie Peyote",
+          "link": "http://www.williepeyote.com/",
+          "source": "sidebar sito"
+        },
+        {
+          "type": "artist",
+          "artist": "Yo La Tengo",
+          "track": "Yo La Tengo",
+          "link": "http://yolatengo.com/",
           "source": "sidebar sito"
         }
       ]
