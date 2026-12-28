@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-28T07:30:14.983687",
+    "last_updated": "2026-12-28T15:00:14.617311",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -77,11 +77,11 @@
     "weather": {
       "today": {
         "date": "2026-12-28",
-        "description": "Nuvoloso",
-        "temp_min": 4,
+        "description": "Parzialmente nuvoloso",
+        "temp_min": 3,
         "temp_max": 12,
-        "icon": "04d",
-        "humidity": 83,
+        "icon": "03d",
+        "humidity": 72,
         "wind_speed": 3,
         "precipitation_mm": 0.0
       },
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.7,
+        "temp": 17.0,
         "humidity": 69,
         "battery": 81,
-        "last_update": "2026-12-28 07:27:50",
+        "last_update": "2026-12-28 14:28:19",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.2,
+        "temp": 12.3,
         "humidity": 79,
         "battery": 77,
-        "last_update": "2026-12-28 07:29:30",
+        "last_update": "2026-12-28 14:30:33",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 14.0,
-        "humidity": 71,
-        "battery": 66,
-        "last_update": "2026-12-28 06:30:00",
+        "temp": 14.2,
+        "humidity": 70,
+        "battery": 67,
+        "last_update": "2026-12-28 14:31:26",
         "battery_warning": false
       }
     ],
