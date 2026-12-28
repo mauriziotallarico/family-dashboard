@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_updated": "2026-12-27T15:00:16.047623",
+    "last_updated": "2026-12-28T07:30:14.983687",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": false,
-    "no_school_reason": "Domenica",
+    "no_school_reason": "Vacanze di Natale",
     "school_data_updated": "2026-12-23T15:01:14.113071"
   },
   "config": {
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -76,21 +76,21 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-27",
-        "description": "Pioggia leggera",
-        "temp_min": 0,
-        "temp_max": 7,
-        "icon": "10d",
-        "humidity": 84,
-        "wind_speed": 1,
+        "date": "2026-12-28",
+        "description": "Nuvoloso",
+        "temp_min": 4,
+        "temp_max": 12,
+        "icon": "04d",
+        "humidity": 83,
+        "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
-        "date": "2026-12-28",
-        "description": "Nuvoloso",
-        "temp_min": 3,
-        "temp_max": 12,
-        "icon": "04d",
+        "date": "2026-12-29",
+        "description": "Nebbia",
+        "temp_min": 1,
+        "temp_max": 11,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.4,
+        "temp": 16.7,
         "humidity": 69,
-        "battery": 80,
-        "last_update": "2026-12-27 14:26:57",
+        "battery": 81,
+        "last_update": "2026-12-28 07:27:50",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.0,
-        "humidity": 80,
-        "battery": 78,
-        "last_update": "2026-12-27 14:27:01",
+        "temp": 12.2,
+        "humidity": 79,
+        "battery": 77,
+        "last_update": "2026-12-28 07:29:30",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 14.1,
+        "temp": 14.0,
         "humidity": 71,
         "battery": 66,
-        "last_update": "2026-12-27 14:27:08",
+        "last_update": "2026-12-28 06:30:00",
         "battery_warning": false
       }
     ],
@@ -331,13 +331,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "schedule": [],
         "status": ""
       },
@@ -350,13 +350,13 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa",
+        "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
@@ -508,13 +508,13 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa",
+        "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
@@ -803,11 +803,11 @@
       },
       "jazz_pick": {
         "artist": "John Coltrane",
-        "track": "My Favorite Things",
-        "album": "My Favorite Things",
-        "year": "1961",
-        "context": "Un valzer da musical trasformato in un viaggio modale ipnotico al sax soprano.",
-        "youtube_url": "https://www.youtube.com/watch?v=JQvc-Gkwhow"
+        "track": "Mr. P.C.",
+        "album": "Giant Steps",
+        "year": "1959",
+        "context": "Blues in minore dedicato al bassista Paul Chambers. Perfetto per capire il blues nel jazz.",
+        "youtube_url": "https://www.youtube.com/watch?v=Jv5j_Lx2R4g"
       },
       "voti": {
         "updated": "2026-12-23",
@@ -1122,13 +1122,13 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "schedule": [],
-        "status": "🏠 A casa",
+        "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
