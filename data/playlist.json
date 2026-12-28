@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-27 15:00",
+  "generated": "2026-12-28 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-28",
+          "artist": "John Coltrane",
+          "track": "Mr. P.C.",
+          "album": "Giant Steps",
+          "year": "1959",
+          "context": "Blues in minore dedicato al bassista Paul Chambers. Perfetto per capire il blues nel jazz.",
+          "youtube_url": "https://www.youtube.com/watch?v=Jv5j_Lx2R4g"
+        },
         {
           "type": "track",
           "date": "2026-12-27",
