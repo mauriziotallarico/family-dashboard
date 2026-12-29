@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-29T07:30:14.462178",
+    "last_updated": "2026-12-29T15:00:14.238523",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -79,18 +79,18 @@
         "date": "2026-12-29",
         "description": "Nebbia",
         "temp_min": 0,
-        "temp_max": 11,
+        "temp_max": 10,
         "icon": "50d",
-        "humidity": 100,
-        "wind_speed": 2,
+        "humidity": 73,
+        "wind_speed": 3,
         "precipitation_mm": 0.0
       },
       "tomorrow": {
         "date": "2026-12-30",
-        "description": "Rovesci leggeri",
-        "temp_min": 5,
-        "temp_max": 12,
-        "icon": "09d",
+        "description": "Nebbia",
+        "temp_min": 4,
+        "temp_max": 11,
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -101,20 +101,20 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.8,
-        "humidity": 67,
+        "temp": 16.6,
+        "humidity": 69,
         "battery": 81,
-        "last_update": "2026-12-29 07:29:35",
+        "last_update": "2026-12-29 14:30:04",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.4,
+        "temp": 12.2,
         "humidity": 79,
-        "battery": 78,
-        "last_update": "2026-12-29 06:33:02",
+        "battery": 77,
+        "last_update": "2026-12-29 14:34:06",
         "battery_warning": false
       },
       {
@@ -124,7 +124,7 @@
         "temp": 14.5,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2026-12-29 06:34:17",
+        "last_update": "2026-12-29 14:35:44",
         "battery_warning": false
       }
     ],
