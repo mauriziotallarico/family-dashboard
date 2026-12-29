@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-28 15:00",
+  "generated": "2026-12-29 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-29",
+          "artist": "Wayne Shorter",
+          "track": "Speak No Evil",
+          "album": "Speak No Evil",
+          "year": "1964",
+          "context": "Il brano che dà il titolo a uno degli album più perfetti della Blue Note.",
+          "youtube_url": "https://www.youtube.com/watch?v=fvRkGglLe-U"
+        },
         {
           "type": "track",
           "date": "2026-12-28",
@@ -1100,6 +1110,62 @@
           "youtube_url": "",
           "link": "",
           "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/tara-clerkin-trio-somewhere-good/293993507.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Emma Ruth Rundle - These Killing Times",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/emma-ruth-rundle-these-killing-times/2872633453.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Kevin Morby - Little Wide Open",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/kevin-morby-little-wide-open/523493399.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "The Avalanches - No Bad Memories",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/the-avalanches-no-bad-memories/2162332018.jpg",
+          "source": "time-means-nothing.it"
+        },
+        {
+          "type": "album",
+          "date": "",
+          "month": "Dicembre 2026",
+          "artist": "",
+          "track": "Twisted Teens - Blame The Clown",
+          "album": "",
+          "year": "",
+          "context": "",
+          "youtube_url": "",
+          "link": "",
+          "cover": "https://time-means-nothing.it/wp-content/uploads/cache/2026/12/twisted-teens-blame-the-clown/1588511676.jpg",
           "source": "time-means-nothing.it"
         },
         {
