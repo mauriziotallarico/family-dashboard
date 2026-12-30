@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-29T15:00:14.238523",
+    "last_updated": "2026-12-30T07:30:15.134227",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -76,24 +76,24 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-29",
-        "description": "Nebbia",
-        "temp_min": 0,
-        "temp_max": 10,
-        "icon": "50d",
-        "humidity": 73,
+        "date": "2026-12-30",
+        "description": "Pioggia leggera",
+        "temp_min": 4,
+        "temp_max": 12,
+        "icon": "10d",
+        "humidity": 93,
         "wind_speed": 3,
-        "precipitation_mm": 0.0
+        "precipitation_mm": 0.1
       },
       "tomorrow": {
-        "date": "2026-12-30",
-        "description": "Nebbia",
-        "temp_min": 4,
-        "temp_max": 11,
-        "icon": "50d",
+        "date": "2026-12-31",
+        "description": "Rovesci leggeri",
+        "temp_min": 8,
+        "temp_max": 15,
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 0.0
+        "precipitation_mm": 9.68
       }
     },
     "sensors": [
@@ -103,28 +103,28 @@
         "icon": "🚪",
         "temp": 16.6,
         "humidity": 69,
-        "battery": 81,
-        "last_update": "2026-12-29 14:30:04",
+        "battery": 80,
+        "last_update": "2026-12-30 06:31:12",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.2,
+        "temp": 12.4,
         "humidity": 79,
-        "battery": 77,
-        "last_update": "2026-12-29 14:34:06",
+        "battery": 78,
+        "last_update": "2026-12-30 06:36:26",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 14.5,
+        "temp": 14.9,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2026-12-29 14:35:44",
+        "last_update": "2026-12-30 06:38:36",
         "battery_warning": false
       }
     ],
@@ -331,13 +331,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": ""
       },
@@ -350,13 +350,13 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
@@ -508,13 +508,13 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
@@ -803,11 +803,11 @@
       },
       "jazz_pick": {
         "artist": "Wayne Shorter",
-        "track": "Speak No Evil",
+        "track": "Witch Hunt",
         "album": "Speak No Evil",
         "year": "1964",
-        "context": "Il brano che dà il titolo a uno degli album più perfetti della Blue Note.",
-        "youtube_url": "https://www.youtube.com/watch?v=fvRkGglLe-U"
+        "context": "Drammatico e cinematografico — Shorter è un compositore che pensa per immagini.",
+        "youtube_url": "https://www.youtube.com/watch?v=oJoSrQ6iP0c"
       },
       "voti": {
         "updated": "2026-12-23",
@@ -1122,13 +1122,13 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola"
       },
