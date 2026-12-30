@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-29 15:00",
+  "generated": "2026-12-30 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2026-12-30",
+          "artist": "Wayne Shorter",
+          "track": "Witch Hunt",
+          "album": "Speak No Evil",
+          "year": "1964",
+          "context": "Drammatico e cinematografico — Shorter è un compositore che pensa per immagini.",
+          "youtube_url": "https://www.youtube.com/watch?v=oJoSrQ6iP0c"
+        },
         {
           "type": "track",
           "date": "2026-12-29",
