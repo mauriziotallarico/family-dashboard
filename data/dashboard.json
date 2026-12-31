@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-30T15:00:14.126049",
+    "last_updated": "2026-12-31T07:30:14.998093",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -76,24 +76,24 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2026-12-30",
-        "description": "Rovesci leggeri",
-        "temp_min": 4,
-        "temp_max": 12,
-        "icon": "09d",
-        "humidity": 81,
-        "wind_speed": 5,
-        "precipitation_mm": 0.1
-      },
-      "tomorrow": {
         "date": "2026-12-31",
         "description": "Rovesci leggeri",
         "temp_min": 8,
-        "temp_max": 15,
+        "temp_max": 14,
         "icon": "09d",
+        "humidity": 98,
+        "wind_speed": 5,
+        "precipitation_mm": 4.5
+      },
+      "tomorrow": {
+        "date": "2027-01-01",
+        "description": "Pioggia leggera",
+        "temp_min": 5,
+        "temp_max": 13,
+        "icon": "10d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 9.3
+        "precipitation_mm": 0.2
       }
     },
     "sensors": [
@@ -102,19 +102,19 @@
         "name": "Corridoio",
         "icon": "🚪",
         "temp": 16.6,
-        "humidity": 71,
-        "battery": 80,
-        "last_update": "2026-12-30 14:31:35",
+        "humidity": 72,
+        "battery": 81,
+        "last_update": "2026-12-31 06:32:38",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 12.5,
+        "temp": 13.0,
         "humidity": 79,
         "battery": 77,
-        "last_update": "2026-12-30 14:37:40",
+        "last_update": "2026-12-31 06:40:09",
         "battery_warning": false
       },
       {
@@ -124,7 +124,7 @@
         "temp": 14.8,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2026-12-30 14:40:03",
+        "last_update": "2026-12-31 06:42:55",
         "battery_warning": false
       }
     ],
@@ -331,13 +331,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "schedule": [],
         "status": ""
       },
@@ -350,15 +350,15 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "schedule": [],
-        "status": "🎉 Vacanze di Natale — niente scuola"
+        "status": "🎉 Capodanno — niente scuola"
       },
       "full_schedule": {
         "updated": "2026-2027",
@@ -508,15 +508,15 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "schedule": [],
-        "status": "🎉 Vacanze di Natale — niente scuola"
+        "status": "🎉 Capodanno — niente scuola"
       },
       "transport": [
         {
@@ -803,11 +803,11 @@
       },
       "jazz_pick": {
         "artist": "Wayne Shorter",
-        "track": "Witch Hunt",
-        "album": "Speak No Evil",
-        "year": "1964",
-        "context": "Drammatico e cinematografico — Shorter è un compositore che pensa per immagini.",
-        "youtube_url": "https://www.youtube.com/watch?v=oJoSrQ6iP0c"
+        "track": "E.S.P.",
+        "album": "E.S.P.",
+        "year": "1965",
+        "context": "Il brano che apre la nuova era del secondo quintetto di Miles Davis.",
+        "youtube_url": "https://www.youtube.com/watch?v=lRhqn21-xeg"
       },
       "voti": {
         "updated": "2026-12-23",
@@ -1122,15 +1122,15 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "schedule": [],
         "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "schedule": [],
-        "status": "🎉 Vacanze di Natale — niente scuola"
+        "status": "🎉 Capodanno — niente scuola"
       },
       "personal_notes": ""
     }
