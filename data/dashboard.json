@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-12-31T07:30:14.998093",
+    "last_updated": "2026-12-31T18:17:12.381499",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -81,19 +81,19 @@
         "temp_min": 8,
         "temp_max": 14,
         "icon": "09d",
-        "humidity": 98,
-        "wind_speed": 5,
-        "precipitation_mm": 4.5
+        "humidity": 76,
+        "wind_speed": 13,
+        "precipitation_mm": 5.7
       },
       "tomorrow": {
         "date": "2027-01-01",
-        "description": "Pioggia leggera",
+        "description": "Rovesci leggeri",
         "temp_min": 5,
         "temp_max": 13,
-        "icon": "10d",
+        "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 0.2
+        "precipitation_mm": 5.2
       }
     },
     "sensors": [
@@ -101,20 +101,20 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.6,
-        "humidity": 72,
+        "temp": 16.7,
+        "humidity": 71,
         "battery": 81,
-        "last_update": "2026-12-31 06:32:38",
+        "last_update": "2026-12-31 12:33:03",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 13.0,
+        "temp": 13.2,
         "humidity": 79,
-        "battery": 77,
-        "last_update": "2026-12-31 06:40:09",
+        "battery": 78,
+        "last_update": "2026-12-31 12:41:01",
         "battery_warning": false
       },
       {
@@ -124,7 +124,7 @@
         "temp": 14.8,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2026-12-31 06:42:55",
+        "last_update": "2026-12-31 12:44:00",
         "battery_warning": false
       }
     ],
