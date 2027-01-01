@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2027-01-01T07:30:16.460828",
+    "last_updated": "2027-01-01T15:00:14.253543",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -81,19 +81,19 @@
         "temp_min": 6,
         "temp_max": 13,
         "icon": "09d",
-        "humidity": 96,
-        "wind_speed": 2,
+        "humidity": 60,
+        "wind_speed": 18,
         "precipitation_mm": 1.9
       },
       "tomorrow": {
         "date": "2027-01-02",
         "description": "Rovesci leggeri",
-        "temp_min": 11,
+        "temp_min": 10,
         "temp_max": 14,
         "icon": "09d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 26.77
+        "precipitation_mm": 20.9
       }
     },
     "sensors": [
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.5,
+        "temp": 16.7,
         "humidity": 71,
-        "battery": 80,
-        "last_update": "2027-01-01 07:16:27",
+        "battery": 81,
+        "last_update": "2027-01-01 14:16:53",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 13.8,
-        "humidity": 80,
+        "temp": 13.7,
+        "humidity": 79,
         "battery": 77,
-        "last_update": "2027-01-01 07:17:21",
+        "last_update": "2027-01-01 14:18:09",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 15.1,
+        "temp": 15.3,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2027-01-01 07:17:56",
+        "last_update": "2027-01-01 14:19:09",
         "battery_warning": false
       }
     ],
