@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-31 18:17",
+  "generated": "2027-01-01 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2027-01-01",
+          "artist": "Joe Henderson",
+          "track": "Blue Bossa",
+          "album": "Page One",
+          "year": "1963",
+          "context": "Composto da Kenny Dorham, ma è Henderson che lo rende immortale. Il brano latin-jazz per eccellenza.",
+          "youtube_url": "https://www.youtube.com/watch?v=EUxv3AAaK_Y"
+        },
         {
           "type": "track",
           "date": "2026-12-31",
