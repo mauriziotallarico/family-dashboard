@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2027-01-02T07:30:13.777941",
+    "last_updated": "2027-01-02T15:00:14.019956",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
@@ -81,16 +81,16 @@
         "temp_min": 10,
         "temp_max": 14,
         "icon": "10d",
-        "humidity": 81,
-        "wind_speed": 26,
-        "precipitation_mm": 16.1
+        "humidity": 79,
+        "wind_speed": 31,
+        "precipitation_mm": 13.7
       },
       "tomorrow": {
         "date": "2027-01-03",
-        "description": "Nuvoloso",
-        "temp_min": 1,
+        "description": "Nebbia",
+        "temp_min": 0,
         "temp_max": 10,
-        "icon": "04d",
+        "icon": "50d",
         "humidity": 0,
         "wind_speed": 0,
         "precipitation_mm": 0.0
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.6,
-        "humidity": 71,
+        "temp": 16.9,
+        "humidity": 72,
         "battery": 81,
-        "last_update": "2027-01-02 07:17:31",
+        "last_update": "2027-01-02 14:18:03",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 13.9,
+        "temp": 14.0,
         "humidity": 79,
-        "battery": 78,
-        "last_update": "2027-01-02 07:20:45",
+        "battery": 77,
+        "last_update": "2027-01-02 14:21:51",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 15.4,
+        "temp": 15.3,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2027-01-02 07:22:08",
+        "last_update": "2027-01-02 14:23:21",
         "battery_warning": false
       }
     ],
@@ -807,7 +807,7 @@
         "album": "Inner Urge",
         "year": "1964",
         "context": "Blues moderno e sofisticato — perfetto per studiare come Henderson costruisce un assolo.",
-        "youtube_url": "https://www.youtube.com/watch?v=ud0HIA-sEfQ"
+        "youtube_url": "https://www.youtube.com/watch?v=Z8aVzyBc7z0"
       },
       "voti": {
         "updated": "2026-12-23",
