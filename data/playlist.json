@@ -1,10 +1,20 @@
 {
-  "generated": "2027-01-01 15:00",
+  "generated": "2027-01-02 07:30",
   "playlists": {
     "flavio": {
       "title": "🎷 Playlist di Flavio",
       "subtitle": "Ascolto del giorno — Jazz & Sax",
       "tracks": [
+        {
+          "type": "track",
+          "date": "2027-01-02",
+          "artist": "Joe Henderson",
+          "track": "Isotope",
+          "album": "Inner Urge",
+          "year": "1964",
+          "context": "Blues moderno e sofisticato — perfetto per studiare come Henderson costruisce un assolo.",
+          "youtube_url": "https://www.youtube.com/watch?v=ud0HIA-sEfQ"
+        },
         {
           "type": "track",
           "date": "2027-01-01",

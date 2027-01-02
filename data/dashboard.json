@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_updated": "2027-01-01T15:00:14.253543",
+    "last_updated": "2027-01-02T07:30:13.777941",
     "version": "2.1",
     "updated_by": "picoclaw",
     "fetch_errors": [],
     "school_day": false,
-    "no_school_reason": "Capodanno",
+    "no_school_reason": "Vacanze di Natale",
     "school_data_updated": "2026-12-23T15:01:14.113071"
   },
   "config": {
@@ -20,7 +20,7 @@
   },
   "shared": {
     "menu_of_the_day": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "lunch": "",
       "dinner": "",
       "notes": ""
@@ -76,24 +76,24 @@
     "notes": "",
     "weather": {
       "today": {
-        "date": "2027-01-01",
-        "description": "Rovesci leggeri",
-        "temp_min": 6,
-        "temp_max": 13,
-        "icon": "09d",
-        "humidity": 60,
-        "wind_speed": 18,
-        "precipitation_mm": 1.9
-      },
-      "tomorrow": {
         "date": "2027-01-02",
-        "description": "Rovesci leggeri",
+        "description": "Pioggia",
         "temp_min": 10,
         "temp_max": 14,
-        "icon": "09d",
+        "icon": "10d",
+        "humidity": 81,
+        "wind_speed": 26,
+        "precipitation_mm": 16.1
+      },
+      "tomorrow": {
+        "date": "2027-01-03",
+        "description": "Nuvoloso",
+        "temp_min": 1,
+        "temp_max": 10,
+        "icon": "04d",
         "humidity": 0,
         "wind_speed": 0,
-        "precipitation_mm": 20.9
+        "precipitation_mm": 0.0
       }
     },
     "sensors": [
@@ -101,30 +101,30 @@
         "id": "2",
         "name": "Corridoio",
         "icon": "🚪",
-        "temp": 16.7,
+        "temp": 16.6,
         "humidity": 71,
         "battery": 81,
-        "last_update": "2027-01-01 14:16:53",
+        "last_update": "2027-01-02 07:17:31",
         "battery_warning": false
       },
       {
         "id": "3",
         "name": "Studio",
         "icon": "💻",
-        "temp": 13.7,
+        "temp": 13.9,
         "humidity": 79,
-        "battery": 77,
-        "last_update": "2027-01-01 14:18:09",
+        "battery": 78,
+        "last_update": "2027-01-02 07:20:45",
         "battery_warning": false
       },
       {
         "id": "4",
         "name": "Camera Matrimoniale",
         "icon": "🛏️",
-        "temp": 15.3,
+        "temp": 15.4,
         "humidity": 70,
         "battery": 67,
-        "last_update": "2027-01-01 14:19:09",
+        "last_update": "2027-01-02 07:22:08",
         "battery_warning": false
       }
     ],
@@ -331,13 +331,13 @@
       "bio": "Software Engineer. Papà di Flavio e Ada. Creatore di PicoClaw 🦞",
       "avatar": "assets/images/maurizio.jpg",
       "today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "schedule": [],
         "status": "💼 Lavoro",
         "mood": "😊"
       },
       "tomorrow": {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "schedule": [],
         "status": ""
       },
@@ -350,13 +350,13 @@
       "bio": "Prof.ssa — Classi 1B e 2B, Scuola Valchiusa. Mamma di Flavio e Ada.",
       "avatar": "assets/images/alessandra.jpg",
       "today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "schedule": [],
-        "status": "🎉 Capodanno — niente scuola",
+        "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "schedule": [],
         "status": "🏠 A casa"
       },
@@ -508,15 +508,15 @@
       "bio": "Liceo Artistico Musicale Passaglia, Classe 1M. Sax e Pianoforte.",
       "avatar": "assets/images/flavio.jpg",
       "today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "schedule": [],
-        "status": "🎉 Capodanno — niente scuola",
+        "status": "🎉 Vacanze di Natale — niente scuola",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "schedule": [],
-        "status": "🎉 Vacanze di Natale — niente scuola"
+        "status": "🏠 A casa"
       },
       "transport": [
         {
@@ -803,11 +803,11 @@
       },
       "jazz_pick": {
         "artist": "Joe Henderson",
-        "track": "Blue Bossa",
-        "album": "Page One",
-        "year": "1963",
-        "context": "Composto da Kenny Dorham, ma è Henderson che lo rende immortale. Il brano latin-jazz per eccellenza.",
-        "youtube_url": "https://www.youtube.com/watch?v=EUxv3AAaK_Y"
+        "track": "Isotope",
+        "album": "Inner Urge",
+        "year": "1964",
+        "context": "Blues moderno e sofisticato — perfetto per studiare come Henderson costruisce un assolo.",
+        "youtube_url": "https://www.youtube.com/watch?v=ud0HIA-sEfQ"
       },
       "voti": {
         "updated": "2026-12-23",
@@ -1122,13 +1122,13 @@
       "bio": "Scuola primaria IC Altopascio. Ama disegnare e giocare.",
       "avatar": "assets/images/ada.jpg",
       "today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "schedule": [],
-        "status": "🎉 Capodanno — niente scuola",
+        "status": "🏠 A casa",
         "mood": ""
       },
       "tomorrow": {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "schedule": [],
         "status": "🏠 A casa"
       },
